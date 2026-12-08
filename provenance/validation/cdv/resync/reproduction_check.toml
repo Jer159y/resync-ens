@@ -1,0 +1,4 @@
+base_intervals = 20
+first_own_hash_exact = true
+score_tolerance = 1.0e-9
+status = "passed"

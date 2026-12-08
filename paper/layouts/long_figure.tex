@@ -1,0 +1,10 @@
+\begin{resyncAppendixFigure}\centering
+{\setlength{\resyncFigureWidth}{\linewidth}\setlength{\tabcolsep}{.2pt}\renewcommand{\resyncPanelRight}{.10}\renewcommand{\resyncPanelDrop}{.04}
+\begin{tabular}{@{}ccc@{}}
+\resyncAxisHeader{.325\resyncFigureWidth}{Marginal W1} & \resyncAxisHeader{.325\resyncFigureWidth}{Spread $S$} & \resyncAxisHeader{.325\resyncFigureWidth}{CRPS}\\[-1pt]
+\resyncPanel[.325\resyncFigureWidth]{a}{}{figures/panels/long_comparison_w1.pdf} & \resyncPanel[.325\resyncFigureWidth]{b}{}{figures/panels/long_comparison_spread.pdf} & \resyncPanel[.325\resyncFigureWidth]{c}{}{figures/panels/long_comparison_crps.pdf}\\[-1pt]
+\resyncPanel[.325\resyncFigureWidth]{d}{}{figures/panels/long_detail_w1.pdf} & \resyncPanel[.325\resyncFigureWidth]{e}{}{figures/panels/long_detail_spread.pdf} & \resyncPanel[.325\resyncFigureWidth]{f}{}{figures/panels/long_detail_crps.pdf}\\[-1pt]
+\end{tabular}\par
+\resyncPanel[.48\resyncFigureWidth]{g}{}{figures/panels/long_cost_cumulative.pdf}\hfill\resyncPanel[.48\resyncFigureWidth]{h}{}{figures/panels/long_cost_interval.pdf}}
+\caption{Duffing over 1,000 base intervals. Top row compares no correction (rust) with Resync (teal); middle row resolves Resync variation on separate linear scales. The dotted vertical line marks the original 200-base horizon and the dashed spread line its calibration reference. Bottom panels give recorded generation/correction time, excluding loading, score calculation and fork analysis. The extension uses the original first assignment seed and reproduces its first 200-base scores exactly.}\label{fig:long}
+\end{resyncAppendixFigure}

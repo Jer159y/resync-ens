@@ -1,5 +1,5 @@
 # Optional from-equation data/calibration check; do not replace frozen input artifacts.
-include("common.jl")
+isdefined(@__MODULE__, :case_inputs) || include("common.jl")
 a=case_inputs(first(ARGS));p=a.spec;m=a.manifest;seed=p["physical_seeds"]["calibration_physical_seed"]
 N=m["calibration_indices"]["check_targets"]["last"]
 X=haskey(p,"physics") ? highdim_fresh(a.cfg,N,seed,p["physics"]) : scheme_fresh(a.cfg,N,seed,p["physical_design"])

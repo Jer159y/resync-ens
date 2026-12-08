@@ -1,0 +1,7 @@
+crossed_pairs = 30
+interpretation = "Frozen calibration CDF; iid300 is an independent reference, not a correction for correlated members"
+matching_truth_across_pools_verified = true
+source_runtime_manifest_sha256 = "feff51224b444df8a5c18dfe74a83e1accce644bb46e2a623363f33449e8eb40"
+source_sha256 = "2906e84c8dab2b0f6dad54ba6fd8b0b5f51f8af8827cca4c54a66132ef8f06e2"
+status = "complete"
+systems = 5

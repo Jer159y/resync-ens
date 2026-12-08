@@ -1,0 +1,9 @@
+method_version = "resync_random_only_20261203"
+test_generated_before_freeze = false
+
+[selection_sha256]
+cdv = "972249bcbbf6c6428b420f41cc554efb0ee7a1319bf86a516bc80fc2f2edd777"
+duffing = "adb389bca3ddbdea53102f70f6af054a6e146144284a7a1afb858735409a131e"
+ks200 = "590dc8d65ae72ad86720f6986178098f86826a5760bb005bc7312616756155c8"
+rp20 = "11e1113eea761fda00b56dcbf8417ef026ebd3399d9db9355b7d1dedb40cef8a"
+thomas16 = "c8e0519b8c507ab3cbb130bd7d30bc5a90a26eb335d226b250509206229732df"

@@ -1,0 +1,212 @@
+% Active random-donor evidence. No retired donor-rule outcomes are included.
+\section{Introduction}
+Chaotic trajectories separate under small errors, while long-run statistical properties remain relevant prediction targets. Reservoir computing, particularly echo state networks (ESNs), has been used to approximate autonomous chaotic dynamics~\citep{jaeger2004harnessing,pathak2017using,pathak2018model}. Accurate predictions under observational driving do not ensure reliable autonomous behavior~\citep{haluszczynski2019good,hart2023attractor,platt2021robust}. A departure in one rollout does not by itself distinguish an inadequate learned model from a state-dependent failure of its current continuation.
+
+We examine the continued use of an initially screened ensemble of fixed trained models. Permanent removal reduces the number of models available for subsequent prediction. State correction offers a way to retain those models without retraining or replacement during operation. Retaining the nominal member count does not guarantee independent information or improved probabilistic scores; these outcomes require separate evaluation.
+
+Resynchronization (Resync) drives a recipient's fixed model with the generated history of a randomly assigned peer. The recipient then resumes its own output feedback. Histories are exchanged in observation space; model parameters and donor hidden states are not transferred. Observational warm-up and reservoir synchronization motivate input-driven state construction~\citep{lu2018attractor,jaeger2001echo,yildiz2012revisiting}. Reservoir observers and cold-start maps use observations to infer states~\citep{lu2017observers,grigoryeva2024coldstarting}. Here no newly acquired observation is used after forecast initialization.
+
+Cross-pollination in time (CPT) combines model-generated sequences and reconstructs constituent states through data assimilation~\citep{du2017crosspollination}. Supermodeling learns combinations or couplings of imperfect models~\citep{schevenhoven2019supermodels}. Data assimilation can also combine models through covariance-dependent analysis updates~\citep{carrassi2018assimilation,bach2023multimodel}. Resync processes a prescribed peer history through each recipient's fixed input-update map rather than a constituent assimilation analysis, and does not train coupling weights. We ask whether repeated state correction maintains marginal state distributions of a fixed ensemble during autonomous operation, and how changes in generated member outputs relate to the returned ensemble and its probabilistic scores.
+
+\begin{figure}[!htbp]
+\centering\includegraphics[width=.75\linewidth]{figures/concept.pdf}
+\caption{Peer-driven state resynchronization. Select recipients from candidate outputs, assign random nonselected donors, process generated histories through the recipients' fixed models, and resume autonomous prediction. Curves and network states are schematic.}\label{fig:intuition}
+\end{figure}
+
+\section{Models and resynchronization procedure}
+\subsection{Systems and fixed trained models}
+The experiments cover the Duffing oscillator, Charney--DeVore (CDV) model, Kuramoto--Sivashinsky (KS) equation, a quasi-geostrophic (QG) model with 20 variables~\citep{demaeyer2020qgs}, and a cyclically coupled Thomas system with 16 variables. Each trained model pool contains 450 ESNs with fixed recurrent weights and fitted readouts. The original training data and training-derived normalization are retained. Members differ through reservoir realizations, rather than a prescribed distribution of perturbed physical initial conditions. Initial screening selects the operating ensemble of $N=300$ members from each pool; no model is added or retrained during a policy rollout. Time is indexed in saved steps. The system-specific base interval $\tau_0$ is listed in Table~\ref{tab:scheme-design}; a correction segment spans $m$ base intervals.
+
+\begin{table}[htbp]
+\caption{System and ESN settings. Correction fractions and intervals are selected separately on validation data.}\label{tab:scheme-design}
+\centering\small\begin{tabular}{lrrrr}\toprule
+System & Output dim. & Reservoir nodes & Training samples & $\tau_0$ (steps)\\\midrule
+Duffing & 2 & 200 & 5000 & 600\\
+CDV & 6 & 500 & 20000 & 223\\
+KS & 64 & 200 & 20000 & 474\\
+QG & 20 & 500 & 20000 & 217\\
+Thomas & 16 & 400 & 10000 & 100\\\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Data separation and initialization}
+Training fixes parameters and normalization; disjoint calibration data supply reference distributions. Separate validation trajectories are used to select the correction parameters, which are then held fixed for the test trajectories. A forecast is initialized using up to 1000 preceding observations. Their processing ends at $u(-1)$; the stored boundary value $u(0)$ is the first forecast input. Initial screening evaluates predictions over the first base interval and uses the pretrained reserve models to form the operating ensemble for each forecast origin. Paired policies share the resulting members and initialized states. This screening does not guarantee their subsequent dynamical validity.
+
+\subsection{Recipient screening and random donor assignment}
+Each candidate segment has duration $\tau=m\tau_0$. Coordinate-wise means, standard deviations, skewness and excess kurtosis are standardized and projected using a principal component analysis (PCA) basis fitted to matching training windows. The recipient score is distance from the centroid of candidate features for members with finite outputs. The $K=pN$ highest-scoring members are selected, with numerically invalid candidates recorded separately. Neither selection nor nonselection certifies physical validity.
+
+Let $R_s$ denote recipients and $F_s$ members with finite candidate outputs at event $s$. For each $i\in R_s$, draw
+\begin{equation}
+d_{i,s}\sim\operatorname{Unif}(F_s\setminus R_s)
+\end{equation}
+with replacement. Different recipients can share a donor. This seeded random rule is common to all peer-driven policies. Assignment streams are recorded and separated from other random decisions.
+
+\subsection{Output records and continuing operation}
+Each returned segment is finalized after its candidates have been generated and screened, without test truth. Own records contain candidates before current-segment replacement and can reflect earlier corrections. The returned output of member $i$ is denoted $y_i^{\rm ret}(t)$. Returned records include current donor-output replacement; corrected slots therefore share their donor's current output by construction. Recipient outputs after Resync are a selection-conditioned subset of the next own segment, not a third independent data set. Concatenated own records under Resync form a piecewise-autonomous corrected process. Maintenance is assessed while correction continues; indefinite uncorrected recovery is not required.
+
+\subsection{History replay and boundary input}
+For recipient $i$ with fixed parameters $\theta_i$ and assigned donor $d=d_{i,s}$, let $\Phi_{\theta_i}$ be the input-driven update. At boundary $T_s=s\tau$, replay starts from the saved forecast-initialized state $r_i(0)$:
+\begin{align}
+r_i^{\rm rep}(0)&=r_i(0),\\
+r_i^{\rm rep}(k+1)&=\Phi_{\theta_i}(r_i^{\rm rep}(k),v_d(k)),\quad 0\le k<T_s,\\
+v_d(0)&=u(0),\qquad v_d(k)=y_d^{\rm ret}(k)\quad (k\ge1).
+\end{align}
+Resume prediction from $r_i^{\rm rep}(T_s)$ with first input $y_d^{\rm ret}(T_s)$, then use the recipient's own readout feedback. The observation $u(0)$ is stored once and reused, not reacquired at later boundaries. Segment-level lineage constructs histories whose sources previously changed. The main protocol uses full generated history; replay length is not optimized here. Resync denotes this input-driven operation, without assuming equality between different models' hidden states.
+
+\section{Evaluation protocol}
+\subsection{Primary indicators}
+All outcomes use fixed training-derived coordinate scales. Marginal Wasserstein-1 distance (W1) averages coordinate-wise distances from the calibration distribution over nonoverlapping $10\tau_0$ windows. Let $z_{i,d}(t)$ be the normalized output of member $i$ in coordinate $d$, and let $T_b$ be the number of saved times in base window $b$. With $D$ output coordinates, base-window spread is
+\begin{equation}
+S_b=\left[\frac{1}{DT_b}\sum_{d=1}^{D}\sum_{t\in b}\operatorname{Var}_i z_{i,d}(t)\right]^{1/2},
+\end{equation}
+using unbiased member variance. Its selection loss is $|\log(S_b/S_{\rm ref})|$, with an empirical calibration reference. This reference describes state dispersion, not a spread--error calibration target. For scalar predictions $x_i$ and truth $y$, the continuous ranked probability score (CRPS) of the empirical ensemble is
+\begin{equation}
+\operatorname{CRPS}=\frac1N\sum_i|x_i-y|-\frac1{2N^2}\sum_{i,j}|x_i-x_j|.
+\end{equation}
+Scores are averaged across coordinates~\citep{gneiting2007proper}. This evaluates the returned finite empirical distribution rather than applying a fair-score correction for independent ensemble sampling. A static empirical cumulative distribution function (CDF) from the calibration data supplies the climatological score reference. Coverage and correlation-based effective dimension are auxiliary diagnostics; they do not by themselves establish calibration conditional on the initial state or member independence~\citep{gneiting2007calibration,pennell2010number}. Invalid outputs and unavailable diagnostics retain explicit counts.
+
+\subsection{Correction-parameter selection and testing}
+The search grid is $K\in\{1,3,6,15,30,60,90\}$ and $m\in\{1,2,4\}$. Twelve corrected settings are evaluated through Bayesian optimization at two validation origins of $40\tau_0$ each. Random donor assignments use a fixed common set of three validation seeds; candidate losses average windows, origins and seeds. Seeds are not selected for favorable outcomes. Numerical failures are retained and not replaced by averages over successful seeds.
+
+For configuration $c$, $L_W$ averages W1 over the fixed ten-base windows, origins and assignment seeds, while $L_S$ averages $|\log(S_b/S_{\rm ref})|$ over base windows, origins and seeds. Define fixed scales $s_j=\max\{L_j(\text{no correction}),f_j,10^{-12}\}$, where $f_j$ is the matching mean calibration-check loss. These check losses are empirical normalization scales, not universal lower bounds. Selection minimizes $\max\{L_W/s_W,L_S/s_S\}$. The uncorrected continuation (no correction) is included as a candidate in the minimax selection. Ties prefer no correction, then smaller $K/m$, then smaller $K$. Correction parameters are fixed before generating the test trajectories. Test duration is $200\tau_0$, with a separate fixed set of random-assignment seeds. Variation over assignment seeds is distinguished from independent model-pool or initial-condition variation. Previously inspected trajectories are not relabeled as new held-out tests~\citep{cawley2010overfitting}.
+
+\subsection{Repeated policies and matched-event branches}
+For each system, independently operate all four boundary-input/history-replay conditions over the full horizon. Current-record replacement is held common; own output is the primary factorial outcome. The uncorrected policy is an additional reference and is distinct from the factorial condition without state or first-input correction. Schedules evolve separately in repeated-policy comparisons.
+
+Matched-event branches instead share the Resync parent history, recipients and random donors. They evaluate four next-own-segment continuations, then terminate without changing the parent trajectory. The branch without either component omits only the present event's state/input correction; it retains earlier parent corrections. A replayed state with an old own boundary input is an intentionally unmatched diagnostic condition. Local component contrasts and cumulative policy effects are reported separately.
+
+\subsection{Recipient and history-source controls}
+Compare feature-based recipient selection with $K$ recipients drawn uniformly without replacement, keeping donors random and all other operational settings fixed. Repeat the randomized policies over recorded assignment seeds. This evaluates the complete recipient rule, including its evolving effect on subsequent donor pools.
+
+Compare peer-generated and original-training histories at the same fixed length $L=\tau_0$. Both restore the same recipient-specific initialized state, process $L$ inputs and use the corresponding source endpoint as first autonomous input. Training starts are drawn uniformly from all admissible starts in the original training-target sequence, separately for each event and recipient using recorded deterministic seeds. The sampling pool is the complete retained training-target sequence, without additional exclusion of the readout washout prefix. Windows contain $L+1$ consecutive values and may overlap or be reused; the first $L$ drive replay and the last supplies the boundary input. Peer histories use the generated lineage convention. Current-record replacement is off in both source controls. Training windows are not matched to the current regime or forcing phase, so this comparison evaluates two source-consistent correction policies rather than intrinsic history quality alone.
+
+\subsection{Within-segment joint and temporal diagnostics}
+Compare joint standardized states using sliced W1~\citep{bonneel2015sliced}, and apply the same construction to ordered pairs $[z(t),z(t+\ell)]$. Both endpoints belong to the same member and segment. Use 128 seeded unit directions, eight sampled start times per member and positive lags from rounded fractions $0.02,0.10,0.25$ of the base interval. References match duration, point count, lag and normalization. The calibration pool supplies disjoint reference and check partitions with 32 check draws. Duffing reference samples match nominal forcing-phase composition in 24 bins. Calibration-only temporal permutations test diagnostic sensitivity. Reference quantile ranges are not policy-effect confidence intervals.
+
+Own and returned outcomes are reported separately, retaining returned multiplicity. Boundary-step increments are descriptive properties of the operated process; they are not within-segment dynamical statistics. Nonfinite, near-constant and reference-envelope excursions are diagnostic flags, not automatic physical-failure labels. Joint-state and lagged-pair distances support finite-window comparisons, not complete invariant-measure or trajectory-law claims.
+
+Member-wise predictions and replay updates are parallelized independently. Matched-event branches reuse a prediction of the same unselected member when its starting state and input are identical; every branch retains the full ensemble and is scored separately. Execution manifests record thread counts and implementation hashes. Computational comparisons use matched resource configurations and distinguish operational rollout time from diagnostic scoring and branch generation.
+
+\subsection{Additional trained ensembles and initial conditions}
+For each system, we trained three additional 450-model pools with the same original training data and ESN preset and evaluated two physical initial conditions shared across these pools. Initial screening defines a 300-member operating ensemble for each combination. No correction and Resync share these members and initialized states; the selected correction parameters remain unchanged. Each continuation spans $200\tau_0$ with the first prescribed assignment seed. This gives six crossed conditions per system, rather than six independent and identically distributed replicates. Whole-run paired effects and the exploratory crossed-bootstrap summaries are defined in \ref{app:replication}. Component, source and joint/lag diagnostics use the primary ensembles.
+
+\section{Results}
+\subsection{Validation selection and returned-population maintenance}
+All five cases completed twelve corrected validation configurations and selected a nonzero correction policy (Table~\ref{tab:selection}). Duffing and CDV selected $K=30,m=1$; KS and QG selected $K=90,m=1$; the Thomas system selected $K=90,m=4$. These parameters were fixed before testing. They describe the observed search and are not a ranking of all possible reservoir or correction designs.
+
+Table~\ref{tab:primary} and Fig.~\ref{fig:timeline} report the five complete tests. Averaging the three fixed assignment seeds, returned-population W1 decreased by 99.3\% for Duffing, 84.4\% for CDV, 64.5\% for KS, 71.8\% for QG and 99.1\% for Thomas. Spread loss also decreased in every case. Returned spread means ranged from 0.994 to 1.089, compared with 1.189 to 13.060 without correction. These results support maintenance of the measured distributional properties under continuing Resync in the evaluated fixed-model cases.
+
+\input{layouts/primary_table.tex}
+\input{layouts/timeline_figure.tex}
+
+CRPS changes were less uniform in magnitude: the reduction was approximately 0.065\% in CDV and 53.6\% in Thomas. Against the static calibration CDF, Resync CRPS was 0.42\% lower in Duffing and 0.02--1.87\% higher in the other cases (Table~\ref{tab:climatology}). Thus the large W1 reductions do not establish a comparable advantage in matched-time probabilistic scoring over climatology. The calibration CDF is an evaluation reference and does not enter correction or test-time parameter selection. Coverage also did not improve uniformly. In the QG case, mean 90\% coverage moved from 95.90\% to 89.82\%, while coordinate-wise absolute deviation from nominal increased from 10.50 to 12.86 percentage points (Table~\ref{tab:coverage}). Agreement of an average inclusion rate therefore does not establish coordinate-wise coverage accuracy or calibration conditional on the initial state.
+
+\subsection{Own output and the roles of boundary input and history}
+Own output also changed under continuing Resync, although its distributional discrepancy remained larger than that of the returned record. Mean own W1 decreased from 3.598 to 0.268 in Duffing and from 4.031 to 0.245 in Thomas; their returned values were 0.027 and 0.038. The corresponding own/returned values were 0.070/0.014 for CDV, 0.092/0.082 for KS and 0.277/0.184 for QG (Fig.~\ref{fig:recipient-detail}). The gap identifies a contribution from current-record replacement, alongside the accumulated effect on generated candidates.
+
+The repeated-policy and matched-event comparisons address different questions (Fig.~\ref{fig:mechanism}). At the first assignment seed, repeated boundary-input-only and replay-only correction in Duffing produced own W1 values of 12.452 and 12.500, whereas their combination gave 0.267. In the matched-event branches, full correction lowered next-own-segment W1 relative to each individual component; the mean interaction contrast was $-2.972$ (Fig.~\ref{fig:event-detail}). Because these next-segment scores precede any next-segment record replacement, their differences identify an effect on subsequently generated output.
+
+\input{layouts/mechanism_figure.tex}
+
+The components were not equally necessary in all systems. For KS, repeated boundary-input-only and full correction gave own W1 of 0.095 and 0.092. In Thomas, the values were 0.242 and 0.260, and the event-level full-minus-boundary contrast was positive, approximately 0.010. CDV and QG favored the combined condition in own W1. Event and full-policy results therefore support system-dependent component roles, rather than a universal requirement for full-history replay. They do not estimate the fraction of individual recipients that permanently recover.
+
+\subsection{Recipient selection, history source and correction allocation}
+At the same selected correction fraction and interval, feature-based recipient targeting gave lower returned W1 than random recipients in all five cases (Fig.~\ref{fig:recipient-detail}). The targeted/random means were 0.027/6.447 for Duffing, 0.014/0.095 for CDV, 0.082/0.114 for KS, 0.184/0.400 for QG and 0.038/2.918 for Thomas. Random-recipient correction was itself beneficial relative to no correction in some systems. This comparison evaluates the specified operating policies, including their evolving donor pools, without separate tuning of the random-recipient policy.
+
+Peer-generated history was not uniformly superior to training history at the common length $L=\tau_0$ (Fig.~\ref{fig:source-detail}). In the QG case, training-history correction gave own W1 of 0.164 and CRPS of 0.5434, compared with 0.277 and 0.5556 for peer history. Duffing instead favored peer history in own W1, 0.270 versus 0.348. The other comparisons were closer. These controls show that peer history is a usable operational source, without establishing its unique necessity or superiority. Both controls use source-consistent boundary inputs and omit current-record replacement.
+
+Figure~\ref{fig:allocation} places fixed-time returned-population snapshots beside correction histories for the same main tests. These projections illustrate population structure; full-window scores establish the quantitative comparisons. Correction was not uniformly distributed across retained models. The most frequently corrected 10\% of models received 44.1--45.0\% of assignments in Duffing and 38.4--38.9\% in CDV across the three seeds. Their shares were 15.8--16.5\% in KS, 14.5--14.7\% in QG and 14.6--14.9\% in Thomas. Initial screening did not make subsequent correction uniformly distributed across members in every system. These counts measure allocation under the selected budget; correction fractions and event counts differ across systems. They do not label intrinsic model defects or demonstrate a causal effect of initial screening.
+
+\input{layouts/allocation_figure.tex}
+
+\subsection{Joint-state and finite-lag comparisons}
+Joint-state and ordered-lag-pair distances decreased under Resync in both own and returned records for every tested case (Table~\ref{tab:dynamics}). Remaining distances exceeded the calibration-check medians. A lag-pair distance also responds to changes in the state distribution, so its reduction does not isolate transition-law accuracy. Additional order-sensitive diagnostics gave mixed, system- and record-dependent changes, including deterioration in some own-output relationships. These results support distributional maintenance rather than general temporal fidelity.
+
+\subsection{Checks across trained ensembles and initial conditions}
+All 30 additional paired conditions completed with numerically valid returned outputs. W1 and spread loss decreased in every condition. Mean paired W1 reductions were 99.2\%, 91.1\%, 67.1\%, 73.7\% and 99.1\% for Duffing, CDV, KS, QG and Thomas, respectively (Fig.~\ref{fig:replication}). Own-output W1 also decreased in all 30 conditions. These checks reproduce the scalar distribution-maintenance effect across the sampled model realizations and starts.
+
+CRPS decreased in 29 of the 30 conditions. The exception was one CDV condition, with an increase of 0.051\%; its system-level crossed-bootstrap interval includes zero. Relative to the matched calibration CDF, system-mean Resync CRPS differences ranged from $-0.29\%$ to $+1.91\%$, retaining the limited probabilistic-score advantage seen in the primary tests. The two physical trajectories per system were identical across the three model pools, as required by the crossed design; neither their reuse nor the 300 members supplies additional independent observations.
+
+\subsection{Long continuation and replay-length sensitivity}
+The 1,000-base Duffing continuation reproduces the first-seed 200-base score records exactly (Fig.~\ref{fig:long}, Table~\ref{tab:long}). Mean returned W1 over successive 200-base blocks was 0.0283, 0.0268, 0.0261, 0.0255 and 0.0249 under Resync, compared with 3.598--4.318 without correction. Resync spread remained near one, and block CRPS ranged from 0.5680 to 0.5737. This is continued-policy maintenance over the measured horizon, not a result about stability after correction ceases or about asymptotic stability.
+
+The recorded computational cost remained substantial. Full-history Resync required 3.93 hours of generation and correction for the 1,000-base run, compared with 0.0758 hours without correction. Its first 200 base intervals required 0.169 hours. These recorded times exclude loading and diagnostic scoring, and describe the evaluation pipeline rather than an isolated hardware benchmark.
+
+All 25 finite replay-length settings per system are included in Fig.~\ref{fig:length}, together with the full-history reference. Longer tested histories often leave the scalar outcomes nearly unchanged while increasing operation time; the shortest histories can give different outcomes. This is a completed sensitivity analysis at the selected correction budget. For example, Duffing at a tested length of 75 saved steps gave returned W1 0.0257 and CRPS 0.5692, compared with 0.0283 and 0.5680 for full history at the same assignment seed. This inspected-test comparison does not choose a new replay length. Joint validation or adaptive selection of $(L,p,\tau)$ remains a separate policy study.
+
+\section{Discussion}
+The evaluated procedure retains a fixed trained ensemble and reduces distributional discrepancies under continuing correction. Own-output changes and matched-event branches show that the effect extends beyond current-record replacement, while the own/returned gap shows that replacement contributes materially to the returned ensemble. These observations support treating the complete segmentwise procedure as the method and its components as controlled diagnostic factors.
+
+The mechanisms are conditional on the learned models and system. Boundary alignment and replay interact strongly in Duffing, whereas boundary input accounts for most of the observed effect in KS and Thomas. Thus full-history replay is not uniformly necessary for the measured maintenance effect. The forward update preserves recipient parameters; preservation of the model and of the nominal population size is distinct from preservation of independent information.
+
+Training histories were not selected or tuned separately on validation data; both source controls inherit the peer-policy budget and fixed length. Their favorable outcomes may reflect accurate driving samples and familiarity with the observational inputs used in training~\citep{platt2021robust}; the controls do not separate these explanations. Calibration targets are disjoint from training. Marginal W1 and spread loss can nevertheless favor historical distributional agreement without testing alignment with the current dynamical context. Training-history correction requires retained samples and uses windows unmatched to the current regime or forcing phase. These limitations do not establish superior peer histories, which remain affected by model error.
+
+The QG and Thomas results show that the method is not restricted to the lowest-dimensional examples. Their improvement relative to no correction does not establish superiority to better trained or larger reservoirs, model replacement, or observation-based assimilation. In particular, the modest CRPS differences from climatology limit claims about added predictive information (\ref{app:score-interpretation}). The measured distributional improvements do not establish general temporal fidelity or permanent recovery of individual members.
+
+The additional checks vary reservoir realizations and physical initial conditions while keeping the original training data and ESN presets fixed. Three additional ensembles and two starts remain a limited sampling of these factors; component, source and temporal diagnostics were not repeated across them. Primary assignment-seed ranges quantify a different, conditional source of variation. Systems and ESN presets were chosen during development; fresh test trajectories do not make that case selection prospective. Repeated correction can concentrate on a subset of models, and finite-window constant/envelope flags are not complete dynamical-failure classifiers. Finally, full-history replay has a growing cost: at fixed $K$ and interval, the sum of replayed history lengths is quadratic in the number of correction events. The length sensitivities describe possible economy but do not validate a replacement policy.
+
+\clearpage
+\appendix
+\setcounter{figure}{0}\renewcommand{\thefigure}{A\arabic{figure}}\renewcommand{\theHfigure}{appendix.\arabic{figure}}
+\setcounter{table}{0}\renewcommand{\thetable}{A\arabic{table}}\renewcommand{\theHtable}{appendix.\arabic{table}}
+\section{Selection, sampling and auxiliary scores}\label{app:seed-ranges}
+The search uses an initial design $(K,m)\in\{(30,1),(6,2),(60,4),(90,1)\}$ and eight further evaluations. A Mat\'ern-5/2 Gaussian process models the log of a normalized augmented-Chebyshev loss. The scalarization weight is drawn reproducibly from $\{0.1,0.3,0.5,0.7,0.9\}$, with augmentation coefficient 0.05. Length scale and noise are selected by marginal likelihood from fixed grids. Acquisition uses expected improvement multiplied by a kernel-based feasibility estimate; every fourth acquisition instead uses uncertainty times feasibility. Invalid numerical outcomes remain feasibility records and are excluded from the numerical surrogate and final selection. No large numerical failure penalty is substituted.
+
+For base-window references, each calibration draw samples 300 nonoverlapping windows, aligns relative times and uses the same normalization and sampling as the evaluated output. Windows may be reused across draws; nonoverlap is not assumed to give independence. The spread reference is the median of 512 such draws. Check losses remain empirical normalizers rather than guaranteed error floors.
+
+For correlation-based effective dimension, sample 64 uniformly spaced times per base window, demean each coordinate within each member, concatenate the coordinates and normalize each member vector to unit Euclidean norm. Let $C$ be their Gram matrix. The reported participation ratio is
+\begin{equation}
+N_{\rm eff}=\frac{(\operatorname{tr}C)^2}{\|C\|_F^2}.
+\end{equation}
+It measures concentration of linear trajectory correlations, including anticorrelation, rather than statistical independence. A member with sampled demeaned RMS amplitude at most $10^{-10}$ is ineligible; if any member is ineligible, full-population dimension is undefined. Eligible-subset values remain separate in the compact evidence. The matching calibration window and sample count are essential to this finite-sample diagnostic.
+
+Coverage uses central empirical intervals with the recorded linear quantile convention. The coordinate-wise coverage deviation is the mean over coordinates of the absolute difference from 0.9; it therefore retains deviations that can cancel in mean coverage. Successive times remain dependent.
+
+Primary Resync summaries average all three prescribed assignment seeds. Windows, members and event branches are not experimental replications. The calibration references use distinct target and check roles with matching population size, window and sampling; their empirical quantiles are not independent-run confidence bounds. Numerical validity is retained separately from auxiliary diagnostic availability. Matching-window effective-dimension reference draws use the original calibration summaries where available; the QG and Thomas summaries are supplemented with 512 draws of 300 nonoverlapping base windows (seed 2026120407), using the same 64 sample times and constant tolerance. This auxiliary calculation does not change selection losses or scales.
+
+\input{layouts/training_table.tex}
+\input{layouts/selection_table.tex}
+\input{layouts/climatology_table.tex}
+\input{layouts/coverage_table.tex}
+
+For the uncorrected continuations, mean fractions of near-constant members in the common base windows were 21.7\%, 4.34\%, 13.2\%, 17.1\% and 55.3\% in Duffing, CDV, KS, QG and Thomas. These fractions differ from counts of windows with at least one flag. In the first Resync seed, four KS base windows contained at most two flagged own members. Thomas had at least one flagged own member in 103 of 200 base windows, but the mean flagged fraction was only 0.47\% and the maximum count was nine. The first-seed returned populations had no such base-window flags. Thomas correction segments contain four base windows, so a segmentwise flag and a base-window flag are different diagnostics. No nonfinite own output occurred in the completed primary runs. These tolerance-based descriptors do not by themselves identify physical failure. Full-population effective dimension remains undefined whenever a member is ineligible; Table~\ref{tab:coverage} reports eligible counts for both own and returned output.
+
+\section{State relationships and short-time evolution}\label{app:temporal}
+Marginal agreement does not specify joint state structure or temporal ordering. The full-state sliced-W1 comparisons use the original coordinates and the ordered-pair construction in Methods (Table~\ref{tab:dynamics}). For Duffing, the own joint-state discrepancy remains approximately 11 times its check median; returned joint and lag-pair ratios are approximately 1.8--3.0. The corresponding returned ratios in Thomas are approximately 1.1--1.2. These are empirical comparisons, not tests of complete invariant-measure agreement.
+
+\input{layouts/dynamics_table.tex}
+
+\section{Long continuation and computation}
+The long Duffing extension uses the same fixed correction policy and first assignment seed. All 1,000 base windows and 100 distribution windows are present. The first 200-base own and returned scalar CSV records agree exactly with the primary test. The display uses native recorded points and linear axes, without smoothing.
+
+\input{layouts/long_figure.tex}
+\input{layouts/long_table.tex}
+\input{layouts/length_figure.tex}
+
+\section{Component and history-source controls}
+Figure~\ref{fig:factorial-detail} shows absolute whole-horizon own and returned outcomes; Fig.~\ref{fig:event-detail} shows paired next-own event differences. Event branches share a common parent and remain dependent across events. A replayed state with the old own boundary input is an intentionally unmatched diagnostic configuration. Neither component control is retuned. Figures~\ref{fig:recipient-detail} and~\ref{fig:source-detail} compare recipient selection and history sources. The compact recipient and source plots summarize percentage changes paired by assignment seed before averaging; their ranges describe conditional variability, not independent model-pool or initial-condition uncertainty. Absolute numerical outcomes remain in the compact CSV evidence.
+
+\input{layouts/factorial_detail_figure.tex}
+\input{layouts/recipient_detail_figure.tex}
+\input{layouts/source_detail_figure.tex}
+\input{layouts/event_detail_figure.tex}
+
+\section{Crossed trained-ensemble and initial-condition checks}\label{app:replication}
+Let $D_{bp}$ be a whole-run paired effect for trained model ensemble $b$ and physical initial condition $p$. Effects are computed as Resync minus no correction, with percentage changes normalized separately by each condition's no-correction score before averaging. The design has three model ensembles crossed with two starts. The same initial-condition seed reproduces an identical truth trajectory across the three model ensembles; model-weight fingerprints differ across ensembles, and paired first-prediction hashes agree within every condition.
+
+For exploratory uncertainty summaries, independently resample the three model-ensemble labels and the two initial-condition labels, retain their full crossing and recompute the mean~\citep{owen2007pigeonhole}. All $3^3 2^2=108$ ordered resamples are enumerated; the displayed limits are their 2.5th and 97.5th percentiles. This preserves the crossed dependence instead of resampling the six cells, members or time windows as independent observations. With only three ensembles and two starts, these intervals describe the sampled design and do not provide a calibrated coverage guarantee for a wider population.
+
+\input{layouts/replication_figure.tex}
+
+\section{Distributional maintenance and probabilistic information}\label{app:score-interpretation}
+For a scalar truth with finite first moment, let $F_I(z)=\Pr(Y\le z\mid I)$ and $F(z)=\mathbb E[F_I(z)]$. The threshold representation of CRPS~\citep{gneiting2007proper} and conditional variance give
+\begin{equation}
+\mathbb E\,\mathrm{CRPS}(F,Y)-\mathbb E\,\mathrm{CRPS}(F_I,Y)
+=\int \operatorname{Var}(F_I(z))\,\mathrm dz\ge0.
+\end{equation}
+Matching a marginal state distribution does not establish that the ensemble represents $F_I$, or quantify the information available for a specified task. Conversely, a similar long-run marginal CRPS does not test the full joint or temporal law. The identity describes ideal conditional distributions, not an established property of the learned ensembles.
+
+Removing a physically inadmissible member need not improve the ensemble probability score. As an analytic illustration, take admissible states in $[0,1]$, truth $y=1$ and the equally weighted outputs $(0,0,3)$. The empirical-ensemble CRPS is $2/3$. Replacing the inadmissible output 3 with a duplicate of 0 keeps the population size fixed but changes CRPS to 1. Marginal W1 against the point mass at 1 decreases from $4/3$ to 1. A common bias can therefore make distributional improvement and probabilistic-score improvement diverge, even when the offending output is unambiguous. This illustration is not an additional dynamical-system experiment.
+
+\section*{Data and code availability}
+Code, manuscript sources and compact numerical evidence are provided in the versioned reproducibility repository \url{https://github.com/Jer159y/resync-ens/tree/v0.2.0}. Frozen model weights, training inputs, calibration partitions and physical validation/test trajectories are distributed separately at \url{https://github.com/Jer159y/resync-ens/releases/tag/reproduction-inputs-v2}, with file and archive checksums. The repository documents the commands, dependency versions and numerical checks completed for this release; extraction checks are distinguished from the full production experiments.

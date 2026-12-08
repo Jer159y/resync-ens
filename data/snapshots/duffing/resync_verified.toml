@@ -1,0 +1,8 @@
+base_intervals_replayed = 200
+coarse_archive_bytes = 1925269
+coarse_archive_sha256 = "386ae3a4f22052f8692a920f2803543c5f265064f2ae6868811b5cf77cbd9001"
+entire_test_metric_csv_exact = true
+prefix_metric_csv_exact = true
+primary_complete_sha256 = "8b23705fcfcc4a9c056ad8fc404a98e3e0f9661fc9f15b73fc0d5441cf2bcd31"
+snapshot_step = 120000
+status = "complete"

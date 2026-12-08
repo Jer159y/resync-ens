@@ -1,0 +1,3 @@
+k,multiplier,valid,w1,spread_loss,trial,method,weight,acquisition,feasibility
+30,1,true,0.01822575054615059,0.03005817709006095,1,initial_design,0.9,NaN,NaN
+15,1,true,0.02166754406234721,0.02778245361805999,5,gp_ei_times_feasibility,0.9,0.10381511126458215,0.7829188988976032

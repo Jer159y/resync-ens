@@ -1,0 +1,6 @@
+{
+  "snapshot_directory": "data/snapshots",
+  "execution_status": "snapshot200_complete_results_integrated",
+  "donor_rule": "uniform_random_with_replacement_from_finite_nonrecipients",
+  "version": "0.2.0"
+}

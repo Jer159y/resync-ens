@@ -1,0 +1,4 @@
+bank_seed = 310000
+crossed_design_not_iid = true
+physical_seed = 2026121901
+status = "complete"

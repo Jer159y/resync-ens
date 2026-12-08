@@ -1,0 +1,14 @@
+version = "random_only_segment_dynamics_20261203"
+cases = ["duffing", "cdv", "ks200", "rp20", "thomas16"]
+base_intervals = 200
+projection_count = 128
+samples_per_member = 8
+reference_check_draws = 32
+seed = 2026120207
+lag_fractions_of_base = [0.02, 0.10, 0.25]
+minimum_pairs_per_member = 8
+forcing_phase_bins = 24
+reference_quantiles = [0.05, 0.50, 0.95]
+reference_partition = "first half of calibration population-window pool: fixed reference; second half: reference-check ensembles"
+lag_rule = "round fractions of the pre-existing base interval; unique positive lags; never tune on policy contrasts"
+scope = "random-donor fresh-test within-segment diagnostics; fixed sampling, reference and lags; no diagnostic-driven parameter selection"

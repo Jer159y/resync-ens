@@ -1,4 +1,4 @@
-# Preserve evidence bytes across checkouts; no implicit newline conversion.
+# Preserve exact evidence and manifest bytes across checkouts.
 * -text
-*.pdf binary
-*.jld2 binary
+# CSV writers use CRLF; retain bytes and accept that end-of-line convention.
+*.csv whitespace=cr-at-eol

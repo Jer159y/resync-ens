@@ -1,0 +1,1200 @@
+{
+  "version": "0.2.0",
+  "source_method": "resync_random_only_20261203",
+  "records": {
+    "Project.toml": {
+      "source": "outputs/releases/physicad-runtime-source/Project.toml",
+      "source_sha256": "cfa650778cbf3739bd5f3cf837e4ef95fd64f63cace78327cdb47376820018fb",
+      "portable_sha256": "cfa650778cbf3739bd5f3cf837e4ef95fd64f63cace78327cdb47376820018fb"
+    },
+    "Manifest.toml": {
+      "source": "outputs/releases/physicad-runtime-source/Manifest.toml",
+      "source_sha256": "80d30b7b456f847e5b749dfd175fcded6c4cb7226d1dda1294963bb14c51a07a",
+      "portable_sha256": "80d30b7b456f847e5b749dfd175fcded6c4cb7226d1dda1294963bb14c51a07a"
+    },
+    "src/prelude.jl": {
+      "source": "outputs/releases/physicad-runtime-source/src/prelude.jl",
+      "source_sha256": "2ec3d3679403937b60d71210bda69aa2f87e3cfd18bb189b0ba48611fd34a94d",
+      "portable_sha256": "796d9253ac5ed75d8d1d2bfc8c27470b0518be1f88d690dc72819ca22da03efa"
+    },
+    "src/core/esn_utils.jl": {
+      "source": "outputs/releases/physicad-runtime-source/src/core/esn_utils.jl",
+      "source_sha256": "2e4970c05a282161873a5d4e3db1ae323874e79bc2ae19662573f49addf30c19",
+      "portable_sha256": "2e4970c05a282161873a5d4e3db1ae323874e79bc2ae19662573f49addf30c19"
+    },
+    "src/core/training.jl": {
+      "source": "outputs/releases/physicad-runtime-source/src/core/training.jl",
+      "source_sha256": "cde21c7a36c26fa3af1563088d33e23116ea4ea45ec2f1fc5497a0ddbfa51fbd",
+      "portable_sha256": "cde21c7a36c26fa3af1563088d33e23116ea4ea45ec2f1fc5497a0ddbfa51fbd"
+    },
+    "src/core/robust_run.jl": {
+      "source": "outputs/releases/physicad-runtime-source/src/core/robust_run.jl",
+      "source_sha256": "89f2e5b68eb9c052225f64a7ac94a99690dab149a579065a59d5bf91ff1c028c",
+      "portable_sha256": "89f2e5b68eb9c052225f64a7ac94a99690dab149a579065a59d5bf91ff1c028c"
+    },
+    "src/core/packages.jl": {
+      "source": "outputs/releases/physicad-runtime-source/src/core/packages.jl",
+      "source_sha256": "897794d74d24bad683535e35196e7aa3e268e29769960cd6a2838f3c03146c01",
+      "portable_sha256": "897794d74d24bad683535e35196e7aa3e268e29769960cd6a2838f3c03146c01"
+    },
+    "src/health/fidelity_naming.jl": {
+      "source": "outputs/releases/physicad-runtime-source/src/health/fidelity_naming.jl",
+      "source_sha256": "0693615222d3bf3c2f051e898e7c9f93b11c8f28742c8dc624593dc49e3cd5f1",
+      "portable_sha256": "0693615222d3bf3c2f051e898e7c9f93b11c8f28742c8dc624593dc49e3cd5f1"
+    },
+    "src/systems/maooam.jl": {
+      "source": "outputs/releases/physicad-runtime-source/src/systems/maooam.jl",
+      "source_sha256": "47836bd9e81979211e1c7f20f3126cbef453f83a9034094495e34cbb93cce656",
+      "portable_sha256": "47836bd9e81979211e1c7f20f3126cbef453f83a9034094495e34cbb93cce656"
+    },
+    "src/systems/duffing_signature.jl": {
+      "source": "outputs/releases/physicad-runtime-source/src/systems/duffing_signature.jl",
+      "source_sha256": "d4fb10a9d375036aeb903270c659bdc1cfd7955e2cd020059565192a38d11e3e",
+      "portable_sha256": "d4fb10a9d375036aeb903270c659bdc1cfd7955e2cd020059565192a38d11e3e"
+    },
+    "src/systems/qg2.jl": {
+      "source": "outputs/releases/physicad-runtime-source/src/systems/qg2.jl",
+      "source_sha256": "6367106cd14f1783d4fd8e953a2a167e7ec1df16e385e59257e3c62d0e6f52d8",
+      "portable_sha256": "6367106cd14f1783d4fd8e953a2a167e7ec1df16e385e59257e3c62d0e6f52d8"
+    },
+    "src/systems/cdv.jl": {
+      "source": "outputs/releases/physicad-runtime-source/src/systems/cdv.jl",
+      "source_sha256": "601a66df8d46dd63392af210979b823c5753165ea4345b247269bbf90e654826",
+      "portable_sha256": "601a66df8d46dd63392af210979b823c5753165ea4345b247269bbf90e654826"
+    },
+    "src/systems/low_order_qg.jl": {
+      "source": "outputs/releases/physicad-runtime-source/src/systems/low_order_qg.jl",
+      "source_sha256": "8d0275684bd765569d84c082ca87c163a606871d5781570e62532f42fdce2115",
+      "portable_sha256": "8d0275684bd765569d84c082ca87c163a606871d5781570e62532f42fdce2115"
+    },
+    "src/systems/system_specs.jl": {
+      "source": "outputs/releases/physicad-runtime-source/src/systems/system_specs.jl",
+      "source_sha256": "4e381083c2c98276695fcd4fed140abf9ab2e25c7cc34400686a60effa9dc743",
+      "portable_sha256": "4e381083c2c98276695fcd4fed140abf9ab2e25c7cc34400686a60effa9dc743"
+    },
+    "src/engine/feature_extractors.jl": {
+      "source": "outputs/releases/physicad-runtime-source/src/engine/feature_extractors.jl",
+      "source_sha256": "b5cbe97c8825c5d502924b8fcb7e62fdfd485b721cc0d38477ed341059706331",
+      "portable_sha256": "b5cbe97c8825c5d502924b8fcb7e62fdfd485b721cc0d38477ed341059706331"
+    },
+    "src/engine/reservoir_geometry_metrics.jl": {
+      "source": "outputs/releases/physicad-runtime-source/src/engine/reservoir_geometry_metrics.jl",
+      "source_sha256": "d0bfc90051ac5bf110d88b829f64d65a96831fb61418c6921edacf25ee8c7199",
+      "portable_sha256": "d0bfc90051ac5bf110d88b829f64d65a96831fb61418c6921edacf25ee8c7199"
+    },
+    "src/engine/resync_engine.jl": {
+      "source": "outputs/releases/physicad-runtime-source/src/engine/resync_engine.jl",
+      "source_sha256": "a4119263431f288fe2b12f6c195d7adec274ad86580216041c3d118d3c145648",
+      "portable_sha256": "a4119263431f288fe2b12f6c195d7adec274ad86580216041c3d118d3c145648"
+    },
+    "src/engine/segment_metrics.jl": {
+      "source": "outputs/releases/physicad-runtime-source/src/engine/segment_metrics.jl",
+      "source_sha256": "736fa1eec8c7e01c3864a3df26b32e3ea1d5e0d2f81fd01b0b1e12e80f23d7a1",
+      "portable_sha256": "736fa1eec8c7e01c3864a3df26b32e3ea1d5e0d2f81fd01b0b1e12e80f23d7a1"
+    },
+    "src/engine/experimental_selectors.jl": {
+      "source": "outputs/releases/physicad-runtime-source/src/engine/experimental_selectors.jl",
+      "source_sha256": "d657992c3866dddf2e7598293b786f63753361be10c2553e7f4ead69e1f67c0b",
+      "portable_sha256": "d657992c3866dddf2e7598293b786f63753361be10c2553e7f4ead69e1f67c0b"
+    },
+    "src/engine/blind_selection_engine.jl": {
+      "source": "outputs/releases/physicad-runtime-source/src/engine/blind_selection_engine.jl",
+      "source_sha256": "6d58507b4adeb5a260b4f1bc5aa6350148c0605a648c878bd78243986006d06f",
+      "portable_sha256": "6d58507b4adeb5a260b4f1bc5aa6350148c0605a648c878bd78243986006d06f"
+    },
+    "src/engine/reservoir_correction_engine.jl": {
+      "source": "outputs/releases/physicad-runtime-source/src/engine/reservoir_correction_engine.jl",
+      "source_sha256": "6b1d6dbcddb1ca7e1869ee78599faa5183fb43e8660308aab1f59087b5a099f8",
+      "portable_sha256": "6b1d6dbcddb1ca7e1869ee78599faa5183fb43e8660308aab1f59087b5a099f8"
+    },
+    "vendor/DynamicsMetrics/LICENSE": {
+      "source": "outputs/releases/physicad-runtime-source/vendor/DynamicsMetrics/LICENSE",
+      "source_sha256": "0b5408633ca75bd10f792d9f6fb69d5a398e43f758ea4c74f596c914f9660fd2",
+      "portable_sha256": "0b5408633ca75bd10f792d9f6fb69d5a398e43f758ea4c74f596c914f9660fd2"
+    },
+    "vendor/DynamicsMetrics/Project.toml": {
+      "source": "outputs/releases/physicad-runtime-source/vendor/DynamicsMetrics/Project.toml",
+      "source_sha256": "7aafcd00fb50b78b4f5a2a2c6701373f54472c17953d268f6a808c8d809e32cb",
+      "portable_sha256": "7aafcd00fb50b78b4f5a2a2c6701373f54472c17953d268f6a808c8d809e32cb"
+    },
+    "vendor/DynamicsMetrics/src/DynamicsMetrics.jl": {
+      "source": "outputs/releases/physicad-runtime-source/vendor/DynamicsMetrics/src/DynamicsMetrics.jl",
+      "source_sha256": "1453885e4760fac185b7ef31fbcb02d6eeb130bdf4286b26239f5c43f51c7428",
+      "portable_sha256": "1453885e4760fac185b7ef31fbcb02d6eeb130bdf4286b26239f5c43f51c7428"
+    },
+    "vendor/DynamicsMetrics/src/metrics/dynamical.jl": {
+      "source": "outputs/releases/physicad-runtime-source/vendor/DynamicsMetrics/src/metrics/dynamical.jl",
+      "source_sha256": "fa2c23c404a46e7c0c9cf9166dd75474823f2fa3b538ace2dc459d6bc1b6026f",
+      "portable_sha256": "fa2c23c404a46e7c0c9cf9166dd75474823f2fa3b538ace2dc459d6bc1b6026f"
+    },
+    "vendor/DynamicsMetrics/src/metrics/pointwise.jl": {
+      "source": "outputs/releases/physicad-runtime-source/vendor/DynamicsMetrics/src/metrics/pointwise.jl",
+      "source_sha256": "184f84bbc6057d1e9856d61f98c320f8e2af1a0fd87357c09e0eaa6c89a3f1e6",
+      "portable_sha256": "184f84bbc6057d1e9856d61f98c320f8e2af1a0fd87357c09e0eaa6c89a3f1e6"
+    },
+    "vendor/DynamicsMetrics/src/metrics/horizon.jl": {
+      "source": "outputs/releases/physicad-runtime-source/vendor/DynamicsMetrics/src/metrics/horizon.jl",
+      "source_sha256": "ba0ce661f9233faac380b92871015972d9fbeef66b7a84a864db9bbd715573bf",
+      "portable_sha256": "ba0ce661f9233faac380b92871015972d9fbeef66b7a84a864db9bbd715573bf"
+    },
+    "vendor/DynamicsMetrics/src/metrics/statistical.jl": {
+      "source": "outputs/releases/physicad-runtime-source/vendor/DynamicsMetrics/src/metrics/statistical.jl",
+      "source_sha256": "3740dd1c5114b930313d31b879edd36ddb42d847f4c857739390df34fe212e75",
+      "portable_sha256": "3740dd1c5114b930313d31b879edd36ddb42d847f4c857739390df34fe212e75"
+    },
+    "vendor/DynamicsMetrics/src/metrics/temporal.jl": {
+      "source": "outputs/releases/physicad-runtime-source/vendor/DynamicsMetrics/src/metrics/temporal.jl",
+      "source_sha256": "edee803b6286c737a0c021ecd9e2f51db6866911709b73959406ca39bcefd3a3",
+      "portable_sha256": "edee803b6286c737a0c021ecd9e2f51db6866911709b73959406ca39bcefd3a3"
+    },
+    "vendor/DynamicsMetrics/src/ensemble/summaries.jl": {
+      "source": "outputs/releases/physicad-runtime-source/vendor/DynamicsMetrics/src/ensemble/summaries.jl",
+      "source_sha256": "3c04203a09300e4d53f8ced02cb530fde939561197865b7c18021c6f28f523c7",
+      "portable_sha256": "3c04203a09300e4d53f8ced02cb530fde939561197865b7c18021c6f28f523c7"
+    },
+    "vendor/DynamicsMetrics/src/reporting/report.jl": {
+      "source": "outputs/releases/physicad-runtime-source/vendor/DynamicsMetrics/src/reporting/report.jl",
+      "source_sha256": "9e947d802f77591421281c96f4dfc6304d43a90992ea0d63d63f8743bbd0468c",
+      "portable_sha256": "9e947d802f77591421281c96f4dfc6304d43a90992ea0d63d63f8743bbd0468c"
+    },
+    "vendor/DynamicsMetrics/src/reporting/tables.jl": {
+      "source": "outputs/releases/physicad-runtime-source/vendor/DynamicsMetrics/src/reporting/tables.jl",
+      "source_sha256": "a3809aaf4dfc98e5248da7088dd9c30a4e3d7f8ecf4f6f67a06abdf808454a59",
+      "portable_sha256": "a3809aaf4dfc98e5248da7088dd9c30a4e3d7f8ecf4f6f67a06abdf808454a59"
+    },
+    "vendor/DynamicsMetrics/src/core/reductions.jl": {
+      "source": "outputs/releases/physicad-runtime-source/vendor/DynamicsMetrics/src/core/reductions.jl",
+      "source_sha256": "220c5eabc702a8c59e1121cd52f2cd60b54f8212e46d48243ba07d6d86556267",
+      "portable_sha256": "220c5eabc702a8c59e1121cd52f2cd60b54f8212e46d48243ba07d6d86556267"
+    },
+    "vendor/DynamicsMetrics/src/core/validation.jl": {
+      "source": "outputs/releases/physicad-runtime-source/vendor/DynamicsMetrics/src/core/validation.jl",
+      "source_sha256": "038b78379d2bcfeb86f64b1bd06eba7c9c96cc9f90507b8026754efdd48127f5",
+      "portable_sha256": "038b78379d2bcfeb86f64b1bd06eba7c9c96cc9f90507b8026754efdd48127f5"
+    },
+    "vendor/DynamicsMetrics/src/core/abstract_metric.jl": {
+      "source": "outputs/releases/physicad-runtime-source/vendor/DynamicsMetrics/src/core/abstract_metric.jl",
+      "source_sha256": "4ec5810c998165af1bb05a0a9151bc46133b796a6213ce74e66b5a4b4d4eb374",
+      "portable_sha256": "4ec5810c998165af1bb05a0a9151bc46133b796a6213ce74e66b5a4b4d4eb374"
+    },
+    "vendor/DynamicsMetrics/src/core/suites.jl": {
+      "source": "outputs/releases/physicad-runtime-source/vendor/DynamicsMetrics/src/core/suites.jl",
+      "source_sha256": "9181919388579828c403ec5cacea7ea358a96e45f3256e057bd129d23d3c50b9",
+      "portable_sha256": "9181919388579828c403ec5cacea7ea358a96e45f3256e057bd129d23d3c50b9"
+    },
+    "vendor/DynamicsMetrics/src/core/results.jl": {
+      "source": "outputs/releases/physicad-runtime-source/vendor/DynamicsMetrics/src/core/results.jl",
+      "source_sha256": "ac0c1b30ca5bc52b8df32e6c3f3eb96fbf4896d8a999841a9c36906cf27e84ae",
+      "portable_sha256": "ac0c1b30ca5bc52b8df32e6c3f3eb96fbf4896d8a999841a9c36906cf27e84ae"
+    },
+    "kernels/bootstrap.jl": {
+      "source": "outputs/releases/physicad-runtime-source/kernels/bootstrap.jl",
+      "source_sha256": "bfa1631e098fc670593d1278ad1f74f834720a968fe7df3dc0b12a50b98ff047",
+      "portable_sha256": "bfa1631e098fc670593d1278ad1f74f834720a968fe7df3dc0b12a50b98ff047"
+    },
+    "kernels/csv_writer.jl": {
+      "source": "outputs/releases/physicad-runtime-source/kernels/csv_writer.jl",
+      "source_sha256": "371816510e0367c7e1d90762e280cbc3b0a6bf9c0875be96808d0edbc2c6f937",
+      "portable_sha256": "371816510e0367c7e1d90762e280cbc3b0a6bf9c0875be96808d0edbc2c6f937"
+    },
+    "kernels/physics_helpers.jl": {
+      "source": "outputs/releases/physicad-runtime-source/kernels/physics_helpers.jl",
+      "source_sha256": "e3f4850429317ffa5ffa2d810baa31315a85d958bab5b167eb5dfd9190c84320",
+      "portable_sha256": "e3f4850429317ffa5ffa2d810baa31315a85d958bab5b167eb5dfd9190c84320"
+    },
+    "kernels/quick_highdim_systems.jl": {
+      "source": "outputs/releases/physicad-runtime-source/kernels/quick_highdim_systems.jl",
+      "source_sha256": "9219695587650804842a122c336157e4d30a0c496065eecbcd848de67e59ab57",
+      "portable_sha256": "9219695587650804842a122c336157e4d30a0c496065eecbcd848de67e59ab57"
+    },
+    "kernels/highdim_physics.jl": {
+      "source": "outputs/releases/physicad-runtime-source/kernels/highdim_physics.jl",
+      "source_sha256": "b059aeb27e3f129c57f8f78b062bbd2ffc115b838b3268aad688a7ae5ea683a6",
+      "portable_sha256": "b059aeb27e3f129c57f8f78b062bbd2ffc115b838b3268aad688a7ae5ea683a6"
+    },
+    "kernels/resync_v4_metrics.jl": {
+      "source": "outputs/releases/physicad-runtime-source/kernels/resync_v4_metrics.jl",
+      "source_sha256": "61a887ba6e2e9a89343fb87a60b3d41395c28250ac6f365b77734ff87a09170f",
+      "portable_sha256": "61a887ba6e2e9a89343fb87a60b3d41395c28250ac6f365b77734ff87a09170f"
+    },
+    "kernels/resync_v4_evaluator.jl": {
+      "source": "outputs/releases/physicad-runtime-source/kernels/resync_v4_evaluator.jl",
+      "source_sha256": "69a9ad20f01c1a6878249ba24fdba5af89b0325e49f725e2d6286d70cde0f2d3",
+      "portable_sha256": "69a9ad20f01c1a6878249ba24fdba5af89b0325e49f725e2d6286d70cde0f2d3"
+    },
+    "kernels/resync_v4_calibration.jl": {
+      "source": "outputs/releases/physicad-runtime-source/kernels/resync_v4_calibration.jl",
+      "source_sha256": "d943bbd05d668b3f00bb6722ff5e877d8696aaf5118127f3d99ff9ed39bc503e",
+      "portable_sha256": "d943bbd05d668b3f00bb6722ff5e877d8696aaf5118127f3d99ff9ed39bc503e"
+    },
+    "kernels/resync_v4_bo.jl": {
+      "source": "outputs/releases/physicad-runtime-source/kernels/resync_v4_bo.jl",
+      "source_sha256": "6e5f292549a6b1ee8061a35d57838132000ff70fb8d588674abdc60658cc223a",
+      "portable_sha256": "6e5f292549a6b1ee8061a35d57838132000ff70fb8d588674abdc60658cc223a"
+    },
+    "kernels/resync_v4_operational.jl": {
+      "source": "outputs/releases/physicad-runtime-source/kernels/resync_v4_operational.jl",
+      "source_sha256": "3d6fb3a6c6468a31baf5bb42f26577025b77000923f2e5e1b9634abe560e4188",
+      "portable_sha256": "3d6fb3a6c6468a31baf5bb42f26577025b77000923f2e5e1b9634abe560e4188"
+    },
+    "kernels/scheme_bo_core.jl": {
+      "source": "outputs/releases/physicad-runtime-source/kernels/scheme_bo_core.jl",
+      "source_sha256": "29e3091c9a59315c7905ada5613db6678d400885c2c3dd9909ec4ecc1e8304f7",
+      "portable_sha256": "29e3091c9a59315c7905ada5613db6678d400885c2c3dd9909ec4ecc1e8304f7"
+    },
+    "kernels/matched_controls.jl": {
+      "source": "outputs/releases/physicad-runtime-source/kernels/matched_controls.jl",
+      "source_sha256": "82c4f174a607bec13183e3a8d0381ab4cae7f1faa98e9dd0d80e3b3d3e3970a0",
+      "portable_sha256": "82c4f174a607bec13183e3a8d0381ab4cae7f1faa98e9dd0d80e3b3d3e3970a0"
+    },
+    "kernels/segment_dynamics.jl": {
+      "source": "outputs/releases/physicad-runtime-source/kernels/segment_dynamics.jl",
+      "source_sha256": "8ff7bead8cdf6b0632fd9806a9722f59e2c9207dd8a233b67c1b7875906ac923",
+      "portable_sha256": "8ff7bead8cdf6b0632fd9806a9722f59e2c9207dd8a233b67c1b7875906ac923"
+    },
+    "kernels/climatology.jl": {
+      "source": "outputs/releases/physicad-runtime-source/kernels/climatology.jl",
+      "source_sha256": "cd373d21676cd39485022afea207f9c0a2d9b3a70afe612c55ed7e26060f778d",
+      "portable_sha256": "cd373d21676cd39485022afea207f9c0a2d9b3a70afe612c55ed7e26060f778d"
+    },
+    "experiments/common.jl": {
+      "source": "outputs/releases/physicad-runtime-source/experiments/common.jl",
+      "source_sha256": "b691843ff2a047049869e21ee0e0453438ddff8b9c100a7fc2025d3bb07b2b76",
+      "portable_sha256": "d08054a2f82f537f20392a99e4a8d88b81e4c336c83b47381e1241a607fcf14b"
+    },
+    "experiments/physicad_core.jl": {
+      "source": "outputs/releases/physicad-runtime-source/experiments/physicad_core.jl",
+      "source_sha256": "0e494fffeffc0e5e49ba8db9e059921108f8618dc95d2ba0863d49d0e01049a6",
+      "portable_sha256": "0e494fffeffc0e5e49ba8db9e059921108f8618dc95d2ba0863d49d0e01049a6"
+    },
+    "experiments/policy_engine.jl": {
+      "source": "outputs/releases/physicad-runtime-source/experiments/policy_engine.jl",
+      "source_sha256": "78e55659b6e2dc0e3748e24cf1279cddf073e9c32c34598bb620a735f7ee4fbe",
+      "portable_sha256": "78e55659b6e2dc0e3748e24cf1279cddf073e9c32c34598bb620a735f7ee4fbe"
+    },
+    "experiments/shared_forks.jl": {
+      "source": "outputs/releases/physicad-runtime-source/experiments/shared_forks.jl",
+      "source_sha256": "619c51a4dee33ebbec06f488cae74279fa713b2e2bc933928b7a18d9efffe7fc",
+      "portable_sha256": "619c51a4dee33ebbec06f488cae74279fa713b2e2bc933928b7a18d9efffe7fc"
+    },
+    "experiments/run_random_only.jl": {
+      "source": "outputs/releases/physicad-runtime-source/experiments/run_random_only.jl",
+      "source_sha256": "9d5dbb47eb7f21de278db1744ebfcfce0a218923395ddc387080e39a75b54f20",
+      "portable_sha256": "9d38ef7b03bb18a2df3a0e24039c6b08fa17becd74a5c08abbc7b39698d6e526"
+    },
+    "experiments/random_dynamics.jl": {
+      "source": "outputs/releases/physicad-runtime-source/experiments/random_dynamics.jl",
+      "source_sha256": "8d825bee8ef45366972147535c3314237c49436239e54915e83cf3030240c8a6",
+      "portable_sha256": "d86d6889fb4b8939aab8ddef92166798f2dbc7482054583c3ade80f7c72de875"
+    },
+    "experiments/cost_reference.jl": {
+      "source": "outputs/releases/physicad-runtime-source/experiments/cost_reference.jl",
+      "source_sha256": "e83af5685e5ebace276ce4d03e45b7289b7433cf78e333231dde214e79fe1da5",
+      "portable_sha256": "e83af5685e5ebace276ce4d03e45b7289b7433cf78e333231dde214e79fe1da5"
+    },
+    "tests/assignment_tests.jl": {
+      "source": "outputs/releases/physicad-runtime-source/experiments/assignment_tests.jl",
+      "source_sha256": "3fa9806ea851dfd39375ef6c9b3ae21b4392c1980012f12524ea051b67ac1b66",
+      "portable_sha256": "3fa9806ea851dfd39375ef6c9b3ae21b4392c1980012f12524ea051b67ac1b66"
+    },
+    "configs/protocol.toml": {
+      "source": "outputs/releases/physicad-runtime-source/configs/protocol.toml",
+      "source_sha256": "ba026ee8ea3cac4aa3579baf982f67335959acce641e6d1c202acafa298b93f4",
+      "portable_sha256": "ba026ee8ea3cac4aa3579baf982f67335959acce641e6d1c202acafa298b93f4"
+    },
+    "configs/segment_dynamics.toml": {
+      "source": "outputs/releases/physicad-runtime-source/configs/segment_dynamics.toml",
+      "source_sha256": "dbc421806c87f32894a1eee13ad54f174c614ddc4a397d7be8fb120947587dbf",
+      "portable_sha256": "ddb6aaa7a8a64ef627ee069ccffff47a1121cedeea870010d121da8c6782bb9d"
+    },
+    "tests/resync_v4_metrics.jl": {
+      "source": "outputs/releases/resync-ens/tests/resync_v4_metrics.jl",
+      "source_sha256": "cfde36db39e110153aef058133dbc4aa67327ec568004e74a6ab01d5875ccc12",
+      "portable_sha256": "cfde36db39e110153aef058133dbc4aa67327ec568004e74a6ab01d5875ccc12"
+    },
+    "tests/resync_v4_evaluator.jl": {
+      "source": "outputs/releases/resync-ens/tests/resync_v4_evaluator.jl",
+      "source_sha256": "2c08b3eafb94ec5ce85fd0a8cc6b8dcf5bf8d3bface4b71eafe7ff7e5adb3391",
+      "portable_sha256": "2c08b3eafb94ec5ce85fd0a8cc6b8dcf5bf8d3bface4b71eafe7ff7e5adb3391"
+    },
+    "tests/resync_v4_calibration.jl": {
+      "source": "outputs/releases/resync-ens/tests/resync_v4_calibration.jl",
+      "source_sha256": "80a695393e9f6902c2f4a849f51ddbb010b06ecde40f2d40f65d9da2a5d6059e",
+      "portable_sha256": "80a695393e9f6902c2f4a849f51ddbb010b06ecde40f2d40f65d9da2a5d6059e"
+    },
+    "tests/resync_v4_bo.jl": {
+      "source": "outputs/releases/resync-ens/tests/resync_v4_bo.jl",
+      "source_sha256": "217ed8f9851fd65c381460eddfb5e65637fee90cf88c9021d0683a03d31e8a3d",
+      "portable_sha256": "217ed8f9851fd65c381460eddfb5e65637fee90cf88c9021d0683a03d31e8a3d"
+    },
+    "experiments/data_and_calibration.jl": {
+      "source": "outputs/releases/resync-ens/experiments/data_and_calibration.jl",
+      "source_sha256": "c1d3b7c94e8a8a967f2efea09ac02bfc298fbbbacfa1e0f3b4ad4363c464c913",
+      "portable_sha256": "2e4033ddd7382e9755671d8a35e9274583a36f38bcdfc5e5200ce8919ef8bbfa"
+    },
+    "paper/layouts/factorial_detail_figure.tex": {
+      "source": "paper/versions/physicad/generated/factorial_detail_figure.tex",
+      "source_sha256": "1440ff543432fc40c988460cc2da7c9bbb9a6b98665f404c6614ff15eaa98000",
+      "portable_sha256": "573078e1ff418c9db6d3fbbb907efcc2e4dfb304cbc6c876c7e7f8f5d4111054"
+    },
+    "paper/layouts/primary_table.tex": {
+      "source": "paper/versions/physicad/generated/primary_table.tex",
+      "source_sha256": "31ad5be312f047d094dbb3ec29f3d85bc051f4ff2137ecfe2f01fd37e4cf49c5",
+      "portable_sha256": "31ad5be312f047d094dbb3ec29f3d85bc051f4ff2137ecfe2f01fd37e4cf49c5"
+    },
+    "paper/layouts/replication_figure.tex": {
+      "source": "paper/versions/physicad/generated/replication_figure.tex",
+      "source_sha256": "cd7979423eebbf710754cb096dffeebc189e431bf0fe4f6e03576cbb178d435f",
+      "portable_sha256": "ffa490b01801a19e251e3ba065d4e4ba7f598834c3c75f50be918c94a87cb1e8"
+    },
+    "paper/layouts/selection_table.tex": {
+      "source": "paper/versions/physicad/generated/selection_table.tex",
+      "source_sha256": "babacdbcd5a0a47d36764f2a847b51bc0ecef9c5bb051e4e8f46a13d4b06df8d",
+      "portable_sha256": "babacdbcd5a0a47d36764f2a847b51bc0ecef9c5bb051e4e8f46a13d4b06df8d"
+    },
+    "paper/layouts/timeline_figure.tex": {
+      "source": "paper/versions/physicad/generated/timeline_figure.tex",
+      "source_sha256": "e30ad0d63d4edc1dc9f2cc863acb9ef6645f1b4157a863d12b45b99371facff9",
+      "portable_sha256": "d428dbf08c36043804167e2db2a7f5cf6558dd2f7bf8ddfc6b160e40b2209a11"
+    },
+    "paper/layouts/long_table.tex": {
+      "source": "paper/versions/physicad/generated/long_table.tex",
+      "source_sha256": "aa0bdd35ebe181b68fb9339c8b21bdea23fefb73626f4d6ccc0596f19dc38a47",
+      "portable_sha256": "aa0bdd35ebe181b68fb9339c8b21bdea23fefb73626f4d6ccc0596f19dc38a47"
+    },
+    "paper/body.tex": {
+      "source": "paper/versions/physicad/generated/body.tex",
+      "source_sha256": "589e14219ff7d51df13145598830dccb01a9ff6f814d0a1ab5d4540c810a1c82",
+      "portable_sha256": "5e37b17a04b4e4eff680ab81c70740cb32a2bf8c2bb73ac3309ada2733f297b9"
+    },
+    "paper/layouts/climatology_table.tex": {
+      "source": "paper/versions/physicad/generated/climatology_table.tex",
+      "source_sha256": "4fe563917b6f51b09b6f0805c82a3cd401b573e7e7d1b03c45abfea1eed63eaf",
+      "portable_sha256": "4fe563917b6f51b09b6f0805c82a3cd401b573e7e7d1b03c45abfea1eed63eaf"
+    },
+    "paper/layouts/allocation_figure.tex": {
+      "source": "paper/versions/physicad/generated/allocation_figure.tex",
+      "source_sha256": "6fce9716f0274b5afa7df770b548ac8f2c1eb37a1fbb61a5478de91f1b704c23",
+      "portable_sha256": "b2781e9835333560a8facd785da2f5c9731fd0a0fab40f0d01e3844ac5eac90f"
+    },
+    "paper/layouts/coverage_table.tex": {
+      "source": "paper/versions/physicad/generated/coverage_table.tex",
+      "source_sha256": "0cc838998c3c047c00e292bd1afcffe6680d55b8855b744f95046f0e1c174799",
+      "portable_sha256": "0cc838998c3c047c00e292bd1afcffe6680d55b8855b744f95046f0e1c174799"
+    },
+    "paper/manuscript.tex": {
+      "source": "paper/resync_main_physicad.tex",
+      "source_sha256": "3167cbae279c8285cf736329db1b9a3398ae5301b646f8ceec75929d138e8a48",
+      "portable_sha256": "754abd90b329341fad27bd79673988c5ea0cc877a95875a430aec4aeada15c38"
+    },
+    "paper/layouts/mechanism_figure.tex": {
+      "source": "paper/versions/physicad/generated/mechanism_figure.tex",
+      "source_sha256": "8574012735815b0a405f09e34a0431fa38497c6708a202a5c3f2bb63349c1ddf",
+      "portable_sha256": "43a1bd9e7f55cc736f6debeba6de76cec4e3e29efb28b43c290fc33430610bcb"
+    },
+    "paper/layouts/training_table.tex": {
+      "source": "paper/versions/physicad/generated/training_table.tex",
+      "source_sha256": "2e65253761d17e15ba9a62b9922e628ecaa9903975dac699366617d070231f19",
+      "portable_sha256": "2e65253761d17e15ba9a62b9922e628ecaa9903975dac699366617d070231f19"
+    },
+    "paper/panel_macros.tex": {
+      "source": "paper/tex/resync_panel_macros.tex",
+      "source_sha256": "f4ce2430cda7b606a0bb99158d879ba21e8ff15074ee761db6ba1c219e0222ab",
+      "portable_sha256": "f4ce2430cda7b606a0bb99158d879ba21e8ff15074ee761db6ba1c219e0222ab"
+    },
+    "paper/layouts/dynamics_table.tex": {
+      "source": "paper/versions/physicad/generated/dynamics_table.tex",
+      "source_sha256": "07ca0809ccf0ef9b75d1fa37bca2321a5fa3f501f5c7d95f0fe85b783e1ac18d",
+      "portable_sha256": "07ca0809ccf0ef9b75d1fa37bca2321a5fa3f501f5c7d95f0fe85b783e1ac18d"
+    },
+    "paper/layouts/recipient_detail_figure.tex": {
+      "source": "paper/versions/physicad/generated/recipient_detail_figure.tex",
+      "source_sha256": "c663031aa8018183d53aa5990ee8f5ffd7b14e251fb0362d9c40e8226c60f914",
+      "portable_sha256": "e21b5c1205e3b47de394cf8516fd69a07fc173b6c56fadf8a252315ce051fcc9"
+    },
+    "paper/layouts/source_detail_figure.tex": {
+      "source": "paper/versions/physicad/generated/source_detail_figure.tex",
+      "source_sha256": "f881a895026205c7ef4b095c64dd428ad41f2051e97103c26a22a9007affd6e1",
+      "portable_sha256": "0f5fb7a24fd4a1c7d154e43877c7be3a390676ec8ba5d02d896a21d38e272619"
+    },
+    "paper/layouts/long_figure.tex": {
+      "source": "paper/versions/physicad/generated/long_figure.tex",
+      "source_sha256": "fea0ba0d0350c3ec9207277c0706b32163d5b2cc8e9c55a3c507a36015ee2b64",
+      "portable_sha256": "a7cab0cf2a879e552d94c39748c5e2a8928402df2451d2ec2dd1d135b2328c9e"
+    },
+    "paper/abstract.tex": {
+      "source": "paper/versions/physicad/random_only_abstract.tex",
+      "source_sha256": "ead45b0fb5828d4a7f10784fdc6889f71c86c4478b7be6952d3fd1a302f094cc",
+      "portable_sha256": "ead45b0fb5828d4a7f10784fdc6889f71c86c4478b7be6952d3fd1a302f094cc"
+    },
+    "paper/layouts/event_detail_figure.tex": {
+      "source": "paper/versions/physicad/generated/event_detail_figure.tex",
+      "source_sha256": "ab4b3cd548dfe1b2e56c5117b1768a3c1526f94318ef4aa28a67ca1e02048bdc",
+      "portable_sha256": "7bfb41aaada4d3c48dc6e3b5695a66c6bd3ee64372650149c97d2a3e2286bed7"
+    },
+    "paper/layouts/length_figure.tex": {
+      "source": "paper/versions/physicad/generated/length_figure.tex",
+      "source_sha256": "05306813716761781b237fd2bdd30d5955df9cc08292697927516a39a44bd780",
+      "portable_sha256": "7eee3093c647429be641e3994833933b42f5368e351bcc052ec89e31200074ff"
+    },
+    "paper/figures/panels/event_rp20_crps.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/event_rp20_crps.pdf",
+      "source_sha256": "8f6f0d8246e8bf0a8f736ca8a63b7224dc431c236810b2ac1096de326712228e",
+      "portable_sha256": "8f6f0d8246e8bf0a8f736ca8a63b7224dc431c236810b2ac1096de326712228e"
+    },
+    "paper/figures/panels/allocation_thomas16_counts.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/allocation_thomas16_counts.pdf",
+      "source_sha256": "85b71a026cd26830bc3cce96ee22066f44ea0b71ee03a52759011daf263df4ee",
+      "portable_sha256": "85b71a026cd26830bc3cce96ee22066f44ea0b71ee03a52759011daf263df4ee"
+    },
+    "paper/figures/panels/factorial_ks200_crps.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/factorial_ks200_crps.pdf",
+      "source_sha256": "0a6b3a02e6f994184bdb8c7ee480705facf14ffc2934f7bae0933702aae0c3da",
+      "portable_sha256": "0a6b3a02e6f994184bdb8c7ee480705facf14ffc2934f7bae0933702aae0c3da"
+    },
+    "paper/figures/panels/length_duffing_operation_minutes.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/length_duffing_operation_minutes.pdf",
+      "source_sha256": "fda92b0878c96427c624eada28c325ced6739e52e8a10d72d5910c5706eddfb8",
+      "portable_sha256": "fda92b0878c96427c624eada28c325ced6739e52e8a10d72d5910c5706eddfb8"
+    },
+    "paper/figures/panels/length_duffing_crps.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/length_duffing_crps.pdf",
+      "source_sha256": "4c7d502c5bce290c66b7ec4fd0ff8075b89167a618405e995dd5a3973b90e7c3",
+      "portable_sha256": "4c7d502c5bce290c66b7ec4fd0ff8075b89167a618405e995dd5a3973b90e7c3"
+    },
+    "paper/figures/panels/allocation_cdv_counts.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/allocation_cdv_counts.pdf",
+      "source_sha256": "b6f35365c4a58f2b19ef99d3273a61a0d61a08af604968cd83b0caa49940cde9",
+      "portable_sha256": "b6f35365c4a58f2b19ef99d3273a61a0d61a08af604968cd83b0caa49940cde9"
+    },
+    "paper/figures/panels/factorial_cdv_crps.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/factorial_cdv_crps.pdf",
+      "source_sha256": "ea1ad8bc9f4adbe873585248103f49fcf8b7518e33e077ac2c4e0f6557f4254d",
+      "portable_sha256": "ea1ad8bc9f4adbe873585248103f49fcf8b7518e33e077ac2c4e0f6557f4254d"
+    },
+    "paper/figures/panels/length_rp20_crps.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/length_rp20_crps.pdf",
+      "source_sha256": "83cd1c952153b6ed19adc968f49e356d97077db2510740fd7c4c462a7eb898b4",
+      "portable_sha256": "83cd1c952153b6ed19adc968f49e356d97077db2510740fd7c4c462a7eb898b4"
+    },
+    "paper/figures/panels/length_rp20_operation_minutes.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/length_rp20_operation_minutes.pdf",
+      "source_sha256": "e993a056cc1ce16fef67986f68b4adc2305b4c93d1c64a48c2acfbcc37b0fbec",
+      "portable_sha256": "e993a056cc1ce16fef67986f68b4adc2305b4c93d1c64a48c2acfbcc37b0fbec"
+    },
+    "paper/figures/panels/snapshot_thomas16_resync.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/snapshot_thomas16_resync.pdf",
+      "source_sha256": "107ff7222653e7545fa3f278184d7d533c98c0ae4bf640ab08adf182bfdd09ef",
+      "portable_sha256": "107ff7222653e7545fa3f278184d7d533c98c0ae4bf640ab08adf182bfdd09ef"
+    },
+    "paper/figures/panels/allocation_ks200_counts.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/allocation_ks200_counts.pdf",
+      "source_sha256": "2de2d78fe1096b564f991216c672ccb9e16072e7ad706047a29f9f84d19469b8",
+      "portable_sha256": "2de2d78fe1096b564f991216c672ccb9e16072e7ad706047a29f9f84d19469b8"
+    },
+    "paper/figures/panels/timeline_ks200_spread.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/timeline_ks200_spread.pdf",
+      "source_sha256": "27cc09f1e928dd553a808e3543b12d86d305c7e8549253cdfc0eb5b5a5f71b36",
+      "portable_sha256": "27cc09f1e928dd553a808e3543b12d86d305c7e8549253cdfc0eb5b5a5f71b36"
+    },
+    "paper/figures/panels/factorial_cdv_w1.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/factorial_cdv_w1.pdf",
+      "source_sha256": "86f2dbb599d9e38501535220835f1e5f697d37e04beccea8592608be38c0f8d6",
+      "portable_sha256": "86f2dbb599d9e38501535220835f1e5f697d37e04beccea8592608be38c0f8d6"
+    },
+    "paper/figures/panels/length_ks200_crps.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/length_ks200_crps.pdf",
+      "source_sha256": "d187b33125ba948bfb2a02c7750c807c87ee6ea82ce5691d6c612d29260ed3ca",
+      "portable_sha256": "d187b33125ba948bfb2a02c7750c807c87ee6ea82ce5691d6c612d29260ed3ca"
+    },
+    "paper/figures/panels/long_detail_spread.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/long_detail_spread.pdf",
+      "source_sha256": "c6dd366632f19901e2044eee4b425bebc685ebfe324186ebb8da53e43e4edc57",
+      "portable_sha256": "c6dd366632f19901e2044eee4b425bebc685ebfe324186ebb8da53e43e4edc57"
+    },
+    "paper/figures/panels/long_cost_interval.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/long_cost_interval.pdf",
+      "source_sha256": "7fc09c040673a3e0694db2b4167a9ea0c7351cb982a25759b0eda847a0ec349c",
+      "portable_sha256": "7fc09c040673a3e0694db2b4167a9ea0c7351cb982a25759b0eda847a0ec349c"
+    },
+    "paper/figures/panels/factorial_ks200_spread.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/factorial_ks200_spread.pdf",
+      "source_sha256": "fae02ab0891322abfe8a2b19a1a7634b3f0ca2e5a79db5723cd8cbe44b6b85c3",
+      "portable_sha256": "fae02ab0891322abfe8a2b19a1a7634b3f0ca2e5a79db5723cd8cbe44b6b85c3"
+    },
+    "paper/figures/panels/length_thomas16_w1.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/length_thomas16_w1.pdf",
+      "source_sha256": "7230e0fc0191e8ee13e1ae61fb05bd24b071ee7ce01f59fec57a730080bb368d",
+      "portable_sha256": "7230e0fc0191e8ee13e1ae61fb05bd24b071ee7ce01f59fec57a730080bb368d"
+    },
+    "paper/figures/panels/long_comparison_spread.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/long_comparison_spread.pdf",
+      "source_sha256": "9c9686c19952166942e019175a0ea9e7f0bf4763f3cc6600168293677d04d356",
+      "portable_sha256": "9c9686c19952166942e019175a0ea9e7f0bf4763f3cc6600168293677d04d356"
+    },
+    "paper/figures/panels/snapshot_cdv_resync.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/snapshot_cdv_resync.pdf",
+      "source_sha256": "231d397edee27e33186bec5a1348dee849ad494e0e444e53af98246db32c20b4",
+      "portable_sha256": "231d397edee27e33186bec5a1348dee849ad494e0e444e53af98246db32c20b4"
+    },
+    "paper/figures/panels/snapshot_ks200_no_correction.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/snapshot_ks200_no_correction.pdf",
+      "source_sha256": "90116578a262f2992f795d65d7f3ea1993a9fcd26a9bc665b81ccbbe2555962b",
+      "portable_sha256": "90116578a262f2992f795d65d7f3ea1993a9fcd26a9bc665b81ccbbe2555962b"
+    },
+    "paper/figures/panels/allocation_rp20_counts.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/allocation_rp20_counts.pdf",
+      "source_sha256": "7ede0f374b1c129b184b79093bf4387e5a1aafb39f32e0182abfe43f26d7404f",
+      "portable_sha256": "7ede0f374b1c129b184b79093bf4387e5a1aafb39f32e0182abfe43f26d7404f"
+    },
+    "paper/figures/panels/recipient_summary_w1.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/recipient_summary_w1.pdf",
+      "source_sha256": "05876514b6c828e25c6ec4a110cc48923e31dec718ade1cf5708472b995a43ed",
+      "portable_sha256": "05876514b6c828e25c6ec4a110cc48923e31dec718ade1cf5708472b995a43ed"
+    },
+    "paper/figures/panels/allocation_ks200_schedule.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/allocation_ks200_schedule.pdf",
+      "source_sha256": "05a0bf0ef765561d3b423df495fd0f4c7946a8dc055bfd2b46da2dff96fa11a3",
+      "portable_sha256": "05a0bf0ef765561d3b423df495fd0f4c7946a8dc055bfd2b46da2dff96fa11a3"
+    },
+    "paper/figures/panels/event_thomas16_w1.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/event_thomas16_w1.pdf",
+      "source_sha256": "eaada777f3aa6ecaaf96460bc57b95d3bebd01277032de71692791500e857e61",
+      "portable_sha256": "eaada777f3aa6ecaaf96460bc57b95d3bebd01277032de71692791500e857e61"
+    },
+    "paper/figures/panels/allocation_cdv_schedule.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/allocation_cdv_schedule.pdf",
+      "source_sha256": "12f63af782cebe83fb6d84888ddfc4ff5ba15735653592d7d962bd2c946b2f4a",
+      "portable_sha256": "12f63af782cebe83fb6d84888ddfc4ff5ba15735653592d7d962bd2c946b2f4a"
+    },
+    "paper/figures/panels/mechanism_summary_repeated.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/mechanism_summary_repeated.pdf",
+      "source_sha256": "822c6e66095d1e20359fcc49fc9b24f5419422f92eadd9711bd0b13bdc881edb",
+      "portable_sha256": "822c6e66095d1e20359fcc49fc9b24f5419422f92eadd9711bd0b13bdc881edb"
+    },
+    "paper/figures/panels/timeline_thomas16_crps.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/timeline_thomas16_crps.pdf",
+      "source_sha256": "45f8e72d33d79a786826d55b4efedff58979c9a6e1b78503e435f786fb59bca0",
+      "portable_sha256": "45f8e72d33d79a786826d55b4efedff58979c9a6e1b78503e435f786fb59bca0"
+    },
+    "paper/figures/panels/timeline_duffing_w1.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/timeline_duffing_w1.pdf",
+      "source_sha256": "c7e5a2c10eed62249d5911669606ef2c988e06a00b554fa2f58d5dcf60f731b0",
+      "portable_sha256": "c7e5a2c10eed62249d5911669606ef2c988e06a00b554fa2f58d5dcf60f731b0"
+    },
+    "paper/figures/panels/factorial_rp20_crps.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/factorial_rp20_crps.pdf",
+      "source_sha256": "6bc6eb5372128e2c322fbdea6e0c42d991160f16aec22c40c495f4d2ea34b3db",
+      "portable_sha256": "6bc6eb5372128e2c322fbdea6e0c42d991160f16aec22c40c495f4d2ea34b3db"
+    },
+    "paper/figures/panels/event_duffing_crps.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/event_duffing_crps.pdf",
+      "source_sha256": "df0617c779619452f67e83f5c1400c62549bd761955e3d38be6fb048eef2b627",
+      "portable_sha256": "df0617c779619452f67e83f5c1400c62549bd761955e3d38be6fb048eef2b627"
+    },
+    "paper/figures/panels/event_ks200_crps.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/event_ks200_crps.pdf",
+      "source_sha256": "e192ee29cfbeb2f00275667543391b4d5be87b6aae0c6e6ab108460097be5179",
+      "portable_sha256": "e192ee29cfbeb2f00275667543391b4d5be87b6aae0c6e6ab108460097be5179"
+    },
+    "paper/figures/panels/allocation_rp20_schedule.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/allocation_rp20_schedule.pdf",
+      "source_sha256": "40558a5cce7b1d640a117eed42b86fdc6d1c47dc3ae9e053dbf099d4baedfcef",
+      "portable_sha256": "40558a5cce7b1d640a117eed42b86fdc6d1c47dc3ae9e053dbf099d4baedfcef"
+    },
+    "paper/figures/panels/recipient_summary_crps.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/recipient_summary_crps.pdf",
+      "source_sha256": "29e01d9ae52850b1452cadbbae4ea35754e071b5f26708815686cfc0a92bbedb",
+      "portable_sha256": "29e01d9ae52850b1452cadbbae4ea35754e071b5f26708815686cfc0a92bbedb"
+    },
+    "paper/figures/panels/long_detail_w1.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/long_detail_w1.pdf",
+      "source_sha256": "dae2ae40de115c81e0b087047b7013f1b865d767855952ee1ac8d6410d71003e",
+      "portable_sha256": "dae2ae40de115c81e0b087047b7013f1b865d767855952ee1ac8d6410d71003e"
+    },
+    "paper/figures/panels/event_rp20_w1.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/event_rp20_w1.pdf",
+      "source_sha256": "3c30871f9479170b4721dcd2918fd543b609492ed454f8521b727e2a23eff262",
+      "portable_sha256": "3c30871f9479170b4721dcd2918fd543b609492ed454f8521b727e2a23eff262"
+    },
+    "paper/figures/panels/factorial_duffing_crps.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/factorial_duffing_crps.pdf",
+      "source_sha256": "fdd7f296efac62964c9c6f0b08981a4e24344a512521dbb2c745672025dd0642",
+      "portable_sha256": "fdd7f296efac62964c9c6f0b08981a4e24344a512521dbb2c745672025dd0642"
+    },
+    "paper/figures/panels/allocation_duffing_counts.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/allocation_duffing_counts.pdf",
+      "source_sha256": "cf485f99871f13d061d376b703bde09e771d9b6af0ea36b7441fd0cdec4bfc39",
+      "portable_sha256": "cf485f99871f13d061d376b703bde09e771d9b6af0ea36b7441fd0cdec4bfc39"
+    },
+    "paper/figures/panels/source_summary_crps.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/source_summary_crps.pdf",
+      "source_sha256": "e5fe12b922a6d528f4e41a33b811fd35553178658793a2de8af1de178f79bbf5",
+      "portable_sha256": "e5fe12b922a6d528f4e41a33b811fd35553178658793a2de8af1de178f79bbf5"
+    },
+    "paper/figures/panels/snapshot_duffing_no_correction.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/snapshot_duffing_no_correction.pdf",
+      "source_sha256": "28721bdb9f8f33f2007e55286e8d9ec63981353655861850905d6e4930c5e184",
+      "portable_sha256": "28721bdb9f8f33f2007e55286e8d9ec63981353655861850905d6e4930c5e184"
+    },
+    "paper/figures/panels/replication_w1.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/replication_w1.pdf",
+      "source_sha256": "001a765e8991d46f0efcd248e7be5f376d208e43b3126ce2767433820024ce70",
+      "portable_sha256": "001a765e8991d46f0efcd248e7be5f376d208e43b3126ce2767433820024ce70"
+    },
+    "paper/figures/panels/timeline_ks200_w1.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/timeline_ks200_w1.pdf",
+      "source_sha256": "68ea761153e896580d99e5b94bc623e9e0b5bd316149a4b0f6bb2c52e819513f",
+      "portable_sha256": "68ea761153e896580d99e5b94bc623e9e0b5bd316149a4b0f6bb2c52e819513f"
+    },
+    "paper/figures/panels/timeline_rp20_crps.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/timeline_rp20_crps.pdf",
+      "source_sha256": "5413f3da7d74c7ae2375cb01bbcd47ae6239f604387ea0882939cb8ea5e712de",
+      "portable_sha256": "5413f3da7d74c7ae2375cb01bbcd47ae6239f604387ea0882939cb8ea5e712de"
+    },
+    "paper/figures/concept.pdf": {
+      "source": "paper/versions/physicad/figures/fig01.pdf",
+      "source_sha256": "6f5b1f1632bd88f51b20b92575f1fde0f1ce6459472af388c0b88dd0f59b0ba3",
+      "portable_sha256": "6f5b1f1632bd88f51b20b92575f1fde0f1ce6459472af388c0b88dd0f59b0ba3"
+    },
+    "paper/figures/panels/mechanism_summary_fork.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/mechanism_summary_fork.pdf",
+      "source_sha256": "8720c798f93106d487643096fe8422c9c89bd74f748a44693f2128311d609a7c",
+      "portable_sha256": "8720c798f93106d487643096fe8422c9c89bd74f748a44693f2128311d609a7c"
+    },
+    "paper/figures/panels/event_cdv_w1.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/event_cdv_w1.pdf",
+      "source_sha256": "9e78a1ea032385c5ecf43a449b7bd78d34c3290ab24e4185e54ea46778c96dc0",
+      "portable_sha256": "9e78a1ea032385c5ecf43a449b7bd78d34c3290ab24e4185e54ea46778c96dc0"
+    },
+    "paper/figures/panels/factorial_thomas16_w1.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/factorial_thomas16_w1.pdf",
+      "source_sha256": "a7e7b53602221e438d74c95537d992619c81206a82ab4cf1eb13dd03f73350ce",
+      "portable_sha256": "a7e7b53602221e438d74c95537d992619c81206a82ab4cf1eb13dd03f73350ce"
+    },
+    "paper/figures/panels/factorial_duffing_spread.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/factorial_duffing_spread.pdf",
+      "source_sha256": "80d15a67754c6a2d1f6cc2930bfd4d7d1efaa76fa0baf7cd20a5f9613b68e3ac",
+      "portable_sha256": "80d15a67754c6a2d1f6cc2930bfd4d7d1efaa76fa0baf7cd20a5f9613b68e3ac"
+    },
+    "paper/figures/panels/allocation_duffing_schedule.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/allocation_duffing_schedule.pdf",
+      "source_sha256": "dd5190bbd4df8f8338576f9f749b896d25313b14298b02fa8a968c29187580f6",
+      "portable_sha256": "dd5190bbd4df8f8338576f9f749b896d25313b14298b02fa8a968c29187580f6"
+    },
+    "paper/figures/panels/factorial_rp20_w1.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/factorial_rp20_w1.pdf",
+      "source_sha256": "25581139a720e07025bebbd3e99b7156d22c6128a4f99eb4fe5207709a17325f",
+      "portable_sha256": "25581139a720e07025bebbd3e99b7156d22c6128a4f99eb4fe5207709a17325f"
+    },
+    "paper/figures/panels/long_cost_cumulative.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/long_cost_cumulative.pdf",
+      "source_sha256": "ec46d194752fb8c1ae095dbd216b72ef863f2f7a868b3769fa4401f219d88fa1",
+      "portable_sha256": "ec46d194752fb8c1ae095dbd216b72ef863f2f7a868b3769fa4401f219d88fa1"
+    },
+    "paper/figures/panels/length_rp20_w1.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/length_rp20_w1.pdf",
+      "source_sha256": "85241e74613af04fc29f6c31d1b9e90d44e26088b5010eb44cb04873545979f3",
+      "portable_sha256": "85241e74613af04fc29f6c31d1b9e90d44e26088b5010eb44cb04873545979f3"
+    },
+    "paper/figures/panels/event_ks200_w1.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/event_ks200_w1.pdf",
+      "source_sha256": "383a37dfb9d8aae61802cd6ff366b9dd55f1ec1e91af56768f07c4c8de476b33",
+      "portable_sha256": "383a37dfb9d8aae61802cd6ff366b9dd55f1ec1e91af56768f07c4c8de476b33"
+    },
+    "paper/figures/panels/snapshot_rp20_resync.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/snapshot_rp20_resync.pdf",
+      "source_sha256": "120416f60f89a93a4a2b02182b9a0fec56b500585a3877fb2e5e689f31bee0da",
+      "portable_sha256": "120416f60f89a93a4a2b02182b9a0fec56b500585a3877fb2e5e689f31bee0da"
+    },
+    "paper/figures/panels/snapshot_cdv_no_correction.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/snapshot_cdv_no_correction.pdf",
+      "source_sha256": "b5a3eee53fe4c5d30c050a94154bd4c1d234f1b81be49cdf2adf6b050e744263",
+      "portable_sha256": "b5a3eee53fe4c5d30c050a94154bd4c1d234f1b81be49cdf2adf6b050e744263"
+    },
+    "paper/figures/panels/timeline_ks200_crps.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/timeline_ks200_crps.pdf",
+      "source_sha256": "cc84ca52c335b3b885239365f2c667410b6fccb1278ad4fb151897b453b1ab1c",
+      "portable_sha256": "cc84ca52c335b3b885239365f2c667410b6fccb1278ad4fb151897b453b1ab1c"
+    },
+    "paper/figures/panels/long_comparison_w1.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/long_comparison_w1.pdf",
+      "source_sha256": "6303ace175294be55b4d45ea37a704677451074bfb7cad176d51e820eb1bfb90",
+      "portable_sha256": "6303ace175294be55b4d45ea37a704677451074bfb7cad176d51e820eb1bfb90"
+    },
+    "paper/figures/panels/source_summary_w1.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/source_summary_w1.pdf",
+      "source_sha256": "6ad710679c6a8c8ba1de0adf2261fa8924beafce1eef4072a53a4855eae21aed",
+      "portable_sha256": "6ad710679c6a8c8ba1de0adf2261fa8924beafce1eef4072a53a4855eae21aed"
+    },
+    "paper/figures/panels/replication_spread_loss.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/replication_spread_loss.pdf",
+      "source_sha256": "d592f50c77dd268f02417d49bd0814e9639584f38c539adb2b16dbdb416bc9f6",
+      "portable_sha256": "d592f50c77dd268f02417d49bd0814e9639584f38c539adb2b16dbdb416bc9f6"
+    },
+    "paper/figures/panels/length_thomas16_spread.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/length_thomas16_spread.pdf",
+      "source_sha256": "dde5b999a377b4ff3401579ace690f2a22143cc659da305415c1f287eebcf80e",
+      "portable_sha256": "dde5b999a377b4ff3401579ace690f2a22143cc659da305415c1f287eebcf80e"
+    },
+    "paper/figures/panels/timeline_cdv_w1.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/timeline_cdv_w1.pdf",
+      "source_sha256": "f585436c8224fe7075ea64044b12d459dcd6f5f25617358c0c9c13883442a2e2",
+      "portable_sha256": "f585436c8224fe7075ea64044b12d459dcd6f5f25617358c0c9c13883442a2e2"
+    },
+    "paper/figures/panels/factorial_thomas16_spread.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/factorial_thomas16_spread.pdf",
+      "source_sha256": "b25e7ac0a0fb324e4e678ef6dbf8a2d5c00742d0c4198b5e61fa0f7efedda373",
+      "portable_sha256": "b25e7ac0a0fb324e4e678ef6dbf8a2d5c00742d0c4198b5e61fa0f7efedda373"
+    },
+    "paper/figures/panels/snapshot_thomas16_no_correction.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/snapshot_thomas16_no_correction.pdf",
+      "source_sha256": "3cc02679f741e63aa307ba0b9921e2340088b2be470b28b5874cb07566dd93f7",
+      "portable_sha256": "3cc02679f741e63aa307ba0b9921e2340088b2be470b28b5874cb07566dd93f7"
+    },
+    "paper/figures/panels/length_ks200_operation_minutes.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/length_ks200_operation_minutes.pdf",
+      "source_sha256": "121cc1bce97eb38e57f2d4352f0442312a10a11790d58699d707296fb2f7cbdb",
+      "portable_sha256": "121cc1bce97eb38e57f2d4352f0442312a10a11790d58699d707296fb2f7cbdb"
+    },
+    "paper/figures/panels/factorial_thomas16_crps.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/factorial_thomas16_crps.pdf",
+      "source_sha256": "49f297b15227d74179a0c4728554be224738317de47b70228d6cf7a6c85e34f9",
+      "portable_sha256": "49f297b15227d74179a0c4728554be224738317de47b70228d6cf7a6c85e34f9"
+    },
+    "paper/figures/panels/replication_crps.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/replication_crps.pdf",
+      "source_sha256": "e3caaf39e8d73e592fec54393c1057c332c3dd0c66ad37b56faaad5efb7ee5f4",
+      "portable_sha256": "e3caaf39e8d73e592fec54393c1057c332c3dd0c66ad37b56faaad5efb7ee5f4"
+    },
+    "paper/figures/panels/length_rp20_spread.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/length_rp20_spread.pdf",
+      "source_sha256": "a548a3a8f11590f1addd5a73cc61196f2197b8cd6e3569e34a593ebcc04beeb5",
+      "portable_sha256": "a548a3a8f11590f1addd5a73cc61196f2197b8cd6e3569e34a593ebcc04beeb5"
+    },
+    "paper/figures/panels/factorial_rp20_spread.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/factorial_rp20_spread.pdf",
+      "source_sha256": "c914ec42e573473aef93174593082be385a80438b4505c60bf57d560c40fe9ab",
+      "portable_sha256": "c914ec42e573473aef93174593082be385a80438b4505c60bf57d560c40fe9ab"
+    },
+    "paper/figures/panels/timeline_thomas16_spread.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/timeline_thomas16_spread.pdf",
+      "source_sha256": "5a80a277337a161eb96212f288d9a3daaa419673420daf23eafb0d4d6118f6a6",
+      "portable_sha256": "5a80a277337a161eb96212f288d9a3daaa419673420daf23eafb0d4d6118f6a6"
+    },
+    "paper/figures/panels/length_cdv_w1.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/length_cdv_w1.pdf",
+      "source_sha256": "f73160d28d2c81a81a6172efd63191ce7ac78a01cbc8f4df430289d39ffa5598",
+      "portable_sha256": "f73160d28d2c81a81a6172efd63191ce7ac78a01cbc8f4df430289d39ffa5598"
+    },
+    "paper/figures/panels/length_ks200_w1.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/length_ks200_w1.pdf",
+      "source_sha256": "bc0b7fd3321e28c36dace212bf32bf292d901435983a452e4ee5d1db8a458d4d",
+      "portable_sha256": "bc0b7fd3321e28c36dace212bf32bf292d901435983a452e4ee5d1db8a458d4d"
+    },
+    "paper/figures/panels/factorial_cdv_spread.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/factorial_cdv_spread.pdf",
+      "source_sha256": "dca9f2f68fae1dc48f62482aebbe434a2d4ed74e1d72a2682439ee9ce86d5ad9",
+      "portable_sha256": "dca9f2f68fae1dc48f62482aebbe434a2d4ed74e1d72a2682439ee9ce86d5ad9"
+    },
+    "paper/figures/panels/timeline_cdv_crps.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/timeline_cdv_crps.pdf",
+      "source_sha256": "4bdb024d8dae6c4e218b9dd3b2caafd24d6af901a84e0c4b7701075fb667e07d",
+      "portable_sha256": "4bdb024d8dae6c4e218b9dd3b2caafd24d6af901a84e0c4b7701075fb667e07d"
+    },
+    "paper/figures/panels/timeline_thomas16_w1.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/timeline_thomas16_w1.pdf",
+      "source_sha256": "165d6924abf684a4dff7844d82d2aab8e70436db1e4ecb72f3de985aaa237fd8",
+      "portable_sha256": "165d6924abf684a4dff7844d82d2aab8e70436db1e4ecb72f3de985aaa237fd8"
+    },
+    "paper/figures/panels/length_cdv_spread.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/length_cdv_spread.pdf",
+      "source_sha256": "de87193b31aa24957756495eb2fe73bd82796b1177a70adc55132f10aa0ce38c",
+      "portable_sha256": "de87193b31aa24957756495eb2fe73bd82796b1177a70adc55132f10aa0ce38c"
+    },
+    "paper/figures/panels/timeline_rp20_spread.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/timeline_rp20_spread.pdf",
+      "source_sha256": "6beb1fa386b1ca9a44a6e89a9b6f9cc8a3c0404ae7cb29da9cffad84014acdf2",
+      "portable_sha256": "6beb1fa386b1ca9a44a6e89a9b6f9cc8a3c0404ae7cb29da9cffad84014acdf2"
+    },
+    "paper/figures/panels/timeline_cdv_spread.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/timeline_cdv_spread.pdf",
+      "source_sha256": "b3c535e9162b6d2a3cba581d600660c7b2b1f755847f6dbb492e6b3bf976dfd6",
+      "portable_sha256": "b3c535e9162b6d2a3cba581d600660c7b2b1f755847f6dbb492e6b3bf976dfd6"
+    },
+    "paper/figures/panels/timeline_rp20_w1.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/timeline_rp20_w1.pdf",
+      "source_sha256": "45305b3895a066b2dc2ed5648c317b4dd6ca64213e43d5646b2cb6a7f8ce4dd2",
+      "portable_sha256": "45305b3895a066b2dc2ed5648c317b4dd6ca64213e43d5646b2cb6a7f8ce4dd2"
+    },
+    "paper/figures/panels/length_duffing_spread.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/length_duffing_spread.pdf",
+      "source_sha256": "489ec22c1607658766e6ec1a69b6278b6d42cf54fb3ff003af014f5b19232b6f",
+      "portable_sha256": "489ec22c1607658766e6ec1a69b6278b6d42cf54fb3ff003af014f5b19232b6f"
+    },
+    "paper/figures/panels/factorial_ks200_w1.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/factorial_ks200_w1.pdf",
+      "source_sha256": "cc4394686b207289e3894fed5f61594a3772a79eb2c9221e74e20a38b1b13f62",
+      "portable_sha256": "cc4394686b207289e3894fed5f61594a3772a79eb2c9221e74e20a38b1b13f62"
+    },
+    "paper/figures/panels/length_cdv_crps.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/length_cdv_crps.pdf",
+      "source_sha256": "8f693e38dab16aee32bd0cb665c385b860e0fdcf7cea0124a0a64cabfcca7a7e",
+      "portable_sha256": "8f693e38dab16aee32bd0cb665c385b860e0fdcf7cea0124a0a64cabfcca7a7e"
+    },
+    "paper/figures/panels/snapshot_duffing_resync.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/snapshot_duffing_resync.pdf",
+      "source_sha256": "6dd6b5461df27376befda66052bad71c84aa84fcb770d321b39ea1bf69769021",
+      "portable_sha256": "6dd6b5461df27376befda66052bad71c84aa84fcb770d321b39ea1bf69769021"
+    },
+    "paper/figures/panels/factorial_duffing_w1.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/factorial_duffing_w1.pdf",
+      "source_sha256": "43881b800bc90ad31779efbe2f6fbf0793189bf9177006cdcf9c85e61026cb5b",
+      "portable_sha256": "43881b800bc90ad31779efbe2f6fbf0793189bf9177006cdcf9c85e61026cb5b"
+    },
+    "paper/figures/panels/long_detail_crps.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/long_detail_crps.pdf",
+      "source_sha256": "e67f9246f7948383048e2528a2de537be3ba6286a5f3e8006de8b360c4178f97",
+      "portable_sha256": "e67f9246f7948383048e2528a2de537be3ba6286a5f3e8006de8b360c4178f97"
+    },
+    "paper/figures/panels/length_duffing_w1.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/length_duffing_w1.pdf",
+      "source_sha256": "8901d46d980697840f0561c63f106a13939a967f3e1b37ee3a3d53c4f8e86c8f",
+      "portable_sha256": "8901d46d980697840f0561c63f106a13939a967f3e1b37ee3a3d53c4f8e86c8f"
+    },
+    "paper/figures/panels/length_ks200_spread.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/length_ks200_spread.pdf",
+      "source_sha256": "99ec0215f8e4b868eee81f498761e35d83ceab8aad193104d3470fd75d553d1d",
+      "portable_sha256": "99ec0215f8e4b868eee81f498761e35d83ceab8aad193104d3470fd75d553d1d"
+    },
+    "paper/figures/panels/event_thomas16_crps.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/event_thomas16_crps.pdf",
+      "source_sha256": "2d5a8e99ffb465a4200903f0c390598224b7ec3a9adbe67eac4db70d78342016",
+      "portable_sha256": "2d5a8e99ffb465a4200903f0c390598224b7ec3a9adbe67eac4db70d78342016"
+    },
+    "paper/figures/panels/snapshot_rp20_no_correction.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/snapshot_rp20_no_correction.pdf",
+      "source_sha256": "7977032eade281e8d1a719c734dc4976608390c5fc1096a97d6f86d196dc512e",
+      "portable_sha256": "7977032eade281e8d1a719c734dc4976608390c5fc1096a97d6f86d196dc512e"
+    },
+    "paper/figures/panels/length_thomas16_operation_minutes.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/length_thomas16_operation_minutes.pdf",
+      "source_sha256": "2d70ba3371022185e8dae127404c6d446c39312c06ae9e19165f4ef56837d04c",
+      "portable_sha256": "2d70ba3371022185e8dae127404c6d446c39312c06ae9e19165f4ef56837d04c"
+    },
+    "paper/figures/panels/event_cdv_crps.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/event_cdv_crps.pdf",
+      "source_sha256": "9e5815efcbd5266aa2bca91b8fb5b96bd9b651a02c5009af9f615f6dffcee265",
+      "portable_sha256": "9e5815efcbd5266aa2bca91b8fb5b96bd9b651a02c5009af9f615f6dffcee265"
+    },
+    "paper/figures/panels/source_summary_spread_loss.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/source_summary_spread_loss.pdf",
+      "source_sha256": "34106769f7ad69ba7de8cd996565c36cae2d572d8ec751f3bd5e58e7e9c17815",
+      "portable_sha256": "34106769f7ad69ba7de8cd996565c36cae2d572d8ec751f3bd5e58e7e9c17815"
+    },
+    "paper/figures/panels/timeline_duffing_spread.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/timeline_duffing_spread.pdf",
+      "source_sha256": "cb0037755f76dc2bd2d0a62adcf1b63b43ee5cefe65c26429f0d01db90931ea9",
+      "portable_sha256": "cb0037755f76dc2bd2d0a62adcf1b63b43ee5cefe65c26429f0d01db90931ea9"
+    },
+    "paper/figures/panels/snapshot_ks200_resync.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/snapshot_ks200_resync.pdf",
+      "source_sha256": "0a9e480ba3c250bae31dbb09c528536ca335413b2f75ed8a7c7a64625a404448",
+      "portable_sha256": "0a9e480ba3c250bae31dbb09c528536ca335413b2f75ed8a7c7a64625a404448"
+    },
+    "paper/figures/panels/timeline_duffing_crps.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/timeline_duffing_crps.pdf",
+      "source_sha256": "ca696bd9ef8d6926edb2a61a47a67f6f215ea5826d4737ae080c673d7c459e44",
+      "portable_sha256": "ca696bd9ef8d6926edb2a61a47a67f6f215ea5826d4737ae080c673d7c459e44"
+    },
+    "paper/figures/panels/allocation_thomas16_schedule.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/allocation_thomas16_schedule.pdf",
+      "source_sha256": "5787ff09448fb226cc587c53dbdd9bde285f16f64c26b0a50e2bd91413110b7a",
+      "portable_sha256": "5787ff09448fb226cc587c53dbdd9bde285f16f64c26b0a50e2bd91413110b7a"
+    },
+    "paper/figures/panels/long_comparison_crps.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/long_comparison_crps.pdf",
+      "source_sha256": "dbc7ebddece2cd94387a9dcbf5441853727936665848416624bf37281483d44c",
+      "portable_sha256": "dbc7ebddece2cd94387a9dcbf5441853727936665848416624bf37281483d44c"
+    },
+    "paper/figures/panels/event_duffing_w1.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/event_duffing_w1.pdf",
+      "source_sha256": "af59a10f1bbf68a9d1aed5d769ff9ee12df954ad24222180adc90adad7037d0e",
+      "portable_sha256": "af59a10f1bbf68a9d1aed5d769ff9ee12df954ad24222180adc90adad7037d0e"
+    },
+    "paper/figures/panels/recipient_summary_spread_loss.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/recipient_summary_spread_loss.pdf",
+      "source_sha256": "090ebc12f4cd746d7baf5da11ef00a189b72c3d9aeefd096f101e46f34047ea7",
+      "portable_sha256": "090ebc12f4cd746d7baf5da11ef00a189b72c3d9aeefd096f101e46f34047ea7"
+    },
+    "paper/figures/panels/length_thomas16_crps.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/length_thomas16_crps.pdf",
+      "source_sha256": "61a3ca597db2d2b843e1c3f556a7768b4eaf1acff94a9fc5ea1bb8cf54dc1018",
+      "portable_sha256": "61a3ca597db2d2b843e1c3f556a7768b4eaf1acff94a9fc5ea1bb8cf54dc1018"
+    },
+    "paper/figures/panels/length_cdv_operation_minutes.pdf": {
+      "source": "paper/versions/physicad/figures/random_only/length_cdv_operation_minutes.pdf",
+      "source_sha256": "22f8c932ee0aadfab7a1f2d7a9d382e9bae78bea22f0ae7898fe640ca4efe5bd",
+      "portable_sha256": "22f8c932ee0aadfab7a1f2d7a9d382e9bae78bea22f0ae7898fe640ca4efe5bd"
+    },
+    "data/snapshots/duffing/complete.toml": {
+      "source": "outputs/research/random_only_paper_20261204/snapshots200/duffing/complete.toml",
+      "source_sha256": "7e3b2c1eb393ee0006a0e6f222804f478495cfe9780022ae20c60601be54ab77",
+      "portable_sha256": "7e3b2c1eb393ee0006a0e6f222804f478495cfe9780022ae20c60601be54ab77"
+    },
+    "data/snapshots/duffing/no_correction_verified.toml": {
+      "source": "outputs/research/random_only_paper_20261204/snapshots200/duffing/no_correction_verified.toml",
+      "source_sha256": "882c50a55d06e0d31948d4a18f494904574e274a79ec1efd31963e537d0d78d5",
+      "portable_sha256": "882c50a55d06e0d31948d4a18f494904574e274a79ec1efd31963e537d0d78d5"
+    },
+    "data/snapshots/duffing/resync_verified.toml": {
+      "source": "outputs/research/random_only_paper_20261204/snapshots200/duffing/resync_verified.toml",
+      "source_sha256": "e11a903c3d49a6c301259e40affdffbd8ba21f90d56fbd5a83efcb38a2953e76",
+      "portable_sha256": "e11a903c3d49a6c301259e40affdffbd8ba21f90d56fbd5a83efcb38a2953e76"
+    },
+    "data/snapshots/duffing/reference.csv": {
+      "source": "outputs/research/random_only_paper_20261204/snapshots200/duffing/reference.csv",
+      "source_sha256": "44f468d0cbf43071de9ba36210c980a935fb42916866c26615bca6249659673b",
+      "portable_sha256": "44f468d0cbf43071de9ba36210c980a935fb42916866c26615bca6249659673b"
+    },
+    "data/snapshots/duffing/truth.csv": {
+      "source": "outputs/research/random_only_paper_20261204/snapshots200/duffing/truth.csv",
+      "source_sha256": "05c6bdd810ac0cd09433080f7a193536d155e8798b12f61ada414fbccf71a9d8",
+      "portable_sha256": "05c6bdd810ac0cd09433080f7a193536d155e8798b12f61ada414fbccf71a9d8"
+    },
+    "data/snapshots/duffing/no_correction_returned.csv": {
+      "source": "outputs/research/random_only_paper_20261204/snapshots200/duffing/no_correction_returned.csv",
+      "source_sha256": "628ebad125f3d1377e5f101c2d3761ce2339455775c5ee3396d7c41a4973001c",
+      "portable_sha256": "628ebad125f3d1377e5f101c2d3761ce2339455775c5ee3396d7c41a4973001c"
+    },
+    "data/snapshots/duffing/resync_returned.csv": {
+      "source": "outputs/research/random_only_paper_20261204/snapshots200/duffing/resync_returned.csv",
+      "source_sha256": "bbf18951aebcfd63c2052526c9dbbf0365bd875c70b973c83a57efa7cc81413d",
+      "portable_sha256": "bbf18951aebcfd63c2052526c9dbbf0365bd875c70b973c83a57efa7cc81413d"
+    },
+    "data/snapshots/cdv/complete.toml": {
+      "source": "outputs/research/random_only_paper_20261204/snapshots200/cdv/complete.toml",
+      "source_sha256": "aac02aeb6e5fb0f24c242f218e54a094118ff796592b3a6d3661dcb4b625bff1",
+      "portable_sha256": "aac02aeb6e5fb0f24c242f218e54a094118ff796592b3a6d3661dcb4b625bff1"
+    },
+    "data/snapshots/cdv/no_correction_verified.toml": {
+      "source": "outputs/research/random_only_paper_20261204/snapshots200/cdv/no_correction_verified.toml",
+      "source_sha256": "a63e48166b8c1fff5cb28ac02c2ae4439dbfbfdc542c65f70d5d054cf417120f",
+      "portable_sha256": "a63e48166b8c1fff5cb28ac02c2ae4439dbfbfdc542c65f70d5d054cf417120f"
+    },
+    "data/snapshots/cdv/resync_verified.toml": {
+      "source": "outputs/research/random_only_paper_20261204/snapshots200/cdv/resync_verified.toml",
+      "source_sha256": "b596a273f6486bcd7e169bec2b1a54632ace5a37eb7debbef705f69a7254ea6b",
+      "portable_sha256": "b596a273f6486bcd7e169bec2b1a54632ace5a37eb7debbef705f69a7254ea6b"
+    },
+    "data/snapshots/cdv/reference.csv": {
+      "source": "outputs/research/random_only_paper_20261204/snapshots200/cdv/reference.csv",
+      "source_sha256": "98dfbe917d32d32cef5fee43cd88e45647df28a392b0d0ebbaa34c15aaff2908",
+      "portable_sha256": "98dfbe917d32d32cef5fee43cd88e45647df28a392b0d0ebbaa34c15aaff2908"
+    },
+    "data/snapshots/cdv/truth.csv": {
+      "source": "outputs/research/random_only_paper_20261204/snapshots200/cdv/truth.csv",
+      "source_sha256": "724f7e48b31f3a9dfec93f9d87057d0d334f801ac2c4649e32b96cf63032302f",
+      "portable_sha256": "724f7e48b31f3a9dfec93f9d87057d0d334f801ac2c4649e32b96cf63032302f"
+    },
+    "data/snapshots/cdv/no_correction_returned.csv": {
+      "source": "outputs/research/random_only_paper_20261204/snapshots200/cdv/no_correction_returned.csv",
+      "source_sha256": "6b9d2fe21ef1aa09576f27dd6bfefdf208618308742a2f7e64026b7f050c3277",
+      "portable_sha256": "6b9d2fe21ef1aa09576f27dd6bfefdf208618308742a2f7e64026b7f050c3277"
+    },
+    "data/snapshots/cdv/resync_returned.csv": {
+      "source": "outputs/research/random_only_paper_20261204/snapshots200/cdv/resync_returned.csv",
+      "source_sha256": "535f5536da96da0c438083afe9c4c8c449d9b6dfc5f053b120df1802a0ca4381",
+      "portable_sha256": "535f5536da96da0c438083afe9c4c8c449d9b6dfc5f053b120df1802a0ca4381"
+    },
+    "data/snapshots/ks200/complete.toml": {
+      "source": "outputs/research/random_only_paper_20261204/snapshots200/ks200/complete.toml",
+      "source_sha256": "8f14e2381fc32a84b363a2c2be312636faea1786b9dbbc71ebb7d8b202428b67",
+      "portable_sha256": "8f14e2381fc32a84b363a2c2be312636faea1786b9dbbc71ebb7d8b202428b67"
+    },
+    "data/snapshots/ks200/no_correction_verified.toml": {
+      "source": "outputs/research/random_only_paper_20261204/snapshots200/ks200/no_correction_verified.toml",
+      "source_sha256": "71c73185712b936888f0331267691dbf11b4306af2d962f44b292ed153c75f29",
+      "portable_sha256": "71c73185712b936888f0331267691dbf11b4306af2d962f44b292ed153c75f29"
+    },
+    "data/snapshots/ks200/resync_verified.toml": {
+      "source": "outputs/research/random_only_paper_20261204/snapshots200/ks200/resync_verified.toml",
+      "source_sha256": "8c04b9babcd39dd66aa779e01045a163a38457a0be1a43f1e2e3a8e58525cd83",
+      "portable_sha256": "8c04b9babcd39dd66aa779e01045a163a38457a0be1a43f1e2e3a8e58525cd83"
+    },
+    "data/snapshots/ks200/reference.csv": {
+      "source": "outputs/research/random_only_paper_20261204/snapshots200/ks200/reference.csv",
+      "source_sha256": "1c3e16d8c49e5350a3340d877c38d44d4f01c7353da27bf7b091cf858fb253d4",
+      "portable_sha256": "1c3e16d8c49e5350a3340d877c38d44d4f01c7353da27bf7b091cf858fb253d4"
+    },
+    "data/snapshots/ks200/truth.csv": {
+      "source": "outputs/research/random_only_paper_20261204/snapshots200/ks200/truth.csv",
+      "source_sha256": "ffcc76c99d0763b7b669a8bdc8f00bb7dc23f2a6d16f76a3f779edb20419682a",
+      "portable_sha256": "ffcc76c99d0763b7b669a8bdc8f00bb7dc23f2a6d16f76a3f779edb20419682a"
+    },
+    "data/snapshots/ks200/no_correction_returned.csv": {
+      "source": "outputs/research/random_only_paper_20261204/snapshots200/ks200/no_correction_returned.csv",
+      "source_sha256": "6aa550db1f24d8e2003c8e20981dcff72cc771d4461e16733e327ecc4782073d",
+      "portable_sha256": "6aa550db1f24d8e2003c8e20981dcff72cc771d4461e16733e327ecc4782073d"
+    },
+    "data/snapshots/ks200/resync_returned.csv": {
+      "source": "outputs/research/random_only_paper_20261204/snapshots200/ks200/resync_returned.csv",
+      "source_sha256": "b71e9768024bbd21b4b2fd745257ccfb45863fc063254de22473796b9b9c6f3f",
+      "portable_sha256": "b71e9768024bbd21b4b2fd745257ccfb45863fc063254de22473796b9b9c6f3f"
+    },
+    "data/snapshots/rp20/complete.toml": {
+      "source": "outputs/research/random_only_paper_20261204/snapshots200/rp20/complete.toml",
+      "source_sha256": "fb8075d17d715ec24d19f836bedb7e31e2c5e70f8eb4211272b6a0a6f912c136",
+      "portable_sha256": "fb8075d17d715ec24d19f836bedb7e31e2c5e70f8eb4211272b6a0a6f912c136"
+    },
+    "data/snapshots/rp20/no_correction_verified.toml": {
+      "source": "outputs/research/random_only_paper_20261204/snapshots200/rp20/no_correction_verified.toml",
+      "source_sha256": "1f7300737b34096648b28f218f60cbd4f49beaac5f1f4806537c73f66abd1c52",
+      "portable_sha256": "1f7300737b34096648b28f218f60cbd4f49beaac5f1f4806537c73f66abd1c52"
+    },
+    "data/snapshots/rp20/resync_verified.toml": {
+      "source": "outputs/research/random_only_paper_20261204/snapshots200/rp20/resync_verified.toml",
+      "source_sha256": "bdb6d0cef45634b230511ab4e1e26fd9d2fb0bd1adbc5d9f6aebad7ac97e2638",
+      "portable_sha256": "bdb6d0cef45634b230511ab4e1e26fd9d2fb0bd1adbc5d9f6aebad7ac97e2638"
+    },
+    "data/snapshots/rp20/reference.csv": {
+      "source": "outputs/research/random_only_paper_20261204/snapshots200/rp20/reference.csv",
+      "source_sha256": "0ac8bd156682109eacaa557a0935885040a3aaea0a7512fe45e3836a42f531bd",
+      "portable_sha256": "0ac8bd156682109eacaa557a0935885040a3aaea0a7512fe45e3836a42f531bd"
+    },
+    "data/snapshots/rp20/truth.csv": {
+      "source": "outputs/research/random_only_paper_20261204/snapshots200/rp20/truth.csv",
+      "source_sha256": "f1867c74b3d1e0f7a8b6201185fd7996e144cf982a43d235a7b43d219f19063a",
+      "portable_sha256": "f1867c74b3d1e0f7a8b6201185fd7996e144cf982a43d235a7b43d219f19063a"
+    },
+    "data/snapshots/rp20/no_correction_returned.csv": {
+      "source": "outputs/research/random_only_paper_20261204/snapshots200/rp20/no_correction_returned.csv",
+      "source_sha256": "f6bcb180e25b67a752c2f6f37ef6c6fa040778666c3aebfdeb7fdf20b75ea170",
+      "portable_sha256": "f6bcb180e25b67a752c2f6f37ef6c6fa040778666c3aebfdeb7fdf20b75ea170"
+    },
+    "data/snapshots/rp20/resync_returned.csv": {
+      "source": "outputs/research/random_only_paper_20261204/snapshots200/rp20/resync_returned.csv",
+      "source_sha256": "f02725bcacb77895d8d1a4e14de2dbe3505a9b5aada2886b02712d3131ad39b9",
+      "portable_sha256": "f02725bcacb77895d8d1a4e14de2dbe3505a9b5aada2886b02712d3131ad39b9"
+    },
+    "data/snapshots/thomas16/complete.toml": {
+      "source": "outputs/research/random_only_paper_20261204/snapshots200/thomas16/complete.toml",
+      "source_sha256": "6c0a06386120bbbce2aa0ad0d9f7eea20014e8cad2a9096eaffedc3d52b8c767",
+      "portable_sha256": "6c0a06386120bbbce2aa0ad0d9f7eea20014e8cad2a9096eaffedc3d52b8c767"
+    },
+    "data/snapshots/thomas16/no_correction_verified.toml": {
+      "source": "outputs/research/random_only_paper_20261204/snapshots200/thomas16/no_correction_verified.toml",
+      "source_sha256": "4509efcde56eda6647faa3a00d1059f757ec9ecaccbc1aa7e4c65ab38d2c1706",
+      "portable_sha256": "4509efcde56eda6647faa3a00d1059f757ec9ecaccbc1aa7e4c65ab38d2c1706"
+    },
+    "data/snapshots/thomas16/resync_verified.toml": {
+      "source": "outputs/research/random_only_paper_20261204/snapshots200/thomas16/resync_verified.toml",
+      "source_sha256": "d6a47f38e6e03532e97609a030d2f28bb800835c08818a15f32788a5e22e8dc4",
+      "portable_sha256": "d6a47f38e6e03532e97609a030d2f28bb800835c08818a15f32788a5e22e8dc4"
+    },
+    "data/snapshots/thomas16/reference.csv": {
+      "source": "outputs/research/random_only_paper_20261204/snapshots200/thomas16/reference.csv",
+      "source_sha256": "cb039370e505fa7c3bbc48f9fd947c190fc84c67424c120b77dfae46ee6c219c",
+      "portable_sha256": "cb039370e505fa7c3bbc48f9fd947c190fc84c67424c120b77dfae46ee6c219c"
+    },
+    "data/snapshots/thomas16/truth.csv": {
+      "source": "outputs/research/random_only_paper_20261204/snapshots200/thomas16/truth.csv",
+      "source_sha256": "c21b25c0cf50d5509ce07c19be324a09c185e715bd0739a1148b6735b1b3999b",
+      "portable_sha256": "c21b25c0cf50d5509ce07c19be324a09c185e715bd0739a1148b6735b1b3999b"
+    },
+    "data/snapshots/thomas16/no_correction_returned.csv": {
+      "source": "outputs/research/random_only_paper_20261204/snapshots200/thomas16/no_correction_returned.csv",
+      "source_sha256": "0625251f486075f35a32217e217391c771e86c7104afdc69d7039c9852dccf0a",
+      "portable_sha256": "0625251f486075f35a32217e217391c771e86c7104afdc69d7039c9852dccf0a"
+    },
+    "data/snapshots/thomas16/resync_returned.csv": {
+      "source": "outputs/research/random_only_paper_20261204/snapshots200/thomas16/resync_returned.csv",
+      "source_sha256": "a326fd3e9799384d769ec280cbc190bcf7ed0d142231d5f92ef78f9960c1789e",
+      "portable_sha256": "a326fd3e9799384d769ec280cbc190bcf7ed0d142231d5f92ef78f9960c1789e"
+    },
+    "scripts/analyze_random_only_paper_20261204.py": {
+      "source": "tools/analyze_random_only_paper_20261204.py",
+      "source_sha256": "1f8fd5758a21cf77e5c759e141cd2fe219617bae7d7b30822520e3099d9e4fe7",
+      "portable_sha256": "1f8fd5758a21cf77e5c759e141cd2fe219617bae7d7b30822520e3099d9e4fe7"
+    },
+    "scripts/analyze_completed_random_only_evidence_20261205.py": {
+      "source": "tools/analyze_completed_random_only_evidence_20261205.py",
+      "source_sha256": "befb82969ebe60ed1c175ff32a16f59ad3b1cf27719a5bbc6fc5944db82b7cc1",
+      "portable_sha256": "befb82969ebe60ed1c175ff32a16f59ad3b1cf27719a5bbc6fc5944db82b7cc1"
+    },
+    "scripts/crossed_replication_stats_20261205.py": {
+      "source": "tools/crossed_replication_stats_20261205.py",
+      "source_sha256": "be240b5c45a5b35b07738aedafc4921b428b61a6af0e9dcdffc3a14011f08b4b",
+      "portable_sha256": "be240b5c45a5b35b07738aedafc4921b428b61a6af0e9dcdffc3a14011f08b4b"
+    },
+    "scripts/assemble_tables.py": {
+      "source": "tools/integrate_random_only_paper_20261204.py",
+      "source_sha256": "b5b35d0b056629ff16502247b58c738c7f67fa5b2700a9b24b6d2e5d7a1542b6",
+      "portable_sha256": "935f256d31a9dcb97efc396eafb7ea57c5d0a2478d86c0f1c0d8a9336d0920d5"
+    },
+    "figures/render.jl": {
+      "source": "tools/plot_random_only_paper_20261204.jl",
+      "source_sha256": "6f1ada03233c7100ffc721a1424d96afe89c8b4a93c5a424eb9adbce47174a18",
+      "portable_sha256": "ba748ba5e2c064a4a17cf901867aefc4b37fece6a86b9e9cee4d3efd0360de30"
+    },
+    "figures/concept/draw.jl": {
+      "source": "outputs/releases/resync-ens/figures/concept/draw.jl",
+      "source_sha256": "fea45a56ba126586471accf8603d64e3e8dc2589283526d3f2c0a9ab488342da",
+      "portable_sha256": "fea45a56ba126586471accf8603d64e3e8dc2589283526d3f2c0a9ab488342da"
+    },
+    "figures/concept.tex": {
+      "source": "outputs/releases/resync-ens/figures/fig01.tex",
+      "source_sha256": "e15b39bc57d5f97a5ff66804d110a712bc50b5bce21f7460525186926e7cb210",
+      "portable_sha256": "e15b39bc57d5f97a5ff66804d110a712bc50b5bce21f7460525186926e7cb210"
+    },
+    "figures/panel_macros.tex": {
+      "source": "outputs/releases/resync-ens/figures/panel_macros.tex",
+      "source_sha256": "f4ce2430cda7b606a0bb99158d879ba21e8ff15074ee761db6ba1c219e0222ab",
+      "portable_sha256": "f4ce2430cda7b606a0bb99158d879ba21e8ff15074ee761db6ba1c219e0222ab"
+    }
+  },
+  "active_graphics": 100,
+  "active_tex_files": 21,
+  "citation_keys": [
+    "bach2023multimodel",
+    "bonneel2015sliced",
+    "carrassi2018assimilation",
+    "cawley2010overfitting",
+    "demaeyer2020qgs",
+    "du2017crosspollination",
+    "gneiting2007calibration",
+    "gneiting2007proper",
+    "grigoryeva2024coldstarting",
+    "haluszczynski2019good",
+    "hart2023attractor",
+    "jaeger2001echo",
+    "jaeger2004harnessing",
+    "lu2017observers",
+    "lu2018attractor",
+    "owen2007pigeonhole",
+    "pathak2017using",
+    "pathak2018model",
+    "pennell2010number",
+    "platt2021robust",
+    "schevenhoven2019supermodels",
+    "yildiz2012revisiting"
+  ],
+  "portability_edits": [
+    "relative I/O roots",
+    "exact calibration partitions instead of original workspace reader",
+    "preserved physical input copies",
+    "pruned retired plots and unused sequential experiments",
+    "unused original-workspace calibration path entries removed; numerical diagnostic settings unchanged"
+  ],
+  "excluded": [
+    "cyclic-policy evidence",
+    "professor discussion figures",
+    "LSTM and sequential-model examples",
+    "temporal ACF/increment/transition expansion",
+    "development sweeps",
+    "SSH/Telegram/Drive automation",
+    "native forecast caches"
+  ],
+  "qualification_record": "data/qualifications/temporal_scope.csv supports the short mixed-temporal-results qualification; expanded diagnostic pipelines/figures are excluded",
+  "paper_layout_portability": "Paths flattened to paper/{body,abstract,layouts,figures}; cited bibliography entries only; updated versioned availability statement"
+}

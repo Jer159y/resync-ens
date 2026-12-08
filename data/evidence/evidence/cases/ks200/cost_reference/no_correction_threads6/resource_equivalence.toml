@@ -1,0 +1,5 @@
+exact_scalar_output_match = true
+new_threads = 6
+not_an_independent_replicate = true
+original_directory = "/Users/sov/Documents/GitHub/EESN/task_runs/resync_random_only_20261203/results/cases/ks200/test/no_correction/seed0"
+original_threads = 2

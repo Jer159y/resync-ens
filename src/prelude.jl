@@ -1,5 +1,5 @@
 isdefined(@__MODULE__, :fidelity_names) || include(joinpath(@__DIR__, "health", "fidelity_naming.jl"))
-# prelude.jl — the start of every script: packages, Telegram alarm, ESN utilities (module TestUtils), progress-safe logging.
+# prelude.jl — the start of every script: packages, ESN utilities (module TestUtils), progress-safe logging.
 const SRC_DIR = @__DIR__
 include(joinpath(SRC_DIR, "core", "packages.jl"))
 

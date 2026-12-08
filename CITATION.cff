@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite the associated manuscript and this reproducibility version."
+title: "Peer-driven resynchronization for distributional fidelity in reservoir ensembles"
+type: software
+version: 0.2.0
+date-released: 2026-12-08
+url: "https://github.com/Jer159y/resync-ens"
+authors:
+  - family-names: Choi
+    given-names: Soobin
+  - family-names: Kim
+    given-names: Pilwon

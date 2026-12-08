@@ -6,7 +6,7 @@ function case_inputs(id)
     dir=joinpath(INPUT_ROOT,"cases",id)
     isfile(joinpath(dir,"case.toml"))||error("Missing input artifact for $id. Run python3 scripts/fetch_artifacts.py first.")
     spec=TOML.parsefile(joinpath(dir,"case.toml"));cfg=load_config(joinpath(dir,"config.toml"))
-    cfg["system"]["data_file"]=joinpath(dir,"test.jld2")
+    cfg["system"]["data_file"]=joinpath(INPUT_ROOT,"physical",id,"test_physical.jld2")
     if haskey(cfg["system"],"reference_dir");cfg["system"]["reference_dir"]=joinpath(INPUT_ROOT,"qg");end
     if haskey(spec,"physics");spec["physics"]["reference_dir"]=joinpath(INPUT_ROOT,"qg");end
     q=JLD2.load(joinpath(dir,"target.jld2"))

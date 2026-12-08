@@ -1,0 +1,14 @@
+\begin{resyncAppendixFigure}
+\centering
+{\setlength{\resyncFigureWidth}{\linewidth}\setlength{\tabcolsep}{.2pt}
+\renewcommand{\resyncPanelDrop}{.04}\renewcommand{\resyncPanelRight}{.10}
+\begin{tabular}{@{}cccc@{}}
+ & \resyncAxisHeader{0.2933\resyncFigureWidth}{W1} & \resyncAxisHeader{0.2933\resyncFigureWidth}{Spread $S$} & \resyncAxisHeader{0.2933\resyncFigureWidth}{CRPS}\\[1pt]
+\parbox[c]{.09\resyncFigureWidth}{\raggedleft\scriptsize\bfseries Duffing}\hspace{.01\resyncFigureWidth} & \resyncPanel[0.2933\resyncFigureWidth]{a}{}{figures/panels/factorial_duffing_w1.pdf} & \resyncPanel[0.2933\resyncFigureWidth]{b}{}{figures/panels/factorial_duffing_spread.pdf} & \resyncPanel[0.2933\resyncFigureWidth]{c}{}{figures/panels/factorial_duffing_crps.pdf}\\[1pt]
+\parbox[c]{.09\resyncFigureWidth}{\raggedleft\scriptsize\bfseries CDV}\hspace{.01\resyncFigureWidth} & \resyncPanel[0.2933\resyncFigureWidth]{d}{}{figures/panels/factorial_cdv_w1.pdf} & \resyncPanel[0.2933\resyncFigureWidth]{e}{}{figures/panels/factorial_cdv_spread.pdf} & \resyncPanel[0.2933\resyncFigureWidth]{f}{}{figures/panels/factorial_cdv_crps.pdf}\\[1pt]
+\parbox[c]{.09\resyncFigureWidth}{\raggedleft\scriptsize\bfseries KS}\hspace{.01\resyncFigureWidth} & \resyncPanel[0.2933\resyncFigureWidth]{g}{}{figures/panels/factorial_ks200_w1.pdf} & \resyncPanel[0.2933\resyncFigureWidth]{h}{}{figures/panels/factorial_ks200_spread.pdf} & \resyncPanel[0.2933\resyncFigureWidth]{i}{}{figures/panels/factorial_ks200_crps.pdf}\\[1pt]
+\parbox[c]{.09\resyncFigureWidth}{\raggedleft\scriptsize\bfseries QG}\hspace{.01\resyncFigureWidth} & \resyncPanel[0.2933\resyncFigureWidth]{j}{}{figures/panels/factorial_rp20_w1.pdf} & \resyncPanel[0.2933\resyncFigureWidth]{k}{}{figures/panels/factorial_rp20_spread.pdf} & \resyncPanel[0.2933\resyncFigureWidth]{l}{}{figures/panels/factorial_rp20_crps.pdf}\\[1pt]
+\parbox[c]{.09\resyncFigureWidth}{\raggedleft\scriptsize\bfseries Thomas}\hspace{.01\resyncFigureWidth} & \resyncPanel[0.2933\resyncFigureWidth]{m}{}{figures/panels/factorial_thomas16_w1.pdf} & \resyncPanel[0.2933\resyncFigureWidth]{n}{}{figures/panels/factorial_thomas16_spread.pdf} & \resyncPanel[0.2933\resyncFigureWidth]{o}{}{figures/panels/factorial_thomas16_crps.pdf}\\[1pt]
+\end{tabular}}
+\caption{Full-horizon component controls at the first assignment seed. Circles (rust) denote own output; diamonds (teal) denote returned output. Dotted vertical lines mark the uncorrected outcome. Neither, Input, Replay and Resync denote $(b,r)=(0,0),(1,0),(0,1),(1,1)$, respectively. Current-record replacement is common to all four component conditions, including Neither; the uncorrected continuation has no replacement. Neither own therefore matches no correction while its returned record can differ. Dashed spread lines mark one; axes are linear.}\label{fig:factorial-detail}
+\end{resyncAppendixFigure}

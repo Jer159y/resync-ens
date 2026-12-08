@@ -1,10 +1,9 @@
 {
-  "name": "main-inputs-v1.tar.gz",
-  "sha256": "07540f4f36d88e719bd744162184997e7f2d6143fabc1f5e858c7a885b5588d9",
-  "bytes": 517352233,
-  "n_files": 4204,
+  "name": "physicad-inputs-v2.tar.gz",
+  "sha256": "12082abb35bece7d3f15fa16b545d654952436fc8c618d92d2a262c838d4a739",
+  "bytes": 1445557527,
+  "n_files": 2307,
   "repository": "Jer159y/resync-ens",
-  "release_tag": "reproduction-inputs-v1",
-  "asset_id": 801243699,
+  "release_tag": "reproduction-inputs-v2",
   "private": false
 }

@@ -1,6 +1,2 @@
-Original research code, manuscript and numerical data: author-owned; no new redistribution licence is granted by this working export. A public licence requires the authors' agreement.
-
-vendor/DynamicsMetrics: original MIT licence retained in vendor/DynamicsMetrics/LICENSE.
-paper/copernicus.cls, copernicus.cfg and copernicus.bst: original notices retained in the files.
-
-This repository is a curated reproducibility extraction from EESN. Numerical kernels, immutable evidence and portability edits are documented in provenance/ and docs/REPRODUCIBILITY.md.
+Original research code, manuscript and numerical evidence are author-owned. This reproduction export grants no new redistribution licence.
+vendor/DynamicsMetrics retains its original MIT licence. Elsevier elsarticle is provided by the TeX installation, not copied into this repository.

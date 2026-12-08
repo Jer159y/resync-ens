@@ -1,0 +1,8 @@
+{
+  "cases": [
+    "rp20",
+    "thomas16"
+  ],
+  "draws_per_case": 512,
+  "csvs_exact": true
+}

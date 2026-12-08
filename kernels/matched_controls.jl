@@ -38,6 +38,7 @@ function control_forks(ctx,s,endstates,cands,replayed,donorinputs,bad,base,mu,sd
   out=Vector{Matrix{Float64}}(undef,N);newstates=Vector{Any}(undef,N);geom=fill(NaN,N,2)
   generate_candidates!(out,newstates,geom,ctx,carried,xin,trues(N),false)
   A=cat(out...;dims=3);r==1 && b==1 && (expected=control_hash(A))
+  if isdefined(Main,:FORK_AUDIT_SINK) && FORK_AUDIT_SINK[]!==nothing;FORK_AUDIT_SINK[](s,r,b,A);end
   Z=(A.*reshape(ctx.norm.sd,D,1,1).+reshape(ctx.norm.mu,D,1,1).-reshape(mu,D,1,1))./reshape(sd,D,1,1)
   y=(ctx.truth[:,s*tau+1:(s+1)*tau].*ctx.norm.sd.+ctx.norm.mu.-mu)./sd
   valid=all(isfinite,Z);pm=ResyncV4Metrics.probability_metrics(Z,y;stride=max(1,base÷20))

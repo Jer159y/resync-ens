@@ -1,0 +1,7 @@
+base_intervals = 1000
+calibration_target_sha256 = "b79f78ddbc201f86407bdbd893212ffeaccc7164e4aa0597950667cdf83a9d41"
+export_source_sha256 = "d143a9b93be90ab633cf2d30608b6237550d96ecc35e3edcce05951084af48a4"
+finite_population_penalty = 0.0019048358845072154
+no_poststart_truth_used_in_operation = true
+physical_data_sha256 = "6f86a7b7c0c89352e12e8d535675e28cca9da0ddca69c53fd7fdbca8b451332b"
+scope = "Evaluation-only frozen calibration CDF; iid300 is an independent-sampling reference, not a dependence correction of Resync"

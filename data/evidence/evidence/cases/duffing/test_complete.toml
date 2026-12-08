@@ -1,0 +1,4 @@
+method_version = "resync_random_only_20261203"
+physical_sha256 = "6f86a7b7c0c89352e12e8d535675e28cca9da0ddca69c53fd7fdbca8b451332b"
+selection_sha256 = "adb389bca3ddbdea53102f70f6af054a6e146144284a7a1afb858735409a131e"
+status = "complete"

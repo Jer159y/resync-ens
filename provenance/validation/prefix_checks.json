@@ -1,0 +1,78 @@
+{
+  "cases": 5,
+  "policy_runs": 10,
+  "all_members": 300,
+  "first_output_hashes_exact": true,
+  "checks": [
+    {
+      "case": "duffing",
+      "policy": "no_correction",
+      "seed": 0,
+      "base_intervals": 20,
+      "maximum_scalar_difference": 0.0
+    },
+    {
+      "case": "duffing",
+      "policy": "resync",
+      "seed": 2026121401,
+      "base_intervals": 20,
+      "maximum_scalar_difference": 0.0
+    },
+    {
+      "case": "cdv",
+      "policy": "no_correction",
+      "seed": 0,
+      "base_intervals": 20,
+      "maximum_scalar_difference": 0.0
+    },
+    {
+      "case": "cdv",
+      "policy": "resync",
+      "seed": 2026121401,
+      "base_intervals": 20,
+      "maximum_scalar_difference": 0.0
+    },
+    {
+      "case": "ks200",
+      "policy": "no_correction",
+      "seed": 0,
+      "base_intervals": 20,
+      "maximum_scalar_difference": 0.0
+    },
+    {
+      "case": "ks200",
+      "policy": "resync",
+      "seed": 2026121401,
+      "base_intervals": 20,
+      "maximum_scalar_difference": 0.0
+    },
+    {
+      "case": "rp20",
+      "policy": "no_correction",
+      "seed": 0,
+      "base_intervals": 20,
+      "maximum_scalar_difference": 0.0
+    },
+    {
+      "case": "rp20",
+      "policy": "resync",
+      "seed": 2026121401,
+      "base_intervals": 20,
+      "maximum_scalar_difference": 0.0
+    },
+    {
+      "case": "thomas16",
+      "policy": "no_correction",
+      "seed": 0,
+      "base_intervals": 20,
+      "maximum_scalar_difference": 0.0
+    },
+    {
+      "case": "thomas16",
+      "policy": "resync",
+      "seed": 2026121401,
+      "base_intervals": 20,
+      "maximum_scalar_difference": 0.0
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+calibration_sha256 = "6ed5224f94b7eace77360c9e52d7df3badd2f8fc6821c0fefee3ed0dde101cb3"
+draws = 512
+median = 19.96010364570902
+members = 300
+q05 = 19.07495570324498
+q95 = 20.973726065144902
+sample_times = 64
+scope = "Auxiliary matching-window empirical comparison; no independent-member interpretation or independent-run CI"
+seed = 2026120407
+selection_reference_changed = false
+source_sha256 = "3141d12d004fee032f9a9a7af04bb3fceb0cfad2ca388f82c7b51f5ab9fc7dfc"
+status = "computed"
+window_steps = 100

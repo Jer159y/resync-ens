@@ -1,73 +1,52 @@
-# Reproduction contract and evidence inventory
+# Paper-to-source contract
 
-## What is frozen
+## Scope and records
 
-The main manuscript and appendix correspond to the completed GMD working draft exported on 28 November 2026. The five main comparisons use the validation-selected `(K,m)` recorded in `data/compact/main/<case>/selection.toml`, the same 300-member cohort across policies, and 200 base intervals. The original search is BO12, not an exhaustive 21-point evaluation. No configuration is retuned while packaging this repository.
+The paper uses five systems, N=300, 200 base intervals, three fixed donor-assignment seeds, and correction parameters selected by BO12 on two separate validation origins and three validation assignment seeds. No correction is a final minimax candidate. There is no operational weight update or model replacement. Donors are random with replacement from finite nonrecipients; random recipients are a control, not an alternative donor rule.
 
-The fast path reconstructs the complete manuscript from its TeX, bibliography and figure PDFs. The numerical audit recomputes the main table from 200 base-window and 20 distribution-window rows per policy, and the matched-event summaries from event-level contrasts. Appendix settings and archival tables retain their original evidence records. `scripts/prepare_followup_data.py` additionally reconstructs the 56-policy/12-pair plot inputs from their audited source records.
+Own outputs are candidates before current-segment record replacement and retain previous corrections. Returned outputs include current donor copies. The filenames `effective_*` are the original implementation alias for returned output, not a third record. Repeated factorial policies hold record replacement common; the untouched no-correction reference has none. Matched-event branches share the corrected parent and do not constitute independent experiments.
 
-## Figure-to-source map
+## Active figures
 
-| Paper item | Inputs and regeneration |
-|---|---|
-| Figure 1 | `figures/concept/draw.jl`: schematic; no experiment or recovery claim |
-| Figure 2 | `data/compact/plot_inputs.jld2`: audited projections of all five completed main tests; `figures/main_panels.jl`. Reference-envelope counts/bounds in `figure2_reference_exceedance_20261125`; `figures/exceedance.jl` |
-| Figure 3 | Per-window CSVs in `data/compact/main/<case>/test/`; `figures/main_panels.jl` |
-| Figure 4 | Six selected validation paths in `sequence_model_examples_20261124`; `figures/sequential.jl`. `experiments/sequential_examples.jl` independently regenerates those paths from archived model weights and compares every plotted coordinate |
-| Figure A1 | Five validation ledgers, selection and scale records; `figures/validation.jl` |
-| Figure A2 | `controls/paired_event_contrasts.csv`; `figures/controls.jl` |
-| Figure A3 | `followup_results_20261125/history.csv`; `figures/followups.jl`, `experiments/history.jl` |
-| Figure A4 | `followup_results_20261125/replication.csv`; `figures/followups.jl`, `experiments/replication.jl` |
+| Paper figure | Evidence / graphics source | Numerical replay |
+|---|---|---|
+| 1, concept | `figures/concept/draw.jl`, `figures/concept.tex`; schematic | No recovery experiment is implied |
+| 2, returned W1/spread/CRPS | `data/evidence/evidence/cases/*/test`, calibration-CDF rows; `figures/render.jl` | `test`, `climatology` |
+| 3, component effects on own W1 | `tables/factorial.csv`, `fork_events.csv` | `controls` |
+| 4, endpoint snapshots and allocation | `data/snapshots` at base200; main-test correction schedules | `snapshots`, `test` |
+| A1, long Duffing | Complete `long/{none,full}` windows and timing | `long` (Duffing) |
+| A2, finite-history sensitivities and cost | All 25 settings per system and full-history parent | `history`, `controls` |
+| A3, whole-horizon component conditions | All four boundary/replay combinations, own/returned | `controls` |
+| A4, recipient selection | Three random-recipient controls and paired targeted policies | `controls` |
+| A5, training vs peer histories | Three seeds per source; same fixed L=τ₀, source-consistent boundary input, no record copying | `controls` |
+| A6, event contrasts | Four branches per event; 199 events except Thomas49 | `controls` |
+| A7, crossed checks | Three model ensembles × two starts per system; six dependent cells | `replication` |
 
-Panel letters and layouts are editable TeX. Individual PDFs contain data axes, not baked-in panel letters. `scripts/build.py --redraw` regenerates all eight complete figures. Some PDF metadata/font/library differences are expected; numerical data and axis conventions, rather than byte-identical PDFs, are the portable target.
+The former projected-movement Figure A1 and the detailed temporal comparison plots are **not** the paper's current Figure A1 and are not included. The only retained extra temporal summary is the small record supporting the paper's brief mixed-result qualification; it is not another plotted experiment in this package.
 
-## Tables and appendix evidence
+## Tables and analytical statements
 
-| Content | Evidence / computation |
-|---|---|
-| Main presets and training/data settings | `data/compact/main/<case>/{case,config,recorded_data_manifest}.toml`; complete frozen copies in `provenance/input_records` |
-| Main W1, spread and CRPS table | `scripts/reproduce_tables.py`, checked against `main_cases_20261123/five_case_summary.csv` |
-| Matched 2×2 means and event contrasts | `boundary_history_controls_20261123`, `revision_chaos_pre_20261124/condition_summary.csv`, `controls/paired_event_contrasts.csv`; executable `experiments/controls.jl` |
-| Calibration references and availability | `main/<case>/reference.toml`; preserved reference draws in input artifact; from-equation regeneration in `experiments/data_and_calibration.jl` |
-| Earlier pilot trade-offs | `state_reconstruction_vs_ensemble_20261122/policy_summaries.csv` and `own_vs_returned_changes.csv`; archival evaluation definitions retained |
-| Oracle-removal counterexample | `experiments/oracle_removal.py`, standard library, analytic integrals; writes `build/oracle_removal/` |
-| Auxiliary dimension/coverage and own-vs-returned tables | Per-window CSVs in `main/`, `manuscript_review_20261123`, `resync_v4_completed_20261123` |
-| Climatology and iid-300 CRPS reference | `manuscript_review_20261123/*_climatology_base.csv` and `climatology_summary.csv`; `experiments/climatology.jl` recomputes these values from the preserved fixed calibration marginal and current test truth |
-| Additional earlier-system tests | `resync_v4_completed_20261123`: explicitly archival compact evidence; not rerun under new presets |
-| Sequential-model settings and illustration provenance | `configs/sequential_{lstm,esn}.toml`, `sequence_model_examples_20261124/{selected_examples,provenance,...}`; model weights in input artifact |
-| History-length and crossed-replication results | Original window summaries/audits in `resync_history_dense_20261124`, `ks_followup_completion_20261127`, `resync_reserve_extension_20261125`; verified reconstruction with `scripts/prepare_followup_data.py` |
+- Table1 system/model settings: frozen case/config metadata.
+- Table2 primary scores: all own/returned base windows and nonoverlapping ten-base distribution windows, reaggregated by the standard-library Python scripts.
+- Appendix tables A1–A2: ESN presets, BO histories/scales and immutable selected schemes.
+- A3: current truth vs calibration CDF, including the expected score for 300 independent draws; this is not a correction for correlated Resync members.
+- A4: coverage, coordinate deviation and correlation-based effective dimension. Preserve unavailable full-population dimension; it is not an independent-member count. `dimension_reference` regenerates the additional512-draw QG/Thomas calibration references without changing selection losses.
+- A5: full-state sliced W1 and ordered state-pair sliced W1; no pair crosses a correction boundary. `dynamics`/`dynamics_reference` execute these calculations.
+- A6: long Duffing block scores and original recorded operation time.
+- Appendix F: the CRPS conditional-information identity is an analytical argument. `experiments/analytic_example.py` reproduces the exact bounded-state counterexample, not the older uniform-truth oracle sweep.
 
-Equations and analytical qualifications in the appendix are manuscript source, not numerical simulation outputs. The earlier pilot and auxiliary negative-result tables are preserved numerical records; the package does not invent missing old raw trajectories or claim to regenerate every abandoned development search.
+The base-window records are observations used to reconstruct reported quantities, not independent experimental replicates. The crossed-bootstrap code resamples the three ensemble labels and two initial-condition labels independently and enumerates all108 ordered crossings; its limits are exploratory. Calibration-check quantiles and three donor-seed ranges are not independent-run policy-effect confidence intervals.
 
-## Model checkpoint portability
+## Input roles and portability
 
-The old JLD2 files serialized a complete ESN, including anonymous Julia initializer closures. Those closure names depend on include order. Simply copying the files produced inert reconstructed types in a fresh process.
+The input archive includes exactly the five paper cases, all450 original models per case, original training prefixes, fixed targets/reference values, QG coefficients, and the fresh random-donor validation/test physical trajectories. No old test trajectory or sequential-model weights are shipped. Some original training/calibration metadata are retained to identify donor-independent reused inputs; `configs/protocol.toml` controls the current assignment rules and physical seeds.
 
-The exported main checkpoints therefore contain only the original learned parameter tree `ps` and final training state `st`. The loader reconstructs the immutable ESN architecture from the frozen configuration; it does not retrain or modify weights. Initializers are not used by autonomous prediction with loaded parameters and state. `provenance/model_conversion/` maps the original file SHA-256 to the portable file SHA-256. Exact first-forecast hashes and window-level numerical checks validate the conversion. The main scientific update/selection/replay/score formulas are unchanged.
+Model checkpoints store unchanged `ps` and `st`. The ESN architecture is reconstructed from the original config; no anonymous initializer closure is needed. Calibration partitions are exported as Float64 after the same normalization expression used by the production diagnostic. The W1 target is checked exactly before extraction. Their fit/check boundary indices, forcing phase and original calibration SHA-256 are recorded. This removes an original-workspace reader without changing the numerical inputs.
 
-The extraction also removes the parent application's messaging hook and unused graphical backend, makes input paths relative, vendors the local dependency and locks packages to the **actual mac-studio calculation environment**. The laptop's then-current package versions differed and are deliberately not substituted. `provenance/source_export.json` records original source hashes and contiguous extraction ranges; `provenance/files.sha256.json` records final exported files, including explicitly documented portability edits.
+The complete current physical trajectories preserve their original selection-freeze binding. The prefix/test entry points preload the published selection and cohorts. They refuse a different existing selection rather than silently retuning an inspected test. `bo` instead starts in a clean output directory and reads validation data only. Independent BO reproduction must not be relabeled a new held-out test.
 
-## Inputs and role separation
+## What the release actually verifies
 
-`provenance/artifact.json` gives the archive byte count and SHA-256; `inputs_manifest.json` records each of its files. `scripts/fetch_artifacts.py` verifies the archive before extracting and every file afterwards. It rejects unsafe archive paths and refuses to overwrite an existing input tree.
+The fast path checks archived evidence and reaggregates all reported numerical summaries; it does not rerun dynamics. Julia tests check numerical metrics, streaming scores, calibration, BO and assignment semantics. The extracted implementation is separately tested against original first-output hashes and 20-base score prefixes, as recorded in VALIDATION.md. These prefix checks do not assert that every long experiment was rerun while preparing the release.
 
-- Original training prefixes and all 450 main models are preserved.
-- Calibration targets, normalization, reference draws, role boundaries and seeds are preserved.
-- Separately seeded validation and test physical trajectories are included.
-- Test anchors are verification references, not inputs to BO or selection.
-- `test` deliberately uses the originally frozen selection; `bo` independently reconstructs validation selection in a new output directory. It does not automatically overwrite the original selection or retune using tests.
-- `RESYNC_ENS_INPUTS` and `RESYNC_ENS_RUNS` optionally override `artifacts/inputs` and `runs`. No original-machine path is required.
-
-For a new bank/physical start, use the prescribed replication routine. The three ensembles are crossed with two starts; they are not six independent ensemble banks. The third Duffing bank is trained to a 750-model reserve cap, matching the separately disclosed extension; the originally failed 450-model attempt remains in archival records. KS keeps the original 450 cap. The initial-refill routine and seeds are unchanged.
-
-## Limits and numerical expectations
-
-1. The fast paper build and table audit do not re-execute forecasts. The `test`, `controls`, `history`, `replication`, `data_and_calibration` and sequential commands do.
-2. Main production tests and dense sweeps are not all rerun during extraction. The validation record distinguishes exact initialization checks, ten-interval paired runs, complete model example traces and previously audited full-run evidence.
-3. Fixed seeds do not guarantee bit-identical chaotic trajectories across arbitrary operating systems, BLAS implementations, Julia or package versions. The locked arm64 macOS environment permits stronger exact-hash checks; archived numeric evidence is always available for comparison. Full-test window checks use absolute tolerance `1e-9`.
-4. Older raw forecast arrays were not all retained, notably early CDV pilots. Current main physical inputs and model weights are available to rerun; compact old results remain explicitly archival.
-5. Timing includes original hardware/concurrency effects. Recorded single-run wall times are retained for the paper, not promised as reproducible performance benchmarks.
-6. A constant-output flag counts flagged members/windows; it is not automatically a physical-failure label. Correlation-based dimension is not independent sample size. Keep undefined values and exclusions.
-7. Own and returned records must not be interchanged. An event-wise 2×2 contrast is conditional on the common parent history and does not provide independent-bank uncertainty.
-
-No unpublished hypothesis about a universal history-length threshold is added to the current paper or this scientific evidence package.
+Fixed seeds alone do not guarantee bit-identical chaotic rollouts on arbitrary hardware, BLAS builds or package versions. The committed Julia1.12.5 environment on arm64 macOS is the stronger exact-anchor reference. On that reference the first-output hash is required to match, with scalar-window tolerance1e-9. Archived evidence remains available on other platforms. Figures may differ in PDF metadata/fonts while reproducing numerical geometry. Recorded timing is hardware/concurrency dependent and is not an exact benchmark target.

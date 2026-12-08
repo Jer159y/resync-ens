@@ -1,24 +1,23 @@
 # resync-ens
 
-Reproducibility materials for **State resynchronization in reservoir ensembles without additional observations** (Soobin Choi and Pilwon Kim), working GMD manuscript, reproduction version **0.1.0**, export cutoff 28 November 2026.
+Reproducibility materials for **Peer-driven resynchronization for distributional fidelity in reservoir ensembles**, Soobin Choi and Pilwon Kim. Current Physica D working manuscript; reproduction version **0.2.0**, 8 December 2026.
 
-This repository contains the code and numerical evidence used by the manuscript, not the parent EESN development history. The main examples are the Duffing oscillator, Charney–DeVore model, Kuramoto–Sivashinsky equation (200-node reservoirs), a QG model with 20 variables, and a cyclic Thomas system with 16 variables.
+This is a curated extraction of the paper's numerical dependencies and evidence. The default donor rule is uniform random sampling **with replacement from finite nonrecipients**. Earlier donor rules, sequential-model illustrations, development searches and professor-discussion figures are absent from this version. Historical version 0.1.0 remains available through its Git tag; do not combine its results with this release.
 
-## Fast reproduction: no forecast or model training
+## Quick reproduction: no Julia or large input download
 
-Python 3.11+ and a TeX installation with `pdflatex` and `bibtex`:
+Python **3.13** and a TeX installation with `pdflatex`, `bibtex`, `elsarticle` and the standard packages used by the paper:
 
 ```sh
 python3 scripts/verify.py
-python3 scripts/reproduce_tables.py
 python3 scripts/build.py
 ```
 
-The paper is written to `build/paper/manuscript.pdf` (32 pages at the export cutoff). Recomputed primary results, event contrasts, history-length outcomes and crossed-replication records are in `build/tables/`. The source paper, eight complete figures, editable panel layouts and compact numerical inputs are committed. Existing figures suffice to build the paper; no Julia installation or large data download is required for this path.
+The first command checks content hashes, paired initialization, all 20 primary run records, all 125 finite-history settings and all 30 crossed conditions. The build independently reaggregates 15 numerical evidence tables, checks them against the archived tables and builds `build/paper/manuscript.pdf`. It does **not** train models or generate new forecasts. All 100 graphics actually used by the paper are included; panel letters and layouts remain editable LaTeX.
 
-## Regenerate the figures
+## Regenerate the graphics
 
-Julia **1.12.5** and the committed `Manifest.toml` reproduce the package versions used on the calculation server. The local `DynamicsMetrics` dependency is vendored with its original licence. No GUI, SSH connection or messaging credentials are needed.
+Julia **1.12.5**, the committed `Manifest.toml` and the vendored dependency reproduce the numerical package environment used on mac-studio. BLAS is single-threaded.
 
 ```sh
 julia --project=. --startup-file=no -e 'using Pkg; Pkg.instantiate()'
@@ -26,53 +25,50 @@ julia --project=. --startup-file=no tests/runtests.jl
 python3 scripts/build.py --redraw
 ```
 
-`--redraw` renders data panels with CairoMakie, assembles panel labels/layouts with XeLaTeX, and rebuilds the paper. `--assemble` only assembles the committed individual panels and rebuilds the paper. All plot data are compact; forecast trajectories are not downloaded.
+This regenerates the 99 data panels and the concept figure, then builds the paper. These plots use compact observations, not full forecast arrays. The five systems are Duffing, Charney–DeVore (CDV), Kuramoto–Sivashinsky (KS, 200-node ESNs), the QG model with 20 variables, and the cyclic Thomas system with 16 variables.
 
-## Re-execute the experiments
+## Re-execute the numerical experiments
 
-The input prerelease `reproduction-inputs-v1` contains frozen model weights and states, training prefixes, calibration targets, validation/test physical trajectories, QG coefficients, cohort IDs and numerical anchors. These inputs are kept out of Git history. Download and verify the public input archive:
+The separate [input release](https://github.com/Jer159y/resync-ens/releases/tag/reproduction-inputs-v2) contains 2,307 checksummed files (about 1.45 GB compressed): original training inputs, unchanged portable model weights, calibration targets/partitions, physical validation/test trajectories and QG coefficients. It contains no ensemble forecast cache. These files are kept out of Git history.
 
 ```sh
 python3 scripts/fetch_artifacts.py
-julia --project=. --startup-file=no -t 4 experiments/main.jl duffing smoke
-julia --project=. --startup-file=no -t 4 experiments/main.jl duffing prefix
-julia --project=. --startup-file=no -t 4 experiments/main.jl duffing test
+# Two original policies, all 300 members, first 20 base intervals; check original anchors
+julia --project=. --startup-file=no -t 6 experiments/reproduce.jl duffing prefix
+# Full 200-base test: no correction and all three prescribed assignment seeds
+julia --project=. --startup-file=no -t 6 experiments/reproduce.jl duffing test
 ```
 
-`smoke` checks the first autonomous forecast against its original SHA-256. `prefix` actually runs both policies for ten base intervals and compares window scores with the original test prefix. `test` runs all 200 base intervals for no correction and the originally selected scheme. Substitute `cdv`, `ks200`, `rp20` or `thomas16` for the other cases. Outputs are separate from immutable inputs, under `runs/`.
-
-Additional commands, using the original settings without new tuning:
+Substitute `cdv`, `ks200`, `rp20` or `thomas16`. The following stages retain the original counts, seeds and horizons:
 
 ```sh
-# BO12 on validation only; includes the no-correction candidate in final selection
-julia --project=. --startup-file=no -t 4 experiments/main.jl duffing bo
-# Training from the saved original training prefix (writes a new model directory)
-julia --project=. --startup-file=no -t 4 experiments/main.jl duffing train
-# Fixed climatology and finite-300 expected CRPS on the original test truth
-julia --project=. --startup-file=no experiments/climatology.jl duffing
-# From-equation regeneration of calibration and reference statistics; can be expensive
-julia --project=. --startup-file=no experiments/data_and_calibration.jl duffing
-# Common-parent history × boundary-input controls, Duffing or KS200
-julia --project=. --startup-file=no -t 4 experiments/controls.jl duffing
-# Dense postselection history-length sweep, Duffing or KS200 (two threads in paper)
-julia --project=. --startup-file=no -t 2 experiments/history.jl duffing
-# Three independently trained ensembles × two physical starts; substantial computation
-julia --project=. --startup-file=no -t 2 experiments/replication.jl duffing
-# Regenerate and check the published individual sequential-model traces
-julia --project=. --startup-file=no experiments/sequential_examples.jl lstm
-julia --project=. --startup-file=no experiments/sequential_examples.jl esn
-# Original homogeneous 300-member validation settings, no architecture ranking
-julia --project=. --startup-file=no experiments/sequential.jl lstm
-# Optional complete retraining; much more expensive than loading frozen weights
-julia --project=. --startup-file=no experiments/sequential.jl lstm --retrain
-# Analytical oracle-removal counterexample; no dependencies
-python3 experiments/oracle_removal.py
+# Four repeated component policies and common-parent event branches;
+# random-recipient and peer/training-history controls
+julia --project=. --startup-file=no -t 6 experiments/reproduce.jl duffing controls
+# All 25 finite replay lengths at the selected budget
+julia --project=. --startup-file=no -t 6 experiments/reproduce.jl duffing history
+# The complete 1,000-base Duffing continuation
+julia --project=. --startup-file=no -t 6 experiments/reproduce.jl duffing long
+# Three newly trained model pools crossed with two physical initial conditions
+julia --project=. --startup-file=no -t 6 experiments/reproduce.jl duffing replication
+# Within-segment joint and ordered-lag-pair diagnostics, full original tests
+julia --project=. --startup-file=no -t 6 experiments/reproduce.jl duffing dynamics
+# Calibration-check ensembles for the joint/lag diagnostics
+julia --project=. --startup-file=no experiments/reproduce.jl duffing dynamics_reference
+# Figure 4's 200-base endpoint, with the full scalar tests checked
+julia --project=. --startup-file=no -t 6 experiments/reproduce.jl duffing snapshots
+# Calibration-CDF and finite-300 expected CRPS
+julia --project=. --startup-file=no experiments/reproduce.jl duffing climatology
+# Additional QG/Thomas dimension references in Table A4 (512 draws)
+julia --project=. --startup-file=no experiments/reproduce.jl rp20 dimension_reference
+# From-equation calibration regeneration and original-reference checks
+julia --project=. --startup-file=no experiments/reproduce.jl duffing calibration
+# Independent validation-only BO12 reproduction; use a clean result directory
+PHYSICAD_RESULTS=runs/bo-reproduction julia --project=. --startup-file=no -t 6 experiments/reproduce.jl duffing bo
+# Optional retraining of the original 450-model pool, without overwriting frozen inputs
+julia --project=. --startup-file=no -t 6 experiments/reproduce.jl duffing train
 ```
 
-See [REPRODUCIBILITY.md](docs/REPRODUCIBILITY.md) for result-to-source mappings, numerical guarantees and retention limits, and [VALIDATION.md](docs/VALIDATION.md) for checks actually performed during extraction. Full experiments are deliberately opt-in: reproducing every seed and history length can take days. Recorded wall times depend on hardware and concurrent work and are not exact reproducibility targets.
+Full sweeps and retraining are opt-in and can be expensive. `prefix` is an installation/portability check, not a shorter replacement for a paper experiment. The selected parameters used by `test` are immutable published selections; rerunning BO does not silently change them. Outputs go under `results/` (`PHYSICAD_RESULTS`) or `runs/`; inputs are read-only. `RESYNC_ENS_INPUTS` overrides `artifacts/inputs`.
 
-## Scientific scope
-
-Own candidates and returned populations are distinct records. The controls separate donor boundary input from generated-history replay; output-record copying is not the mechanistic factor. The finite empirical CRPS is used, with an `N²` denominator. Events and adjacent windows are not independent runs. The effective dimension is a correlation diagnostic, not an independent-member count. The repository preserves unfavourable and undefined results and the disclosed Duffing reserve-pool extension.
-
-This is a public working reproduction release, not a journal submission or DOI-bearing archive. Licence, persistent DOI and author declarations remain author decisions; see [AUTHOR_ACTIONS.md](docs/AUTHOR_ACTIONS.md).
+See [REPRODUCIBILITY.md](docs/REPRODUCIBILITY.md) for paper-to-command mappings and numerical limits, [VALIDATION.md](docs/VALIDATION.md) for checks actually completed, and [PROVENANCE.md](docs/PROVENANCE.md) for portability edits. This is a working reproduction release, not a DOI-bearing archive. Existing author/vendor rights are retained in [NOTICE](NOTICE); no new licence is invented.

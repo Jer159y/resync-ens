@@ -1,0 +1,6 @@
+system,replication_policy_runs,test,factorial,recipient,history_source,history_length,long,replication
+duffing,12,4,4,3,6,25,2,6
+cdv,12,4,4,3,6,25,0,6
+ks200,12,4,4,3,6,25,0,6
+rp20,12,4,4,3,6,25,0,6
+thomas16,12,4,4,3,6,25,0,6

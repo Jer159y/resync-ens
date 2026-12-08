@@ -1,0 +1,82 @@
+version = "resync_random_only_20261203"
+status = "execution_ready"
+cases = ["duffing", "cdv", "ks200", "rp20", "thomas16"]
+members = 300
+donor_rule = "uniform_random_with_replacement_from_finite_nonrecipients"
+recipient_rule = "blind_feature_centroid"
+donor_rule_is_control_factor = false
+allow_cyclic_evidence = false
+reuse_old_selected_parameters_as_new_optimum = false
+reuse_trained_model_pools = true
+reuse_training_prefix_and_normalization = true
+reuse_disjoint_calibration_data = true
+refill_per_new_origin = true
+operational_parameter_updates = false
+operational_model_replacement = false
+raw_forecast_transfer_to_laptop = false
+
+[selection]
+method = "existing_12_evaluation_BO_then_baseline_inclusive_minimax"
+correction_counts = [1, 3, 6, 15, 30, 60, 90]
+interval_multipliers = [1, 2, 4]
+validation_origins = 2
+validation_base_intervals = 40
+replay = "full_history"
+assignment_seeds = [2026121301, 2026121302, 2026121303]
+seed_handling = "fixed common seed set; average losses across origins/windows/seeds; never choose a favourable seed"
+validity = "retain existing returned-output validity rule; invalid seed outcomes retained, no finite-subset averaging"
+losses = ["marginal_W1", "base_window_abs_log_spread_ratio"]
+no_correction_is_candidate = true
+freeze_all_case_selections_before_test = true
+
+[test]
+base_intervals = 200
+assignment_seeds = [2026121401, 2026121402, 2026121403]
+physical_data_generated_after_selection_freeze = true
+old_inspected_test_is_new_heldout = false
+preserve_paired_cohort_within_origin = true
+
+[controls]
+repeated_conditions = ["b0_r0", "b1_r0", "b0_r1", "b1_r1"]
+common_record_replacement_in_factorial = true
+factorial_primary_record = "own"
+global_untouched_no_correction_separate = true
+conditional_forks = true
+fork_and_factorial_seed = 2026121401
+recipient_rules = ["blind", "random_without_replacement"]
+donor_always_random = true
+history_sources = ["peer_generated", "original_training"]
+source_control_length_in_base_intervals = 1
+source_control_current_record_copy = false
+training_windows_phase_regime_matched = false
+refill_future_association_is_supplementary = true
+
+[diagnostics]
+joint_state_sliced_W1 = true
+ordered_lag_pair_sliced_W1 = true
+separate_own_returned = true
+never_cross_correction_boundary = true
+projection_count = 128
+sample_times_per_member = 8
+lag_fractions_of_base = [0.02, 0.10, 0.25]
+reference_check_draws = 32
+forcing_phase_bins = 24
+
+[followup]
+long_duffing_base_intervals = 1000
+history_length_curve_all_five_systems = true
+adaptive_joint_selection_of_L_p_tau = "future_policy_research"
+independent_model_pools = 3
+physical_starts_per_pool = 2
+
+[fresh_physical_seeds]
+duffing_validation = 2026120311
+duffing_test = 2026120411
+cdv_validation = 2026120321
+cdv_test = 2026120421
+ks200_validation = 2026120331
+ks200_test = 2026120431
+rp20_validation = 2026120341
+rp20_test = 2026120441
+thomas16_validation = 2026120351
+thomas16_test = 2026120451

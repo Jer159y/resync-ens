@@ -1,0 +1,12 @@
+baseline_score = 1.0
+donor_rule = "random"
+history_sha256 = "aa166602f4b35c9b08b02a5da578783ef6d0351b55d0e982d6824e566493640f"
+k = 90
+method_version = "resync_random_only_20261203"
+multiplier = 1
+score = 0.3527143063304102
+spread_loss = 0.10044757555514373
+status = "selected"
+test_accessed = false
+test_eligible = true
+w1 = 0.1853168113699195

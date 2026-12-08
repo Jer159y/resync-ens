@@ -1,0 +1,2 @@
+valid,w1,spread_loss,spread,crps,coverage90,coverage50,coverage90_absdev,effective_dimension,eligible_dimension,mean_eligible_members,excluded_missing_truth,nonfinite_returned_values,n_base_windows,n_distribution_windows
+true,0.2284535971167839,0.2626780791683354,1.302830449737433,0.5859150229030116,0.9771354166666667,0.5819940476190477,0.07962351190476183,NaN,74.51494422102478,257.3,0,0,200,20

@@ -1,0 +1,6 @@
+system,paired_initialization,full_factorial_primary_score_csv_match,n_conditional_events,k,multiplier,n_corrected_BO_configurations
+duffing,True,True,199,30,1,12
+cdv,True,True,199,30,1,12
+ks200,True,True,199,90,1,12
+rp20,True,True,199,90,1,12
+thomas16,True,True,49,90,4,12

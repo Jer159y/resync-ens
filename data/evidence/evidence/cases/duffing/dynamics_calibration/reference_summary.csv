@@ -1,0 +1,5 @@
+n_members,lag,n_draws,q05,median,q95,shuffled_median,shuffle_exceeds_reference_median,interpretation
+300,0,32,0.020920963543163744,0.028254826570800994,0.04247197363445378,0.0263259819011649,false,conditional_reference_draw_range_not_confidence_interval
+300,12,32,0.021183846267802786,0.030129633674186834,0.04652205677917858,0.17383401344604765,true,conditional_reference_draw_range_not_confidence_interval
+300,60,32,0.0239582116721807,0.0296709734008695,0.03877569778087682,0.07234782179863498,true,conditional_reference_draw_range_not_confidence_interval
+300,150,32,0.025722781521409156,0.03283249387560265,0.04125485252870652,0.057593314389827906,true,conditional_reference_draw_range_not_confidence_interval

@@ -1,0 +1,17 @@
+\begin{resyncAppendixTable}
+\caption{Matched-time CRPS against the fixed calibration CDF. The iid-300 column gives the expected score for 300 independent draws from that CDF; it is a reference, not a correction for correlated Resync members. The final column is percentage excess over calibration-CDF CRPS; negative is lower. These comparisons do not establish forecast skill conditional on the initial state.}\label{tab:climatology}
+\centering\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{llrrrr}\toprule
+System & Policy & CRPS & CDF & iid-300 & Excess (\%)\\\midrule
+Duffing & No correction & 0.7737 & 0.5699 & 0.5718 & 35.75\\
+ & Resync & 0.5676 &  &  & -0.42\\
+CDV & No correction & 0.5623 & 0.5600 & 0.5619 & 0.42\\
+ & Resync & 0.5620 &  &  & 0.35\\
+KS & No correction & 0.5858 & 0.5741 & 0.5760 & 2.03\\
+ & Resync & 0.5789 &  &  & 0.83\\
+QG & No correction & 0.6069 & 0.5388 & 0.5406 & 12.65\\
+ & Resync & 0.5488 &  &  & 1.87\\
+Thomas & No correction & 1.2427 & 0.5768 & 0.5788 & 115.43\\
+ & Resync & 0.5770 &  &  & 0.02\\
+\bottomrule\end{tabular}\end{resyncAppendixTable}
