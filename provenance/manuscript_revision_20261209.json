@@ -13,7 +13,7 @@
     "paper/versions/physicad/random_only_abstract.tex": "8332505c176ab3084a9cb2c6169c3c205979843512fd7f15517ce37b221fdbd1",
     "paper/versions/physicad/generated/long_table.tex": "a4e0e2f467e8380f24a89c274f490502d480485aa523249bea1271f7dcb03326",
     "paper/versions/physicad/generated/timeline_figure.tex": "47ca5b0eafcf7c7c1f6b3f182299427bb47efbc91fc6147b7171fad2f80c20fd",
-    "paper/versions/physicad/generated/body.tex": "78b90bc7b39dc22f98e8d397de27f8b2e2033942a3262859a937c1d7e11dd75f",
+    "paper/versions/physicad/generated/body.tex": "edb54ac2029669704a7438f414384a498bd51e8cde11e530c112788d84657248",
     "paper/versions/physicad/generated/matched_time_figure.tex": "4f8ce63236f479725614c0de7489e21fafbcb73e865a307ac2ee33ac51bbbd68",
     "paper/versions/physicad/generated/selection_table.tex": "babacdbcd5a0a47d36764f2a847b51bc0ecef9c5bb051e4e8f46a13d4b06df8d",
     "paper/versions/physicad/generated/time_recipient_figure.tex": "6f2d4595e1264e8ab222f84b4a7dabaeb9b611f9872d04fbf07b08a5a4791b60",
@@ -35,7 +35,7 @@
   ],
   "portable_manuscript_sha256": {
     "paper/auxiliary.tex": "d3e73347b63342ef1534d6f8c053590e664b44bc74c472b9ae4da28807c161a2",
-    "paper/body.tex": "36d2c8a4c9d5559ad37822fdfb615b9d3fd54dfcf6c5bc5d05a4ebc596ad6442",
+    "paper/body.tex": "02899c71b8db8af4d65f8705c444b36e0ada776be23a76cab66e74f6955bcf43",
     "paper/panel_macros.tex": "f4ce2430cda7b606a0bb99158d879ba21e8ff15074ee761db6ba1c219e0222ab",
     "paper/systems.tex": "3adf1d0749cbcd481d082d50e62888141966b26792bfb571c1b546393a3aabd0",
     "paper/manuscript.tex": "f929d0225f9ab518e8c8fa2486fcffbe3840c51299c02979ff8636436d418b12",
@@ -61,5 +61,6 @@
     "status": "complete; Appendix A summary and linked report",
     "details": "docs/numerical_verification",
     "invariant_statistics_convergence_claimed": false
-  }
+  },
+  "driving_definition": "Prescribed inputs update the fixed recipient state sequentially; recipient readout is not fed back during reconstruction; endpoint consumed once on continuation."
 }
