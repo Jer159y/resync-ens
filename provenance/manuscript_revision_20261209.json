@@ -13,16 +13,16 @@
     "paper/versions/physicad/random_only_abstract.tex": "8332505c176ab3084a9cb2c6169c3c205979843512fd7f15517ce37b221fdbd1",
     "paper/versions/physicad/generated/long_table.tex": "a4e0e2f467e8380f24a89c274f490502d480485aa523249bea1271f7dcb03326",
     "paper/versions/physicad/generated/timeline_figure.tex": "47ca5b0eafcf7c7c1f6b3f182299427bb47efbc91fc6147b7171fad2f80c20fd",
-    "paper/versions/physicad/generated/body.tex": "edb54ac2029669704a7438f414384a498bd51e8cde11e530c112788d84657248",
+    "paper/versions/physicad/generated/body.tex": "c3b16481f69cd62b37031f6d84b6dda0e5e66e38bf2c9f29ff7f6360e5d6781f",
     "paper/versions/physicad/generated/matched_time_figure.tex": "4f8ce63236f479725614c0de7489e21fafbcb73e865a307ac2ee33ac51bbbd68",
     "paper/versions/physicad/generated/selection_table.tex": "babacdbcd5a0a47d36764f2a847b51bc0ecef9c5bb051e4e8f46a13d4b06df8d",
     "paper/versions/physicad/generated/time_recipient_figure.tex": "6f2d4595e1264e8ab222f84b4a7dabaeb9b611f9872d04fbf07b08a5a4791b60",
     "paper/versions/physicad/generated/time_source_figure.tex": "d7014aa5de5652b92cbfe8e2260ea7ca29cfdc616b167e19cafa20fd04b80f78",
     "paper/versions/physicad/generated/lstm_example_figure.tex": "d1fa15a96feb1caa39f8db67eb84e49d925501278d89ba8ab1017a5e258e883b",
-    "paper/versions/physicad/auxiliary_diagnostics_20261209.tex": "d98f29604637ef03b423e19f3340a487c893f73191567a2b7c564941a695f6a4",
+    "paper/versions/physicad/auxiliary_diagnostics_20261209.tex": "86604ff25b75a3b9538aa80c9bf983b6d816cb3848d80cc695874bebdab67ba4",
     "paper/versions/physicad/generated/time_dynamics_figure.tex": "fb097a53d36cacc3b81001136c63eeec6369ea714538cfc22edbd8061f54f8e1",
     "paper/versions/physicad/generated/component_time_figure.tex": "2b677b03a5f1d4715c20f3cc64bf3e8501c6b7480eda7d71648d47fe5ac764df",
-    "paper/versions/physicad/generated/allocation_figure.tex": "c831a41bde63a5220016180ab5d68c08683d0086a058991617b32da1cf0770d1",
+    "paper/versions/physicad/generated/allocation_figure.tex": "782f15bfade901ce9f5eca9ccc2593974d623efc504a8f100e9f65d35fcc51e1",
     "paper/resync_main_physicad.tex": "7933cdd98a636c3504ac72a20f29619a10390505889c75a384ccf99b37b8ceeb",
     "paper/versions/physicad/dynamical_systems_20261209.tex": "3adf1d0749cbcd481d082d50e62888141966b26792bfb571c1b546393a3aabd0",
     "paper/versions/physicad/generated/long_figure.tex": "699ed29be2dc7d6576367957b05e0fe55468fd67ab585fae42032752491e846f"
@@ -34,8 +34,8 @@
     "Final immutable release and archive DOI after final results"
   ],
   "portable_manuscript_sha256": {
-    "paper/auxiliary.tex": "d3e73347b63342ef1534d6f8c053590e664b44bc74c472b9ae4da28807c161a2",
-    "paper/body.tex": "02899c71b8db8af4d65f8705c444b36e0ada776be23a76cab66e74f6955bcf43",
+    "paper/auxiliary.tex": "6ebee228ec1e50d0ce5f82e56b1c88ee8a3716780335670dec476bb2996bb237",
+    "paper/body.tex": "c3f74b2cbb2e54cae1e289b42ed329ce7b9c822d4985a1f20068047864b09e21",
     "paper/panel_macros.tex": "f4ce2430cda7b606a0bb99158d879ba21e8ff15074ee761db6ba1c219e0222ab",
     "paper/systems.tex": "3adf1d0749cbcd481d082d50e62888141966b26792bfb571c1b546393a3aabd0",
     "paper/manuscript.tex": "f929d0225f9ab518e8c8fa2486fcffbe3840c51299c02979ff8636436d418b12",
@@ -53,7 +53,7 @@
     "paper/layouts/timeline_figure.tex": "23eadcae1ea8fe3a6e7465c954e8fa3935377f3b22c1e36c2bb5250b7078e373",
     "paper/layouts/long_table.tex": "a4e0e2f467e8380f24a89c274f490502d480485aa523249bea1271f7dcb03326",
     "paper/layouts/random_only_abstract.tex": "8332505c176ab3084a9cb2c6169c3c205979843512fd7f15517ce37b221fdbd1",
-    "paper/layouts/allocation_figure.tex": "e8e7720396747ef5b4584794328b4a9c2716f37e3b84f3b460c144c1c21f7433",
+    "paper/layouts/allocation_figure.tex": "f905f81ea0910f67872c8a3d90bdf14d9e011c71095547ee133cdd964f853892",
     "paper/layouts/lstm_example_figure.tex": "2ef4269c95cdc859472f8e983d836cf6e46e8fff2e0fd478cc6c6d27a8e13ea6"
   },
   "figure_redraw_check": "All renderer groups and 29-page PDF build completed successfully",
@@ -62,5 +62,6 @@
     "details": "docs/numerical_verification",
     "invariant_statistics_convergence_claimed": false
   },
-  "driving_definition": "Prescribed inputs update the fixed recipient state sequentially; recipient readout is not fed back during reconstruction; endpoint consumed once on continuation."
+  "driving_definition": "Prescribed inputs update the fixed recipient state sequentially; recipient readout is not fed back during reconstruction; endpoint consumed once on continuation.",
+  "terminology_review": "Active manuscript and PDF checked: member-generated output, ensemble after donor replacement, history-driven state reconstruction, donor endpoint input; initial screening and trained model pool distinguished from operating ensemble; MAD expanded as mean absolute deviation."
 }

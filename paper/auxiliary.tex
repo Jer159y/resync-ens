@@ -14,7 +14,7 @@ A member with a sampled demeaned RMS amplitude at most $10^{-10}$, or nonfinite 
 c_{\alpha,d,b}=\frac{1}{|\mathcal T_{d,b}|}\sum_{t\in\mathcal T_{d,b}}
 \mathbf 1\!\left\{q_{(1-\alpha)/2,d}(t)\le y_d(t)\le q_{(1+\alpha)/2,d}(t)\right\}.
 \end{equation}
-The plotted inclusion rate is the window mean of $C_{\alpha,b}=D^{-1}\sum_d c_{\alpha,d,b}$. To detect coordinate imbalances hidden by that average, we also report the window mean of
+The plotted inclusion rate is the window mean of $C_{\alpha,b}=D^{-1}\sum_d c_{\alpha,d,b}$. To detect coordinate imbalances hidden by that average, we also report the mean absolute deviation (MAD) of coordinate-wise coverage from nominal, averaged over windows:
 \begin{equation}
 \operatorname{MAD}_{90,b}=\frac1D\sum_{d=1}^D|c_{0.9,d,b}-0.9|.
 \end{equation}
