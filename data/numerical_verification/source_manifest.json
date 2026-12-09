@@ -1,0 +1,44 @@
+{
+  "experiments/numerical_verification/generate.jl": {
+    "original_sha256": "ae927362eeb5fe89b954bdd928b7febd7a912b251fd863dd9a0f0d9e53b62479",
+    "portable_sha256": "77a93720f6b7e1e5a11627e034a9af419edf80a2faf2d82ffba3bf633a4bc3d8",
+    "edits": [
+      [
+        "include(\"common.jl\")",
+        "include(\"../common.jl\")"
+      ],
+      [
+        "const NR_ORIGINAL=abspath(ENV[\"INITIAL_STATE_ORIGINAL_RESULTS\"])",
+        "const NR_ORIGINAL=abspath(get(ENV,\"NUMERICAL_REFINEMENT_PHYSICAL_ROOT\",joinpath(INPUT_ROOT,\"physical\")))"
+      ],
+      [
+        "const NR_OUT=abspath(ENV[\"NUMERICAL_REFINEMENT_RESULTS\"])",
+        "const NR_OUT=abspath(get(ENV,\"NUMERICAL_REFINEMENT_RESULTS\",\"results/numerical_verification\"))"
+      ],
+      [
+        "joinpath(NR_ORIGINAL,\"cases\",a.id,\"test_physical.jld2\")",
+        "joinpath(NR_ORIGINAL,a.id,\"test_physical.jld2\")"
+      ]
+    ]
+  },
+  "experiments/numerical_verification/summarize_full.jl": {
+    "original_sha256": "d8d217402d00b1e57018095b983a8b76a0dc82254436e33a84f8949edd115bf7",
+    "portable_sha256": "0039f2f62286fe6df846ba8d561a2cc61052c9f2f58f35838e0471c3f456ae8b",
+    "edits": [
+      [
+        "include(\"common.jl\")",
+        "include(\"../common.jl\")"
+      ]
+    ]
+  },
+  "experiments/numerical_verification/summarize_ks_spatial.jl": {
+    "original_sha256": "efbcf14a28b7ab571c36f8780e181f39addab9ef4e47dd082b4d8ef41b73a3ba",
+    "portable_sha256": "44519182ebee0fc85a60f7e9e4ee2d42a3843fe05046721d846fa06c9c30d889",
+    "edits": [
+      [
+        "include(\"common.jl\")",
+        "include(\"../common.jl\")"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,83 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=23mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,booktabs,graphicx,hyperref,xcolor}
+\setlength{\emergencystretch}{3em}
+\title{Physical-generator refinement: results and interpretation}
+\author{Resync numerical verification}\date{9 December 2026}
+\begin{document}\maketitle
+\section{Assessment}
+The checks support short-time integration consistency at the sampled physical states. CDV, QG and Thomas exhibit the expected approximately sixteenfold reduction of RK4 step differences when the step is halved. Duffing differences reach floating-point sensitivity in the tested short interval. KS time-step differences decrease, while its spatial comparison identifies a small retained Nyquist component in the production discretization.
+
+Long-time statistics do not decrease monotonically toward the finest run. The present evidence therefore establishes numerical sensitivity measurements, rather than convergence of invariant statistics. In particular, the size of one finite-trajectory contrast cannot be assigned uniquely to integration bias or sampling variation. No surrogate was retrained, no correction parameters were reselected, and the manuscript's primary scores were not changed.
+
+\section{What was calculated}
+For each physical system, the stored post-transient state at forecast initialization supplies a common starting state. The production step $h$ and refinements $h/2,h/4$ are integrated at the same saved sampling interval for $200\tau_0$. Duffing uses the corresponding forcing phase. Three checkpoints from the same physical trajectory additionally supply short continuations of approximately $\tau_0/8$. These are three state checks, not three independent physical realizations. The continuation check conditions on a stored production state; it does not assess the discretization sensitivity of the original transient or training trajectory.
+
+KS additionally uses 128 and 256 grid points at $h/4$, projected onto the common 64 observed locations. Initial fields are embedded by their trigonometric interpolant. A separate 64-point control evaluates the quadratic product with $3/2$ padding at the same time step. These are checks of the generating equation and its discretization, not ESN-capacity comparisons.
+
+\section{Definitions and questions}
+\textbf{Short-time differences.} With coordinate scales $s_d$ frozen from training, the saved-time discrepancy is
+\[
+ e_{a,b}(t)=\left[\frac1D\sum_d\left(\frac{x_{a,d}(t)-x_{b,d}(t)}{s_d}\right)^2\right]^{1/2}.
+\]
+The endpoint ratio $e_{h,h/2}/e_{h/2,h/4}$ asks whether refinement reduces the local integration discrepancy. A ratio near 16 is consistent with fourth-order behavior in a resolved RK4 regime. Ratios are not interpreted when the denominator is at the floating-point sensitivity scale; an error estimate relative to an exact solution is not available.
+
+\textbf{Long-time distribution differences.} Whole-period marginal W1 compares the coordinate distributions of two equally long physical continuations, divided by $s_d$ and averaged over coordinates. It asks how much the sampled distribution changes with discretization after chaotic phase separation. It differs from timewise trajectory error and from the manuscript's prediction-versus-calibration W1. The $h/4$ continuation is a comparison run, not exact truth.
+
+\textbf{Coordinate moments and temporal covariance.} We compute the RMS across coordinates of differences in normalized means, variances and lag covariance at approximately $0.1\tau_0$. The first has units of the coordinate normalization; the latter two use its square. These checks identify distribution-location, width and ordered-time changes that a single averaged W1 can obscure. They are not relative percentage errors.
+
+\textbf{Finite-period variation.} Adjacent $10\tau_0$ blocks and the disjoint $100\tau_0$ halves of the finest continuation describe observed temporal variation. The half-period contrast uses shorter samples than the full-period comparisons. Neither contrast is an unbiased error floor, equivalence threshold or independent-run confidence interval. Similar magnitudes do not prove that a refinement difference is entirely sampling noise.
+
+\section{Short-time results}
+The table gives the largest endpoint difference across the three checkpoints and the median endpoint ratio. Each system uses its own $\tau_0$, so physical durations differ.
+\begin{center}\small
+\begin{tabular}{lrrr}\toprule
+System & $\max e_{h,h/2}$ & $\max e_{h/2,h/4}$ & Median ratio\\\midrule
+Duffing & $1.94\times10^{-13}$ & $1.09\times10^{-13}$ & Not resolved\\
+CDV & $1.90\times10^{-8}$ & $1.17\times10^{-9}$ & 16.01\\
+KS & $5.71\times10^{-6}$ & $4.62\times10^{-7}$ & 13.24\\
+QG & $1.58\times10^{-8}$ & $9.76\times10^{-10}$ & 16.03\\
+Thomas & $2.45\times10^{-10}$ & $1.53\times10^{-11}$ & 15.99\\\bottomrule
+\end{tabular}
+\end{center}
+The CDV, QG and Thomas ratios agree closely with the expected RK4 scaling. KS shows substantial reduction, with an endpoint empirical exponent of approximately $\log_2(13.24)=3.73$ in this test. This finite comparison does not establish an asymptotic order for all KS states. The Duffing values are too small to extract a reliable order from these data.
+
+\section{Long-time results}
+\begin{center}\small
+\begin{tabular}{lrrr}\toprule
+System & W1: $h$ vs $h/4$ & W1: $h/2$ vs $h/4$ & $h/4$ half contrast\\\midrule
+Duffing & 0.00552 & 0.01191 & 0.00754\\
+CDV & 0.02434 & 0.03024 & 0.00734\\
+KS & 0.02663 & 0.03858 & 0.11603\\
+QG & 0.07634 & 0.05713 & 0.06270\\
+Thomas & 0.05654 & 0.07494 & 0.11713\\\bottomrule
+\end{tabular}
+\end{center}
+Only QG has a smaller whole-period W1 for $h/2$ than for $h$ in this realization. This does not contradict short-time consistency: separated chaotic continuations visit different finite samples of the dynamics. It also prevents claiming monotone statistical convergence. CDV refinement differences exceed its measured half-period contrast, so a blanket explanation by that contrast would be unjustified.
+
+The RMS coordinate-mean differences between $h$ and $h/4$ are 0.00226, 0.0242, 0.0268, 0.0870 and 0.0570 for Duffing, CDV, KS, QG and Thomas. Normalized variance differences span 0.00675--0.0723, and lag-covariance differences span 0.00347--0.0636. QG has the largest aggregate mean and variance differences in this sample. These observations motivate caution for fine quantitative claims about invariant statistics; they do not identify their cause from one physical continuation.
+
+\section{KS spatial and nonlinear-product checks}
+At common step $h/4$, whole-period W1 is 0.04245 between 64 and 256 grid points, and 0.07628 between 128 and 256. The padded 64-point product changes whole-period W1 by 0.03848 relative to the unpadded implementation. These long-time contrasts are nonmonotone and do not by themselves establish spatial convergence.
+
+The short-time comparison is more diagnostic. Over the initial $\tau_0/8$, the 128- and 256-point observations agree to a normalized RMS of at most $1.69\times10^{-15}$. The 64-point discrepancy is approximately $7.17\times10^{-4}$ and is dominated by its Nyquist component. The production convention sets the Nyquist wavenumber to zero, leaving that coefficient undamped. Its initial physical amplitude is approximately $-8.48\times10^{-4}$; the difference from the refined-grid continuation has essentially the same component. Removing this alternating component from the discrepancy leaves endpoint normalized RMS $1.37\times10^{-6}$. Padding the product at 64 points changes the short endpoint by $6.86\times10^{-7}$.
+
+This identifies a concrete discretization convention with a small short-time effect. The original production data, training and correction experiments remain frozen. Changing this convention would define different physical data and require an explicit reassessment of dependent training and evaluation. The measured spatial contrasts are retained rather than described as zero or attributed automatically to Resync.
+
+\begin{figure}[htbp]\centering
+\begin{minipage}{.49\linewidth}\centering\textbf{(a) Short-time refinement}\par\includegraphics[width=\linewidth]{short_ratio.pdf}\end{minipage}
+\begin{minipage}{.49\linewidth}\centering\textbf{(b) Long-time distributions}\par\includegraphics[width=\linewidth]{long_distribution.pdf}\end{minipage}
+\par\medskip
+\begin{minipage}{.49\linewidth}\centering\textbf{(c) Long-time coordinate means}\par\includegraphics[width=\linewidth]{long_means.pdf}\end{minipage}
+\begin{minipage}{.49\linewidth}\centering\textbf{(d) KS discretization}\par\includegraphics[width=\linewidth]{KS_spatial.pdf}\end{minipage}
+\caption{Refinement diagnostics. Panel (a) shows median endpoint ratios across three checkpoints; the dashed line is 16. In (b), circles compare $h$ with $h/4$ and squares compare $h/2$ with $h/4$, using the complete $200\tau_0$ distributions. Panel (c) compares coordinate means at $h$ and $h/4$ after fixed normalization. Panel (d) uses $h/4$ throughout and the same observation locations. Points are single-continuation measurements without independent-run uncertainty intervals.}
+\end{figure}
+
+\section{Implications for the manuscript}
+The defensible statement is that the generating integrators were checked for short-time step consistency and finite-period statistical sensitivity, with the KS spectral convention disclosed. A statement that the continuous-system invariant distributions are numerically converged would exceed the evidence. The current Resync results remain comparisons of frozen learned models and reference data under their specified discretizations.
+
+If a stronger continuous-dynamics statistical claim is required, the next test is longer and/or independent physical continuations at the same refinement levels, with sufficient regime sampling, rather than immediate wholesale ESN retraining. A material and reproducible shift of the target statistics would then determine which training or evaluation components need revision. This report neither changes the original main scores nor bounds their sensitivity to replacing the calibration target, whose length and data role differ from this check.
+
+The accompanying CSV files and input hashes are recorded in \texttt{analysis\_manifest.json}. No significance test, equivalence threshold or fixed acceptance percentage was chosen after examining the outcomes.
+\end{document}

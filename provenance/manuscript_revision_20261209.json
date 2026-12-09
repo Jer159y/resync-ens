@@ -24,21 +24,20 @@
     "paper/versions/physicad/generated/component_time_figure.tex": "2b677b03a5f1d4715c20f3cc64bf3e8501c6b7480eda7d71648d47fe5ac764df",
     "paper/versions/physicad/generated/allocation_figure.tex": "c831a41bde63a5220016180ab5d68c08683d0086a058991617b32da1cf0770d1",
     "paper/resync_main_physicad.tex": "7933cdd98a636c3504ac72a20f29619a10390505889c75a384ccf99b37b8ceeb",
-    "paper/versions/physicad/dynamical_systems_20261209.tex": "b9705caeaca4c107342737d3564eb431bdaa22c04fd02c2420397b67dcf74797",
+    "paper/versions/physicad/dynamical_systems_20261209.tex": "3adf1d0749cbcd481d082d50e62888141966b26792bfb571c1b546393a3aabd0",
     "paper/versions/physicad/generated/long_figure.tex": "699ed29be2dc7d6576367957b05e0fe55468fd67ab585fae42032752491e846f"
   },
   "auxiliary_metrics": "Existing primary evidence; 50% coordinate MAD omitted",
   "lstm_scope": "Stored illustrative paths and plotting reproducible; frozen LSTM training pool not in the v2 ESN input archive",
   "pending": [
     "Starting-state controls: results not yet claimed",
-    "Physical generator refinement: results not yet claimed",
     "Final immutable release and archive DOI after final results"
   ],
   "portable_manuscript_sha256": {
     "paper/auxiliary.tex": "d3e73347b63342ef1534d6f8c053590e664b44bc74c472b9ae4da28807c161a2",
     "paper/body.tex": "36d2c8a4c9d5559ad37822fdfb615b9d3fd54dfcf6c5bc5d05a4ebc596ad6442",
     "paper/panel_macros.tex": "f4ce2430cda7b606a0bb99158d879ba21e8ff15074ee761db6ba1c219e0222ab",
-    "paper/systems.tex": "b9705caeaca4c107342737d3564eb431bdaa22c04fd02c2420397b67dcf74797",
+    "paper/systems.tex": "3adf1d0749cbcd481d082d50e62888141966b26792bfb571c1b546393a3aabd0",
     "paper/manuscript.tex": "f929d0225f9ab518e8c8fa2486fcffbe3840c51299c02979ff8636436d418b12",
     "paper/layouts/time_recipient_figure.tex": "ad4e874bc7c1c108a946852a10fd777ceb79861443df474c3ec37da3b8c714a2",
     "paper/layouts/training_table.tex": "4af6d56d7496497c812172cd3d4ed5dd7c9f57cf3e74b5d9993f24471caba2a7",
@@ -57,5 +56,10 @@
     "paper/layouts/allocation_figure.tex": "e8e7720396747ef5b4584794328b4a9c2716f37e3b84f3b460c144c1c21f7433",
     "paper/layouts/lstm_example_figure.tex": "2ef4269c95cdc859472f8e983d836cf6e46e8fff2e0fd478cc6c6d27a8e13ea6"
   },
-  "figure_redraw_check": "All renderer groups and 29-page PDF build completed successfully"
+  "figure_redraw_check": "All renderer groups and 29-page PDF build completed successfully",
+  "numerical_verification": {
+    "status": "complete; Appendix A summary and linked report",
+    "details": "docs/numerical_verification",
+    "invariant_statistics_convergence_claimed": false
+  }
 }

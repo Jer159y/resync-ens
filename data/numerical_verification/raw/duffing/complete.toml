@@ -1,0 +1,13 @@
+base_intervals = 200
+case = "duffing"
+finest_time_step_not_exact_truth = true
+initial_saved_column = 7001
+new_training = false
+phase_matched_Duffing = true
+physical_file_sha256 = "6f86a7b7c0c89352e12e8d535675e28cca9da0ddca69c53fd7fdbca8b451332b"
+short_checkpoints = 3
+short_horizon_steps = 75
+source_sha256 = "ae927362eeb5fe89b954bdd928b7febd7a912b251fd863dd9a0f0d9e53b62479"
+statistical_equivalence_proven = false
+status = "complete"
+training_scales_frozen = true

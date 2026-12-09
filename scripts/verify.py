@@ -32,4 +32,5 @@ assert len(list((R/'paper/figures').rglob('*.pdf')))==175
 for x in re.findall(r'\\(?:includegraphics(?:\[[^]]*\])?|resyncPanel(?:\[[^]]*\])?\{[^}]*\}\{[^}]*\})\{([^}]+)\}',tex):
  if '#' not in x:assert (R/'paper'/x).is_file(),x
 subprocess.run([sys.executable,str(R/'experiments/analytic_example.py')],check=True)
+subprocess.run([sys.executable,str(R/'scripts/verify_numerical.py')],check=True)
 print('VERIFIED',len(manifest),'files;',primary,'primary runs;',lengths,'history settings;',replications,'crossed conditions; 175 active graphics')

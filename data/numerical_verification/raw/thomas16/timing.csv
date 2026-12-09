@@ -1,0 +1,4 @@
+condition,step,grid,dealias,seconds
+h,0.02,16,false,0.8114800453186035
+h2,0.01,16,false,0.21610188484191895
+h4,0.005,16,false,0.3375871181488037

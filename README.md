@@ -87,7 +87,8 @@ coordinate MAD at 50% is not reported. The exploratory LSTM panel can be rebuilt
 from the included path data. Its frozen LSTM training pool is not included in the
 v2 ESN input archive, so this is figure reproduction, not a full LSTM rerun.
 
-Starting-state controls and physical-integrator refinement are running separately.
-Their results are not part of this revision. They will enter a new immutable
-release only after analysis and manuscript integration. See
+Starting-state controls are running separately and are not part of this revision.
+Physical-integrator refinement is complete; Appendix A summarizes the checks and
+links to [the detailed numerical verification](docs/numerical_verification/README.md).
+A new immutable release will follow the final analysis and manuscript integration. See
 `provenance/manuscript_revision_20261209.json` for the exact scope.

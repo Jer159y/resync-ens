@@ -1,0 +1,6 @@
+half_period_comparison_is_error_floor = false
+new_integration = false
+physical_starts_per_case = 1
+reference_h4_is_exact_truth = false
+source_sha256 = "d8d217402d00b1e57018095b983a8b76a0dc82254436e33a84f8949edd115bf7"
+status = "complete"

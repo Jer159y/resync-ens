@@ -1,0 +1,13 @@
+base_intervals = 200
+case = "cdv"
+finest_time_step_not_exact_truth = true
+initial_saved_column = 22001
+new_training = false
+phase_matched_Duffing = true
+physical_file_sha256 = "4b1d4205e07b74c77c178ee5864a7c9372e2907961e1330789632445f4eb8061"
+short_checkpoints = 3
+short_horizon_steps = 28
+source_sha256 = "ae927362eeb5fe89b954bdd928b7febd7a912b251fd863dd9a0f0d9e53b62479"
+statistical_equivalence_proven = false
+status = "complete"
+training_scales_frozen = true

@@ -36,7 +36,7 @@ The periodic field satisfies
 \partial_t u+u\partial_xu+\partial_x^2u+\nu\partial_x^4u=0,
 \qquad u(x+L,t)=u(x,t),
 \end{equation}
-with $L=22$ and $\nu=1$. The observed state comprises $N_x=64$ equally spaced grid values on $[0,L)$. The Fourier discretization has linear multiplier $k^2-\nu k^4$ and nonlinear term $-\tfrac12\mathrm{i}k\widehat{u^2}$. Integration uses exponential time-differencing RK4 (ETDRK4) with the contour-based coefficient evaluation of Kassam and Trefethen~\citep{kassam2005etdrk4}, using 32 contour points, $h=0.05$ and $\Delta t=0.25$. The retained real-FFT implementation sets the Nyquist wavenumber to zero and evaluates the quadratic product on the 64-point grid without an additional padding or dealiasing operation. These are implementation conventions of the evaluated discretization.
+with $L=22$ and $\nu=1$. The observed state comprises $N_x=64$ equally spaced grid values on $[0,L)$. The Fourier discretization has linear multiplier $k^2-\nu k^4$ and nonlinear term $-\tfrac12\mathrm{i}k\widehat{u^2}$. Integration uses exponential time-differencing RK4 (ETDRK4) with the contour-based coefficient evaluation of Kassam and Trefethen~\citep{kassam2005etdrk4}, using 32 contour points, $h=0.05$ and $\Delta t=0.25$. The retained real-FFT implementation sets the Nyquist wavenumber to zero, leaving any initial Nyquist coefficient undamped, and evaluates the quadratic product on the 64-point grid without additional padding or dealiasing.
 
 \paragraph{Quasi-geostrophic model.}
 The QG system is the two-layer atmospheric-channel configuration of the \texttt{qgs} framework~\citep{demaeyer2020qgs}, following its Reinhold--Pierrehumbert example~\citep{reinhold1982regimes}. Atmospheric Fourier truncation at zonal and meridional wavenumber two gives ten modes for each of the barotropic and baroclinic fields:
@@ -57,6 +57,9 @@ The cyclic sine-feedback construction~\citep{thomas1999feedback} is used with 16
 \dot x_j=\sin(x_{j+1})-b x_j,\qquad j=1,\ldots,16,\qquad x_{17}=x_1,
 \end{equation}
 with $b=0.18$. All coordinates are observed. Integration uses RK4 with $h=0.02$ and $\Delta t=0.2$. This is the 16-coordinate cyclic extension, distinct from the three-coordinate Thomas attractor.
+
+\paragraph{Numerical sensitivity checks.}
+Generator-only comparisons used steps $h$, $h/2$ and $h/4$ at unchanged saved intervals. Short continuations from three shared-state checkpoints per system retained Duffing's forcing phase. Step differences decreased approximately sixteenfold in CDV, QG and Thomas, consistent with RK4; Duffing differences approached floating-point sensitivity, and KS differences also decreased. Separate continuations of $200\tau_0$ showed nonmonotone changes in sampled distributions and moments, so convergence of invariant statistics is not established. KS checks at 128 and 256 grid points and with a padded quadratic product identified a small retained Nyquist component as the dominant initial difference from the refined grids. Training data, learned models and primary scores were unchanged. Detailed protocols, tables, figures and reproduction code are provided at \url{https://github.com/Jer159y/resync-ens/tree/main/docs/numerical_verification}.
 
 \subsection{ESN inputs and readout features}\label{app:readout}
 Let $r\in\mathbb R^{N_r}$ denote the reservoir state, indexed from one. The \texttt{linear} readout feature is $\phi(r)=r$. In the locked \texttt{ReservoirComputing.jl} version 0.12.31, the two nonlinear transformations are

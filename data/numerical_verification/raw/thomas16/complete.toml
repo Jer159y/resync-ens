@@ -1,0 +1,13 @@
+base_intervals = 200
+case = "thomas16"
+finest_time_step_not_exact_truth = true
+initial_saved_column = 12001
+new_training = false
+phase_matched_Duffing = true
+physical_file_sha256 = "b830299c791cc772ee9fe6fa763c975312bf516ff471d02b59310f4e7e400b35"
+short_checkpoints = 3
+short_horizon_steps = 12
+source_sha256 = "ae927362eeb5fe89b954bdd928b7febd7a912b251fd863dd9a0f0d9e53b62479"
+statistical_equivalence_proven = false
+status = "complete"
+training_scales_frozen = true
