@@ -13,7 +13,7 @@
     "paper/versions/physicad/random_only_abstract.tex": "8332505c176ab3084a9cb2c6169c3c205979843512fd7f15517ce37b221fdbd1",
     "paper/versions/physicad/generated/long_table.tex": "a4e0e2f467e8380f24a89c274f490502d480485aa523249bea1271f7dcb03326",
     "paper/versions/physicad/generated/timeline_figure.tex": "47ca5b0eafcf7c7c1f6b3f182299427bb47efbc91fc6147b7171fad2f80c20fd",
-    "paper/versions/physicad/generated/body.tex": "89004a06b552494c01c36bac3b053c8b816074ec6aea00156b3030f39b8be111",
+    "paper/versions/physicad/generated/body.tex": "4cbdfa7689fcf9f53b45ea877a9df62014439686aa708f6ff804d7590293bfe9",
     "paper/versions/physicad/generated/matched_time_figure.tex": "4f8ce63236f479725614c0de7489e21fafbcb73e865a307ac2ee33ac51bbbd68",
     "paper/versions/physicad/generated/selection_table.tex": "babacdbcd5a0a47d36764f2a847b51bc0ecef9c5bb051e4e8f46a13d4b06df8d",
     "paper/versions/physicad/generated/time_recipient_figure.tex": "6f2d4595e1264e8ab222f84b4a7dabaeb9b611f9872d04fbf07b08a5a4791b60",
@@ -24,8 +24,9 @@
     "paper/versions/physicad/generated/component_time_figure.tex": "2b677b03a5f1d4715c20f3cc64bf3e8501c6b7480eda7d71648d47fe5ac764df",
     "paper/versions/physicad/generated/allocation_figure.tex": "782f15bfade901ce9f5eca9ccc2593974d623efc504a8f100e9f65d35fcc51e1",
     "paper/resync_main_physicad.tex": "7933cdd98a636c3504ac72a20f29619a10390505889c75a384ccf99b37b8ceeb",
-    "paper/versions/physicad/dynamical_systems_20261209.tex": "3adf1d0749cbcd481d082d50e62888141966b26792bfb571c1b546393a3aabd0",
-    "paper/versions/physicad/generated/long_figure.tex": "699ed29be2dc7d6576367957b05e0fe55468fd67ab585fae42032752491e846f"
+    "paper/versions/physicad/dynamical_systems_20261209.tex": "c33ef60c44bfbbdd9d122dd9090eac915b740e27424a8e871dc291f4e4788b30",
+    "paper/versions/physicad/generated/long_figure.tex": "699ed29be2dc7d6576367957b05e0fe55468fd67ab585fae42032752491e846f",
+    "paper/versions/physicad/random_only_body.tex": "4cbdfa7689fcf9f53b45ea877a9df62014439686aa708f6ff804d7590293bfe9"
   },
   "auxiliary_metrics": "Existing primary evidence; 50% coordinate MAD omitted",
   "lstm_scope": "Stored illustrative paths and plotting reproducible; frozen LSTM training pool not in the v2 ESN input archive",
@@ -35,9 +36,9 @@
   ],
   "portable_manuscript_sha256": {
     "paper/auxiliary.tex": "6ebee228ec1e50d0ce5f82e56b1c88ee8a3716780335670dec476bb2996bb237",
-    "paper/body.tex": "c476a3218f59276fa2f1ff0e42ca5de8fdc733b4452a38fa34ebc9a3c6b2abb8",
+    "paper/body.tex": "e47a8811157af3ac8d034ad6707716426aac1b620c0d6613218a49dc21462023",
     "paper/panel_macros.tex": "f4ce2430cda7b606a0bb99158d879ba21e8ff15074ee761db6ba1c219e0222ab",
-    "paper/systems.tex": "3adf1d0749cbcd481d082d50e62888141966b26792bfb571c1b546393a3aabd0",
+    "paper/systems.tex": "c33ef60c44bfbbdd9d122dd9090eac915b740e27424a8e871dc291f4e4788b30",
     "paper/manuscript.tex": "f929d0225f9ab518e8c8fa2486fcffbe3840c51299c02979ff8636436d418b12",
     "paper/layouts/time_recipient_figure.tex": "ad4e874bc7c1c108a946852a10fd777ceb79861443df474c3ec37da3b8c714a2",
     "paper/layouts/training_table.tex": "4af6d56d7496497c812172cd3d4ed5dd7c9f57cf3e74b5d9993f24471caba2a7",
@@ -69,5 +70,6 @@
     "short": "state reconstruction",
     "length": "history length",
     "replay_is_separate_mechanism": false
-  }
+  },
+  "data_prose_revision": "Condensed data roles/initialization and two-sentence data/code availability; removed manually added paragraph periods duplicated by elsarticle."
 }
