@@ -72,3 +72,22 @@ julia --project=. --startup-file=no -t 6 experiments/reproduce.jl duffing train
 Full sweeps and retraining are opt-in and can be expensive. `prefix` is an installation/portability check, not a shorter replacement for a paper experiment. The selected parameters used by `test` are immutable published selections; rerunning BO does not silently change them. Outputs go under `results/` (`PHYSICAD_RESULTS`) or `runs/`; inputs are read-only. `RESYNC_ENS_INPUTS` overrides `artifacts/inputs`.
 
 See [REPRODUCIBILITY.md](docs/REPRODUCIBILITY.md) for paper-to-command mappings and numerical limits, [VALIDATION.md](docs/VALIDATION.md) for checks actually completed, and [PROVENANCE.md](docs/PROVENANCE.md) for portability edits. This is a working reproduction release, not a DOI-bearing archive. Existing author/vendor rights are retained in [NOTICE](NOTICE); no new licence is invented.
+
+## Working manuscript revision (9 December 2026)
+
+The main branch now includes the revised motivation and terminology, explicit
+physical equations and readout features, reordered appendices, and auxiliary
+correlation-dimension, coverage and near-constant-output diagnostics. The published
+`v0.2.0` tag and `reproduction-inputs-v2` archive remain unchanged.
+
+`make verify` checks retained evidence; `make paper` builds the current source;
+`make figures` also redraws the active graphics. Auxiliary diagnostics use existing
+primary runs. Coverage at 50% and 90%, and coordinate MAD at 90%, are retained;
+coordinate MAD at 50% is not reported. The exploratory LSTM panel can be rebuilt
+from the included path data. Its frozen LSTM training pool is not included in the
+v2 ESN input archive, so this is figure reproduction, not a full LSTM rerun.
+
+Starting-state controls and physical-integrator refinement are running separately.
+Their results are not part of this revision. They will enter a new immutable
+release only after analysis and manuscript integration. See
+`provenance/manuscript_revision_20261209.json` for the exact scope.

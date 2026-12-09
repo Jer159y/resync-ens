@@ -1,0 +1,27 @@
+\section{Trajectory diversity, interval coverage and near-constant output}\label{app:auxiliary}
+These diagnostics ask whether maintaining the sampled state distribution is accompanied by dispersed member behavior, appropriate interval inclusion and fewer near-constant outputs. They supplement W1, spread and CRPS without entering parameter selection. Figure~\ref{fig:auxiliary-population} compares no correction, member-generated output under Resync and the ensemble after donor replacement over the same primary tests.
+
+\emph{Correlation concentration.} The correlation-based effective dimension measures whether member segments follow similar temporal patterns. Within each base window, 64 uniformly spaced saved times are used. Each coordinate is demeaned within each member, the coordinates are concatenated, and the resulting vectors are normalized to unit Euclidean norm. For their Gram matrix $C$,
+\begin{equation}
+N_{\rm eff}=\frac{(\operatorname{tr}C)^2}{\|C\|_F^2}.
+\end{equation}
+Identical or strongly correlated patterns concentrate this dimension; anticorrelation also contributes. We report its ratio to the median of 512 matching-window calibration ensembles, using the same member count, normalization and time samples. The medians are 17.17, 20.11, 48.72, 9.62 and 19.96 for Duffing, CDV, KS, QG and Thomas. One is therefore a sampling-matched comparison level in the plotted ratio, not a universal optimum or a count of independent members. This diagnostic addresses correlation concentration rather than statistical independence.
+
+A member with a sampled demeaned RMS amplitude at most $10^{-10}$, or nonfinite values, is ineligible for correlation normalization. If any member is ineligible, the full-population dimension for that window is undefined. Whole-run averages retain such undefined values rather than averaging only favorable windows. Eligible-subset dimensions remain in the evidence files, separately labeled. Figure~\ref{fig:auxiliary-population} also shows the mean eligible-member count, so that an undefined dimension is not mistaken for zero diversity.
+
+\emph{Interval inclusion.} For nominal central coverage $\alpha\in\{0.5,0.9\}$, let $q_{p,d}(t)$ be the empirical member quantile in coordinate $d$, computed using linear interpolation. At the fixed probability-score sampling times $\mathcal T_{d,b}$ in base window $b$,
+\begin{equation}
+c_{\alpha,d,b}=\frac{1}{|\mathcal T_{d,b}|}\sum_{t\in\mathcal T_{d,b}}
+\mathbf 1\!\left\{q_{(1-\alpha)/2,d}(t)\le y_d(t)\le q_{(1+\alpha)/2,d}(t)\right\}.
+\end{equation}
+The plotted inclusion rate is the window mean of $C_{\alpha,b}=D^{-1}\sum_d c_{\alpha,d,b}$. To detect coordinate imbalances hidden by that average, we also report the window mean of
+\begin{equation}
+\operatorname{MAD}_{90,b}=\frac1D\sum_{d=1}^D|c_{0.9,d,b}-0.9|.
+\end{equation}
+Coverage is expressed as a percentage and MAD as percentage points. The questions are how frequently matched truth falls inside the ensemble intervals, and whether over- and undercoverage differ across coordinates. These are marginal inclusion diagnostics at matched times.
+
+\emph{Near-constant and nonfinite outputs.} In each base window, let $n_{{\rm const},b}$ count members whose sampled demeaned RMS amplitude is at most $10^{-10}$; $n_{{\rm nf},b}$ counts members with any nonfinite output. We distinguish the mean flagged-member fraction $B^{-1}\sum_b n_{{\rm const},b}/N$ from the number of windows containing at least one flagged member and the largest count in a window. These answer different questions: how widespread the flag is among members, how persistently it occurs over time, and its largest simultaneous extent. A tolerance-based near-constant flag is not itself a physical-failure label. No nonfinite member-generated output occurred in the completed primary tests, component controls or crossed checks.
+
+The full-population effective dimension is undefined for all no-correction cases because of ineligible members. After donor replacement, the dimension-to-reference ratios span approximately 0.74--1.72 across the five cases; they do not show a common directional shift relative to the reference. Mean 90\% inclusion after replacement ranges from 88.9\% to 93.1\%. In QG, inclusion near the nominal level (89.8\%) coexists with a coordinate MAD of 12.9 percentage points, illustrating why the mean alone is insufficient. In all three primary assignment seeds, no near-constant member is flagged after donor replacement, although some member-generated segments remain flagged. Current-segment replacement and changes in later generated behavior must therefore be read separately.
+
+\input{layouts/auxiliary_population_figure.tex}

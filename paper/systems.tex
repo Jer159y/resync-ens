@@ -1,0 +1,74 @@
+\subsection{Dynamical systems and physical integration}\label{app:equations}
+All coordinates supplied to the ESNs are observed model variables. Training-derived normalization is applied after physical integration; the equations below describe the unnormalized systems. Time intervals are expressed in each model's time units. The saved interval $\Delta t$ and the internal integration step $h$ are distinct from the correction interval $\tau=m\tau_0$, which is counted in saved steps.
+
+\paragraph{Duffing oscillator.}
+Position $q$ and velocity $v$ satisfy
+\begin{equation}
+\dot q=v,\qquad
+\dot v=-\delta v+\alpha q-\beta q^3+\gamma\cos(\omega t),
+\end{equation}
+with $(\delta,\alpha,\beta,\gamma,\omega)=(0.3,1,1,0.4,1.2)$. Both coordinates are observed; forcing phase is not an ESN input. The reference generator uses classical fourth-order Runge--Kutta (RK4), with $h=0.001$ and $\Delta t=0.1$. Physical trajectories begin at forcing phase zero. The separate exploratory LSTM illustration uses the same equation with its own integration setting specified in \ref{app:lstm}.
+
+\paragraph{Charney--DeVore model.}
+The six-mode barotropic-channel model with topography is used in the regime-switching configuration described by Crommelin et al.~\citep{crommelin2004regime}. Its equations are
+\begin{align}
+\dot x_1&=\widetilde\gamma_1x_3-C(x_1-x_1^*),\\
+\dot x_2&=-(\alpha_1x_1-\beta_1)x_3-Cx_2-\delta_1x_4x_6,\\
+\dot x_3&=(\alpha_1x_1-\beta_1)x_2-\gamma_1x_1-Cx_3+\delta_1x_4x_5,\\
+\dot x_4&=\widetilde\gamma_2x_6-C(x_4-x_4^*)+\epsilon(x_2x_6-x_3x_5),\\
+\dot x_5&=-(\alpha_2x_1-\beta_2)x_6-Cx_5-\delta_2x_4x_3,\\
+\dot x_6&=(\alpha_2x_1-\beta_2)x_5-\gamma_2x_4-Cx_6+\delta_2x_4x_2.
+\end{align}
+For $j=1,2$, the coefficients are
+\begin{align}
+\alpha_j&=\frac{8\sqrt2\,j^2(b^2+j^2-1)}{\pi(4j^2-1)(b^2+j^2)},&
+\beta_j&=\frac{\beta b^2}{b^2+j^2},\\
+\delta_j&=\frac{64\sqrt2(b^2-j^2+1)}{15\pi(b^2+j^2)},&
+\widetilde\gamma_j&=\frac{4\sqrt2\,\gamma j b}{\pi(4j^2-1)},\\
+\gamma_j&=\frac{4\sqrt2\,\gamma j^3 b}{\pi(4j^2-1)(b^2+j^2)},&
+\epsilon&=\frac{16\sqrt2}{5\pi}.
+\end{align}
+The parameters are $C=0.1$, $b=0.5$, $\beta=1.25$, $\gamma=0.2$, $x_1^*=0.95$ and $x_4^*=-0.76095$. All six coordinates are observed. Integration uses RK4 with $h=0.05$ and $\Delta t=1$.
+
+\paragraph{Kuramoto--Sivashinsky equation.}
+The periodic field satisfies
+\begin{equation}
+\partial_t u+u\partial_xu+\partial_x^2u+\nu\partial_x^4u=0,
+\qquad u(x+L,t)=u(x,t),
+\end{equation}
+with $L=22$ and $\nu=1$. The observed state comprises $N_x=64$ equally spaced grid values on $[0,L)$. The Fourier discretization has linear multiplier $k^2-\nu k^4$ and nonlinear term $-\tfrac12\mathrm{i}k\widehat{u^2}$. Integration uses exponential time-differencing RK4 (ETDRK4) with the contour-based coefficient evaluation of Kassam and Trefethen~\citep{kassam2005etdrk4}, using 32 contour points, $h=0.05$ and $\Delta t=0.25$. The retained real-FFT implementation sets the Nyquist wavenumber to zero and evaluates the quadratic product on the 64-point grid without an additional padding or dealiasing operation. These are implementation conventions of the evaluated discretization.
+
+\paragraph{Quasi-geostrophic model.}
+The QG system is the two-layer atmospheric-channel configuration of the \texttt{qgs} framework~\citep{demaeyer2020qgs}, following its Reinhold--Pierrehumbert example~\citep{reinhold1982regimes}. Atmospheric Fourier truncation at zonal and meridional wavenumber two gives ten modes for each of the barotropic and baroclinic fields:
+\begin{equation}
+\psi(x,y,t)=\sum_{a=1}^{10}\psi_a(t)F_a(x,y),\qquad
+\theta(x,y,t)=\sum_{a=1}^{10}\theta_a(t)F_a(x,y).
+\end{equation}
+The channel basis consists of the zonally symmetric modes $\sqrt2\cos(Py)$ and the wave modes $2\cos(Mnx)\sin(Py)$ and $2\sin(Mnx)\sin(Py)$, with $M,P=1,2$, on the nondimensional channel $[0,2\pi/n]\times[0,\pi]$. The observed vector is the full coefficient vector $x=(\psi_1,\ldots,\psi_{10},\theta_1,\ldots,\theta_{10})$; no reduced projection is used. The implemented Galerkin equations are the quadratic system
+\begin{equation}\label{eq:qg-tensor}
+\dot x_i=\sum_{j,k=0}^{20}\mathcal T_{ijk}X_jX_k,
+\qquad X_0=1,\quad X_j=x_j\ (j>0),\quad i=1,\ldots,20.
+\end{equation}
+The constant, linear and quadratic coefficients $\mathcal T$ are exported directly from \texttt{qgs} version 1.0.0 and distributed as \texttt{tensor.csv}; this indexed tensor fixes the mode order and all coefficients in Eq.~\eqref{eq:qg-tensor}. The aspect ratio is $n=1.3$, bottom and internal friction coefficients are $k_d=0.1$ and $k_d'=0.01$, static stability is $\sigma=0.2$ in the package convention, and Newtonian cooling is $h_d=0.045$. The equilibrium temperature has only its first modal coefficient nonzero, equal to 0.1; orography has only its second coefficient nonzero, equal to 0.2. The parameter export and tensor checksum accompany the code. The Julia tensor evaluation is checked against independently exported \texttt{qgs} right-hand sides, Jacobians and short RK4 trajectories. Production trajectories use RK4 with $h=0.1$ and $\Delta t=0.5$.
+
+\paragraph{Cyclically coupled Thomas system.}
+The cyclic sine-feedback construction~\citep{thomas1999feedback} is used with 16 coordinates:
+\begin{equation}
+\dot x_j=\sin(x_{j+1})-b x_j,\qquad j=1,\ldots,16,\qquad x_{17}=x_1,
+\end{equation}
+with $b=0.18$. All coordinates are observed. Integration uses RK4 with $h=0.02$ and $\Delta t=0.2$. This is the 16-coordinate cyclic extension, distinct from the three-coordinate Thomas attractor.
+
+\subsection{ESN inputs and readout features}\label{app:readout}
+Let $r\in\mathbb R^{N_r}$ denote the reservoir state, indexed from one. The \texttt{linear} readout feature is $\phi(r)=r$. In the locked \texttt{ReservoirComputing.jl} version 0.12.31, the two nonlinear transformations are
+\begin{equation}
+\phi^{(1)}_j(r)=\begin{cases}r_j^2,&j\text{ odd},\\r_j,&j\text{ even},\end{cases}
+\qquad
+\phi^{(2)}_j(r)=\begin{cases}r_{j-1}r_{j-2},&j>1\text{ and }j\text{ odd},\\r_j,&\text{otherwise}.\end{cases}
+\end{equation}
+They correspond to \texttt{nlat1} and \texttt{nlat2}, respectively. Transformation uses the original state components; it does not recursively use transformed components. The transformed features enter the fitted readout, while the underlying recurrent state is retained.
+
+Duffing ESNs retain unnormalized model inputs and targets. The other four systems standardize model inputs and targets by the training-target coordinate means and sample standard deviations. Separately, evaluation uses the training-derived population-standard-deviation scales for every system, including Duffing. Model-input scaling and evaluation scaling therefore have distinct roles.
+
+The Thomas reservoirs use a balanced sparse input matrix: each of the 400 nodes receives one of the 16 observed coordinates, assigned by a seeded shuffle, with 25 nodes per coordinate and a weight sampled uniformly from $[-2,2]$. This input-wiring rule is reused when training the additional Thomas model pools. Other systems retain the standard scaled input initializer. Model parameters and input wiring remain fixed during correction.
+
+\subsection{Selection and calibration settings}

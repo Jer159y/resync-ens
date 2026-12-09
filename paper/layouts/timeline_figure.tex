@@ -2,6 +2,7 @@
 \centering
 {\setlength{\resyncFigureWidth}{\linewidth}\setlength{\tabcolsep}{.2pt}
 \renewcommand{\resyncPanelDrop}{.04}\renewcommand{\resyncPanelRight}{.10}
+{\scriptsize\textcolor{resyncBase}{\rule{10pt}{.6pt}} No correction\quad\textcolor{resyncCorrected}{\rule{10pt}{.6pt}} Resync\quad\textcolor{resyncReference}{--\,--} Spread reference\quad\textcolor{resyncReference}{$\cdots$} Climatology CRPS}\par\vspace{3pt}
 \begin{tabular}{@{}cccc@{}}
  & \resyncAxisHeader{0.2933\resyncFigureWidth}{Marginal W1} & \resyncAxisHeader{0.2933\resyncFigureWidth}{Spread $S$} & \resyncAxisHeader{0.2933\resyncFigureWidth}{CRPS}\\[1pt]
 \parbox[c]{.09\resyncFigureWidth}{\raggedleft\scriptsize\bfseries Duffing}\hspace{.01\resyncFigureWidth} & \resyncPanel[0.2933\resyncFigureWidth]{a}{}{figures/panels/timeline_duffing_w1.pdf} & \resyncPanel[0.2933\resyncFigureWidth]{b}{}{figures/panels/timeline_duffing_spread.pdf} & \resyncPanel[0.2933\resyncFigureWidth]{c}{}{figures/panels/timeline_duffing_crps.pdf}\\[1pt]
@@ -10,5 +11,5 @@
 \parbox[c]{.09\resyncFigureWidth}{\raggedleft\scriptsize\bfseries QG}\hspace{.01\resyncFigureWidth} & \resyncPanel[0.2933\resyncFigureWidth]{j}{}{figures/panels/timeline_rp20_w1.pdf} & \resyncPanel[0.2933\resyncFigureWidth]{k}{}{figures/panels/timeline_rp20_spread.pdf} & \resyncPanel[0.2933\resyncFigureWidth]{l}{}{figures/panels/timeline_rp20_crps.pdf}\\[1pt]
 \parbox[c]{.09\resyncFigureWidth}{\raggedleft\scriptsize\bfseries Thomas}\hspace{.01\resyncFigureWidth} & \resyncPanel[0.2933\resyncFigureWidth]{m}{}{figures/panels/timeline_thomas16_w1.pdf} & \resyncPanel[0.2933\resyncFigureWidth]{n}{}{figures/panels/timeline_thomas16_spread.pdf} & \resyncPanel[0.2933\resyncFigureWidth]{o}{}{figures/panels/timeline_thomas16_crps.pdf}\\[1pt]
 \end{tabular}}
-\caption{Returned-ensemble test curves. Rust is no correction; teal is the Resync mean and shading is the observed range of three assignment seeds, conditional on one trained ensemble and initial condition. Gray lines mark the spread reference (dashed) or calibration-CDF CRPS (dotted). W1 uses ten-base windows; spread and CRPS use base windows. Axes are linear and start at zero; no smoothing is applied.}\label{fig:timeline}
+\caption{Ensemble after donor replacement test curves. Rust is no correction; teal is the Resync mean and shading is the observed range of three assignment seeds, conditional on one trained ensemble and initial condition. Dark gray lines mark the spread reference (dashed) or calibration-CDF CRPS (dotted). The climatological CDF is fixed; its score varies with the evaluation truth. W1 uses ten-base windows; spread and CRPS use base windows. Axes are linear and start at zero; no smoothing is applied.}\label{fig:timeline}
 \end{figure}

@@ -6,20 +6,21 @@
 \usepackage{placeins}
 \input{panel_macros}
 \setlength{\emergencystretch}{3em}
-\renewcommand{\topfraction}{0.85}
+\renewcommand{\topfraction}{0.95}
 \renewcommand{\bottomfraction}{0.75}
-\renewcommand{\textfraction}{0.10}
+\renewcommand{\textfraction}{0.05}
 \renewcommand{\floatpagefraction}{0.80}
 \setlength{\textfloatsep}{12pt plus 2pt minus 2pt}
 \setlength{\floatsep}{8pt plus 2pt minus 2pt}
+\setcounter{topnumber}{4}\setcounter{bottomnumber}{3}\setcounter{totalnumber}{6}\raggedbottom
 \makeatletter
 % Keep the standard first-page wording without the trailing-space box in older elsarticle versions.
 \def\ps@pprintTitle{\let\@oddhead\@empty\let\@evenhead\@empty\def\@oddfoot{\footnotesize\itshape Preprint submitted to \@journal\hfill\@date}\let\@evenfoot\@oddfoot}
 \setlength{\@fptop}{0pt}
 \setlength{\@fpsep}{10pt}
 \setlength{\@fpbot}{0pt plus 1fil}
-\newenvironment{resyncAppendixFigure}{\par\addvspace{6pt}\noindent\begin{minipage}{\linewidth}\centering\def\@captype{figure}}{\end{minipage}\par\addvspace{6pt}}
-\newenvironment{resyncAppendixTable}{\par\addvspace{6pt}\noindent\begin{minipage}{\linewidth}\centering\def\@captype{table}}{\end{minipage}\par\addvspace{6pt}}
+\newenvironment{resyncAppendixFigure}{\begin{figure}[!htbp]\centering}{\end{figure}}
+\newenvironment{resyncAppendixTable}{\begin{table}[!htbp]\centering}{\end{table}}
 \makeatother
 \journal{Physica D}
 \begin{document}
@@ -31,13 +32,14 @@
 \ead{pwkim@unist.ac.kr}
 \affiliation[unist]{organization={Department of Mathematical Science, Ulsan National Institute of Science and Technology},city={Ulsan},country={Republic of Korea}}
 \begin{abstract}
-\input{abstract}
+\input{layouts/random_only_abstract}
 \end{abstract}
 \begin{keyword}
 Reservoir computing \sep Ensemble prediction \sep Resynchronization \sep State reconstruction \sep Chaotic dynamics
 \end{keyword}
 \end{frontmatter}
 \input{body}
+\FloatBarrier
 \bibliographystyle{elsarticle-num}
 \bibliography{resync_references,refs_new}
 \end{document}

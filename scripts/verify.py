@@ -28,8 +28,8 @@ assert len(qualification)==30 and any(float(r['paired_change'])>0 for r in quali
 tex='\n'.join(p.read_text() for p in (R/'paper').rglob('*.tex'))
 assert 'dynamics-visual-trial' not in tex and 'fig:temporal' not in tex and 'sequence_model' not in tex
 assert not re.search(r'Appendix[~\s]+\\ref\{app:',tex)
-assert len(list((R/'paper/figures/panels').glob('*.pdf')))==99
+assert len(list((R/'paper/figures').rglob('*.pdf')))==175
 for x in re.findall(r'\\(?:includegraphics(?:\[[^]]*\])?|resyncPanel(?:\[[^]]*\])?\{[^}]*\}\{[^}]*\})\{([^}]+)\}',tex):
  if '#' not in x:assert (R/'paper'/x).is_file(),x
 subprocess.run([sys.executable,str(R/'experiments/analytic_example.py')],check=True)
-print('VERIFIED',len(manifest),'files;',primary,'primary runs;',lengths,'history settings;',replications,'crossed conditions; 100 active graphics')
+print('VERIFIED',len(manifest),'files;',primary,'primary runs;',lengths,'history settings;',replications,'crossed conditions; 175 active graphics')

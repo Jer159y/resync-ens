@@ -5,15 +5,17 @@ R=Path(__file__).resolve().parents[1]
 p=argparse.ArgumentParser();p.add_argument('--redraw',action='store_true');args=p.parse_args()
 def run(cmd,cwd=R):subprocess.run([str(x) for x in cmd],cwd=cwd,check=True)
 run([sys.executable,R/'scripts/reproduce_tables.py'])
+run([sys.executable,R/'scripts/prepare_auxiliary.py'])
 work=R/'build/paper'
 if work.exists():shutil.rmtree(work)
 shutil.copytree(R/'paper',work)
-for path in (R/'build/generated').glob('*.tex'):
- if (work/'layouts'/path.name).exists():
-  s=path.read_text().replace('versions/physicad/generated/','layouts/').replace('versions/physicad/figures/random_only/','figures/panels/').replace('versions/physicad/figures/fig01.pdf','figures/concept.pdf')
-  (work/'layouts'/path.name).write_text(s)
+# Reaggregation verifies numerical evidence; preserve the current manuscript captions and layouts.
 if args.redraw:
  run(['julia','--project='+str(R),'--startup-file=no',R/'figures/render.jl',R/'build/evidence',work/'figures/panels',R/'data/snapshots'])
+ run(['julia','--project='+str(R),'--startup-file=no',R/'figures/render_components.jl',R/'data/evidence',work/'figures/component_time_20261208','--policies'])
+ run(['julia','--project='+str(R),'--startup-file=no',R/'figures/render_time_summary.jl',R/'data/evidence',work/'figures/appendix_time_summary_20261208'])
+ run(['julia','--project='+str(R),'--startup-file=no',R/'figures/render_lstm.jl',R/'data/lstm_example',work/'figures/lstm_random_20261208'])
+ run(['julia','--project='+str(R),'--startup-file=no',R/'figures/render_auxiliary.jl',R/'data/auxiliary',work/'figures/auxiliary_20261209'])
  render=R/'build/concept_render';render.mkdir(exist_ok=True)
  shutil.copytree(R/'figures',render/'figures',dirs_exist_ok=True)
  run(['julia','--project='+str(R),'--startup-file=no',render/'figures/concept/draw.jl'],render)

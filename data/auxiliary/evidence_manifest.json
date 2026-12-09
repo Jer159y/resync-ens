@@ -1,0 +1,18 @@
+{
+  "source_files": {
+    "data/evidence/tables/primary_seeds.csv": "09cc45407f375afabdcbb99f225443ea7cc39394b70eee4e664e247a725ef559",
+    "data/evidence/base_window_flags.csv": "7741dddd59a7b6b010790afa405dfe5409171d61a1fafd365fbf7e959da77bb2",
+    "data/evidence/evidence/inputs/duffing/reference.toml": "f7531e3e5636ff3140baf2f190490147de61be24078e229680d29942abd1931c",
+    "data/evidence/evidence/inputs/cdv/reference.toml": "04d158e59be5fcba9fe333bdb3f58548422ce493c6749ea67a1bf64cb8f8ae9f",
+    "data/evidence/evidence/inputs/ks200/reference.toml": "bda8bba8f7f736ec820cfc39869f00c47cd00b8c09a4603bba893109ec7958f3",
+    "data/evidence/evidence/inputs/rp20/reference.toml": "067e6882f62e2d9c082b6b04d3e0d520f7b2f9f0ba5e3c00da80d0f057266967",
+    "data/evidence/auxiliary_reference/rp20/dimension_reference.toml": "f4a557dd83e361fb42f68649ff039eeb4f8017a3210a67df21d416bce876366e",
+    "data/evidence/evidence/inputs/thomas16/reference.toml": "c451a280189fd7d2389a597fd1c2a868c66d17d9cfa862d012b96fafcdda3dd8",
+    "data/evidence/auxiliary_reference/thomas16/dimension_reference.toml": "d9c99cf02ef707963b94ac2f0744821d390d3d56dc0983b47be08925e5c83b78"
+  },
+  "n_records": 210,
+  "new_rollouts": false,
+  "new_metric_estimates": false,
+  "coverage50_coordinate_MAD_available": false,
+  "undefined_dimension_values_retained": true
+}

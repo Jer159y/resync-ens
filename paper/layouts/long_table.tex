@@ -1,11 +1,12 @@
 \begin{resyncAppendixTable}
-\caption{Duffing continuation: returned-population block means and recorded operational time. The first 200-base score CSV rows reproduce the main first-seed test exactly. Logged generation/correction time excludes loading, score evaluation and branch analysis; measurements are not isolated hardware benchmarks.}\label{tab:long}
+\caption{Duffing continuation: post-replacement ensemble block means and recorded operation time. Scores over the first 200 base intervals exactly reproduce the primary test at the first assignment seed. Generation and correction times exclude loading, diagnostic scoring and event branches.}\label{tab:long}
 \centering\scriptsize
 \setlength{\tabcolsep}{3pt}
 \begin{tabular}{llrrrr}\toprule
 \shortstack{Base\\intervals} & Policy & W1 & $S$ & CRPS & Time (h)\\\midrule
 1--1000 & No correction & 4.059 & 13.879 & 0.8296 & 0.076\\
  & Resync & 0.026 & 1.000 & 0.5713 & 3.930\\
+\midrule
 1--200 & No correction & 3.598 & 13.060 & 0.7737 & 0.015\\
  & Resync & 0.028 & 0.994 & 0.5680 & 0.169\\
 201--400 & No correction & 4.072 & 13.887 & 0.8322 & 0.015\\
