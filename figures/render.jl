@@ -178,7 +178,7 @@ end
 # Ordered replay-length settings; categorical horizontal spacing is explicit.
 lens=csvrows(joinpath(tab,"history_length.csv"))
 for c in cases,metric in ["w1","spread","crps","operation_minutes"]
- f,a=panel(w=350,h=220,xlabel=c=="thomas16" ? "Replay length" : "");a.yticklabelsize=21;a.xlabelsize=21
+ f,a=panel(w=350,h=220,xlabel=c=="thomas16" ? "History length" : "");a.yticklabelsize=21;a.xlabelsize=21
  rs=matchrows(lens;system=c,scope="returned");sort!(rs;by=r->num(r["steps"]))
  if !isempty(rs)
   n=length(rs);scatterlines!(a,1:n,col(rs,metric);color=teal,linewidth=1.8,markersize=7)
