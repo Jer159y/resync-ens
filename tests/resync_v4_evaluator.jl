@@ -1,5 +1,5 @@
 using Test, Statistics
-include(joinpath(@__DIR__,"..","kernels","resync_v4_evaluator.jl"))
+include(joinpath(@__DIR__,"..","src","metrics","resync_v4_evaluator.jl"))
 using .ResyncV4Evaluator
 @testset "v4 fixed-window streaming integration" begin
     A=repeat(reshape([-1.,0.,1.],1,1,3),1,4,1)

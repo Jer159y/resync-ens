@@ -4,6 +4,7 @@ import csv,json,hashlib,statistics,math,tomllib,re,subprocess,sys
 R=Path(__file__).resolve().parents[1];D=R/'data/evidence'
 manifest=json.loads((R/'provenance/files.json').read_text())
 for n,h in manifest.items():assert hashlib.sha256((R/n).read_bytes()).hexdigest()==h,n
+subprocess.run([sys.executable,str(R/'scripts/verify_refactor.py')],check=True)
 def rows(p):return list(csv.DictReader(p.open()))
 primary=0;replications=0;lengths=0
 for c in ['duffing','cdv','ks200','rp20','thomas16']:
@@ -33,4 +34,5 @@ for x in re.findall(r'\\(?:includegraphics(?:\[[^]]*\])?|resyncPanel(?:\[[^]]*\]
  if '#' not in x:assert (R/'paper'/x).is_file(),x
 subprocess.run([sys.executable,str(R/'experiments/analytic_example.py')],check=True)
 subprocess.run([sys.executable,str(R/'scripts/verify_numerical.py')],check=True)
+subprocess.run([sys.executable,str(R/'scripts/reproduce_tables.py')],check=True)
 print('VERIFIED',len(manifest),'files;',primary,'primary runs;',lengths,'history settings;',replications,'crossed conditions; 175 active graphics')

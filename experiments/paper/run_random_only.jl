@@ -1,6 +1,6 @@
 # Only this entry point is executed by the new frozen runtime.
 include("policy_engine.jl")
-const RP=TOML.parsefile(joinpath(@__DIR__,"../configs/protocol.toml"))
+const RP=TOML.parsefile(joinpath(@__DIR__,"../../configs/paper/protocol.toml"))
 const RR=PDROOT
 const RO_CHECKED_INPUTS=Set{String}()
 
@@ -147,7 +147,7 @@ function ro_select(id)
 end
 
 function ro_smoke()
-    using_tests=joinpath(@__DIR__,"../tests/assignment_tests.jl");include(using_tests)
+    using_tests=joinpath(@__DIR__,"../../tests/assignment_tests.jl");include(using_tests)
     a=ro_inputs("duffing";role="smoke");file,origins=ro_generate(a,"validation");origin=first(origins)
     baseline_hash=""
     for (label,k,replay,boundary,record_copy,forks) in [("none",0,"none",false,false,false),("full",90,"full",true,true,true),("repeat",90,"full",true,true,false)]

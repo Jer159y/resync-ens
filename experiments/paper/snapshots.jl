@@ -21,7 +21,7 @@ function reproduce_snapshots(id)
   check_published(id,out,policy,seed)
   points[]===nothing&&error("Endpoint not observed")
   paper1_csv(joinpath(out,"snapshot.csv"),[(slot=j,model_id=ctx.member_ids[j],x=p[1],y=p[2]) for (j,p) in enumerate(points[])])
-  expected=control_csv(joinpath(@__DIR__,"../data/snapshots",id,policy*"_returned.csv"))
+  expected=control_csv(joinpath(@__DIR__,"../../data/snapshots",id,policy*"_returned.csv"))
   @assert maximum(max(abs(control_num(expected[j][:x])-p[1]),abs(control_num(expected[j][:y])-p[2])) for (j,p) in enumerate(points[]))<1e-9
   println("SNAPSHOT_REPRODUCED ",id," ",policy);flush(stdout)
   ctx=nothing;GC.gc()

@@ -1,0 +1,72 @@
+[
+  {
+    "case": "cdv",
+    "policy": "no_correction",
+    "first_own_hash_exact": true,
+    "maximum_scalar_difference": 0.0,
+    "source_manifest_current": true
+  },
+  {
+    "case": "cdv",
+    "policy": "resync",
+    "first_own_hash_exact": true,
+    "maximum_scalar_difference": 0.0,
+    "source_manifest_current": true
+  },
+  {
+    "case": "duffing",
+    "policy": "no_correction",
+    "first_own_hash_exact": true,
+    "maximum_scalar_difference": 0.0,
+    "source_manifest_current": true
+  },
+  {
+    "case": "duffing",
+    "policy": "resync",
+    "first_own_hash_exact": true,
+    "maximum_scalar_difference": 0.0,
+    "source_manifest_current": true
+  },
+  {
+    "case": "ks200",
+    "policy": "no_correction",
+    "first_own_hash_exact": true,
+    "maximum_scalar_difference": 0.0,
+    "source_manifest_current": true
+  },
+  {
+    "case": "ks200",
+    "policy": "resync",
+    "first_own_hash_exact": true,
+    "maximum_scalar_difference": 0.0,
+    "source_manifest_current": true
+  },
+  {
+    "case": "rp20",
+    "policy": "no_correction",
+    "first_own_hash_exact": true,
+    "maximum_scalar_difference": 0.0,
+    "source_manifest_current": true
+  },
+  {
+    "case": "rp20",
+    "policy": "resync",
+    "first_own_hash_exact": true,
+    "maximum_scalar_difference": 0.0,
+    "source_manifest_current": true
+  },
+  {
+    "case": "thomas16",
+    "policy": "no_correction",
+    "first_own_hash_exact": true,
+    "maximum_scalar_difference": 0.0,
+    "source_manifest_current": true
+  },
+  {
+    "case": "thomas16",
+    "policy": "resync",
+    "first_own_hash_exact": true,
+    "maximum_scalar_difference": 0.0,
+    "source_manifest_current": true
+  }
+]

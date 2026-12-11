@@ -1,5 +1,5 @@
 # Postprocessing only; no new integration, training, model selection or corrections.
-include("../common.jl")
+include("../paper/common.jl")
 root=abspath(ENV["NUMERICAL_REFINEMENT_RESULTS"])
 rows=NamedTuple[];coordinates=NamedTuple[]
 for id in ["duffing","cdv","ks200","rp20","thomas16"]

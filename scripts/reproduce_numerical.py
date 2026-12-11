@@ -4,7 +4,7 @@ import argparse, csv, math, re, shutil, subprocess, sys
 R=Path(__file__).resolve().parents[1]
 p=argparse.ArgumentParser();p.add_argument('--redraw',action='store_true');p.add_argument('--tables-only',action='store_true');args=p.parse_args()
 def run(cmd,cwd=R):subprocess.run([str(x) for x in cmd],cwd=cwd,check=True)
-run([sys.executable,R/'scripts/analyze_numerical.py'])
+run([sys.executable,R/'scripts/analysis/analyze_numerical.py'])
 derived=R/'build/numerical_verification/derived'
 for path in (R/'data/numerical_verification/derived').glob('*.csv'):
     with path.open() as f:expected=list(csv.DictReader(f))

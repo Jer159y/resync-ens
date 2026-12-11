@@ -1,5 +1,5 @@
 if !isdefined(@__MODULE__,:ResyncV4Metrics)
-    include(joinpath(@__DIR__,"resync_v4_metrics.jl"))
+    include(joinpath(@__DIR__,"../metrics/resync_v4_metrics.jl"))
 end
 module ResyncV4Calibration
 using Random, Statistics

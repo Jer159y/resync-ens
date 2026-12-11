@@ -1,10 +1,11 @@
 """Check archived refinement inputs and reversible portability edits, without Julia."""
 from pathlib import Path
 import hashlib, json, tomllib, subprocess, sys
+from verify_refactor import baseline_source
 R=Path(__file__).resolve().parents[1];D=R/'data/numerical_verification'
 sources=json.loads((D/'source_manifest.json').read_text())
 for name,record in sources.items():
-    source=(R/name).read_text()
+    source=baseline_source(name)
     assert hashlib.sha256(source.encode()).hexdigest()==record['portable_sha256'],name
     for old,new in reversed(record['edits']):
         assert source.count(new)==1,(name,new)

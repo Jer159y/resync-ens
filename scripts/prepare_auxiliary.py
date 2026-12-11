@@ -1,7 +1,7 @@
 """Export existing auxiliary evidence for the appendix; no model/score recomputation."""
 from pathlib import Path
 import csv,tomllib,hashlib,json,math,statistics
-R=Path(__file__).resolve().parents[1];P=R/'data/evidence';O=R/'data/auxiliary';O.mkdir(parents=True,exist_ok=True)
+R=Path(__file__).resolve().parents[1];P=R/'data/evidence';O=R/'build/auxiliary';O.mkdir(parents=True,exist_ok=True)
 inputs={}
 def read(p):
  inputs[str(p.relative_to(R))]=hashlib.sha256(p.read_bytes()).hexdigest()
@@ -27,7 +27,7 @@ for name,rr in [('plot_values.csv',rows),('dimension_references.csv',refs)]:
  with (O/name).open('w') as f:w=csv.DictWriter(f,fieldnames=rr[0].keys());w.writeheader();w.writerows(rr)
 (O/'evidence_manifest.json').write_text(json.dumps({'source_files':inputs,'n_records':len(rows),'new_rollouts':False,'new_metric_estimates':False,'coverage50_coordinate_MAD_available':False,'undefined_dimension_values_retained':True},indent=2)+'\n')
 print('Prepared',len(rows),'existing metric rows and five dimension references')
-D=R/'build/generated'
+D=R/'build/generated';D.mkdir(parents=True,exist_ok=True)
 titles=[('coverage50','50\\% coverage'),('coverage90','90\\% coverage'),('coverage90_absdev','90\\% coordinate MAD'),('dimension_ratio','Correlation-based dimension'),('constant_fraction','Near-constant members'),('eligible_members','Members eligible for correlation')]
 t=r'\begin{resyncAppendixFigure}\centering'+'\n'+r'{\scriptsize\textcolor[HTML]{727C83}{$\times$} No correction\quad\textcolor{resyncBase}{$\bullet$} Member-generated\quad\textcolor{resyncCorrected}{$\blacklozenge$} After donor replacement}\par\vspace{3pt}'+'\n'+r'{\setlength{\resyncFigureWidth}{\linewidth}'+'\n'
 for i,(stem,title) in enumerate(titles):

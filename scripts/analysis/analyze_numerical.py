@@ -2,7 +2,7 @@
 from pathlib import Path
 import csv, json, hashlib, statistics, math, tomllib
 import argparse
-R=Path(__file__).resolve().parents[1]
+R=Path(__file__).resolve().parents[2]
 parser=argparse.ArgumentParser();parser.add_argument('--source',type=Path,default=R/'data/numerical_verification/raw');parser.add_argument('--out',type=Path,default=R/'build/numerical_verification/derived');args=parser.parse_args()
 S=args.source.resolve();O=args.out.resolve();O.mkdir(parents=True,exist_ok=True)
 

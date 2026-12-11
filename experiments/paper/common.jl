@@ -1,7 +1,7 @@
 # Portable orchestration around the archived numerical kernels.
-include(joinpath(@__DIR__,"../kernels/bootstrap.jl"))
-const INPUT_ROOT=abspath(get(ENV,"RESYNC_ENS_INPUTS","artifacts/inputs"))
-const RUN_ROOT=abspath(get(ENV,"RESYNC_ENS_RUNS","runs"))
+include(joinpath(@__DIR__,"../../src/bootstrap.jl"))
+const INPUT_ROOT=abspath(get(ENV,"RESYNC_ENS_INPUTS",joinpath(@__DIR__,"../../artifacts/inputs")))
+const RUN_ROOT=abspath(get(ENV,"RESYNC_ENS_RUNS",joinpath(@__DIR__,"../../runs")))
 function case_inputs(id)
     dir=joinpath(INPUT_ROOT,"cases",id)
     isfile(joinpath(dir,"case.toml"))||error("Missing input artifact for $id. Run python3 scripts/fetch_artifacts.py first.")

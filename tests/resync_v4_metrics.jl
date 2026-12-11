@@ -1,5 +1,5 @@
 using Test, Random, Statistics, LinearAlgebra
-include(joinpath(@__DIR__,"..","kernels","resync_v4_metrics.jl"))
+include(joinpath(@__DIR__,"..","src","metrics","resync_v4_metrics.jl"))
 using .ResyncV4Metrics
 @testset "v4 finite empirical metrics and protected selection" begin
     rng=MersenneTwister(61)

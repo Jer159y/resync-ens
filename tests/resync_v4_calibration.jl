@@ -1,5 +1,5 @@
 using Test, Random, Statistics
-include(joinpath(@__DIR__,"..","kernels","resync_v4_calibration.jl"))
+include(joinpath(@__DIR__,"..","src","selection","resync_v4_calibration.jl"))
 using .ResyncV4Calibration
 using .ResyncV4Metrics
 @testset "v4 matched calibration and exact pooled references" begin

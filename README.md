@@ -1,94 +1,85 @@
 # resync-ens
 
-Reproducibility materials for **Peer-driven resynchronization for distributional fidelity in reservoir ensembles**, Soobin Choi and Pilwon Kim. Current Physica D working manuscript; reproduction version **0.2.0**, 8 December 2026.
+Research code and frozen numerical evidence for **Peer-driven resynchronization for distributional fidelity in reservoir ensembles**, Soobin Choi and Pilwon Kim. Version **1.1.0** reorganizes the reproduction code without changing the scientific protocol or reported results.
 
-This is a curated extraction of the paper's numerical dependencies and evidence. The default donor rule is uniform random sampling **with replacement from finite nonrecipients**. Earlier donor rules, sequential-model illustrations, development searches and professor-discussion figures are absent from this version. Historical version 0.1.0 remains available through its Git tag; do not combine its results with this release.
+Donors are sampled uniformly **with replacement from finite nonrecipients**. The original model weights, operating cohorts, physical trajectories, normalization, random streams and selected hyperparameters are preserved. Historical releases must not be mixed across donor protocols.
 
-## Quick reproduction: no Julia or large input download
+## Verify the archived results
 
-Python **3.13** and a TeX installation with `pdflatex`, `bibtex`, `elsarticle` and the standard packages used by the paper:
+Python 3.13 or later; no Julia, TeX, credentials or large input download is needed:
 
 ```sh
-python3 scripts/verify.py
-python3 scripts/build.py
+make verify
 ```
 
-The first command checks content hashes, paired initialization, all 20 primary run records, all 125 finite-history settings and all 30 crossed conditions. The build independently reaggregates 15 numerical evidence tables, checks them against the archived tables and builds `build/paper/manuscript.pdf`. It does **not** train models or generate new forecasts. All 100 graphics actually used by the paper are included; panel letters and layouts remain editable LaTeX.
+This checks repository integrity, unchanged scientific sources after reversing recorded path edits, 20 primary run records, 125 history settings, 30 crossed conditions, all 15 reaggregated evidence tables, and retained physical-generator diagnostics. It does not run new forecasts. Generated files stay in ignored `build/`.
 
-## Regenerate the graphics
+## Julia tests and graphics
 
-Julia **1.12.5**, the committed `Manifest.toml` and the vendored dependency reproduce the numerical package environment used on mac-studio. BLAS is single-threaded.
+Use Julia **1.12.5** and the committed environment; do not update or resolve package versions:
 
 ```sh
-julia --project=. --startup-file=no -e 'using Pkg; Pkg.instantiate()'
-julia --project=. --startup-file=no tests/runtests.jl
-python3 scripts/build.py --redraw
+julia --project=. --startup-file=no -e 'using Pkg; Pkg.instantiate(;allow_autoprecomp=false)'
+make test
+make figures
 ```
 
-This regenerates the 99 data panels and the concept figure, then builds the paper. These plots use compact observations, not full forecast arrays. The five systems are Duffing, Charney–DeVore (CDV), Kuramoto–Sivashinsky (KS, 200-node ESNs), the QG model with 20 variables, and the cyclic Thomas system with 16 variables.
+The tests retain the original **77 assertions**. Graphics use compact observations: 174 data panels and the concept components are regenerated under `build/figures` and `build/concept_render`. The archived concept assembly is copied by default; to rebuild that single schematic assembly as well, run `python3 scripts/render_figures.py --concept` with `pdflatex` installed. There is no manuscript build target. Numerical diagnostics have four additional graphics, separate from the paper's 175 PDFs; see [their instructions](docs/numerical_verification/README.md).
 
-## Re-execute the numerical experiments
+## Re-execute the original numerical prefixes
 
-The separate [input release](https://github.com/Jer159y/resync-ens/releases/tag/reproduction-inputs-v2) contains 2,307 checksummed files (about 1.45 GB compressed): original training inputs, unchanged portable model weights, calibration targets/partitions, physical validation/test trajectories and QG coefficients. It contains no ensemble forecast cache. These files are kept out of Git history.
+The separate [input release](https://github.com/Jer159y/resync-ens/releases/tag/reproduction-inputs-v2) contains `physicad-inputs-v2.tar.gz` (1,445,557,527 bytes, approximately 1.45 GB compressed). Its **2,307 checksummed files** include 450 original models per system (2,250 total), training and calibration inputs, fixed validation/test physical trajectories, and QG coefficients. It contains no ensemble forecast cache. Large inputs are not tracked in Git.
 
 ```sh
-python3 scripts/fetch_artifacts.py
-# Two original policies, all 300 members, first 20 base intervals; check original anchors
+make inputs
+python3 scripts/verify_inputs.py
+make prefix
+```
+
+`make prefix` executes five systems, two original policies per system, all 300 members and the first 20 base intervals, in a fresh results directory. It checks exact first-output hashes and original scalar-window tolerances, reports actual maximum differences, and preserves logs under `results/prefix-<UTC time>/`. Prefix checks do not replace full paper experiments.
+
+For one case:
+
+```sh
 julia --project=. --startup-file=no -t 6 experiments/reproduce.jl duffing prefix
-# Full 200-base test: no correction and all three prescribed assignment seeds
+```
+
+Cases: `duffing`, `cdv`, `ks200`, `rp20`, `thomas16`. The public CLI remains compatible. Defaults are rooted at the repository, even when launched elsewhere. Overrides: `RESYNC_ENS_INPUTS`, `RESYNC_ENS_RUNS`, `PHYSICAD_RESULTS`. Use a fresh output directory for each verification; inputs are immutable.
+
+## Optional full experiments
+
+```sh
 julia --project=. --startup-file=no -t 6 experiments/reproduce.jl duffing test
 ```
 
-Substitute `cdv`, `ks200`, `rp20` or `thomas16`. The following stages retain the original counts, seeds and horizons:
+Replace `test` with `controls`, `history`, `replication`, `dynamics`, `dynamics_reference`, `snapshots`, `climatology`, `calibration` or `train`. `long` applies to Duffing; `dimension_reference` supplies the QG/Thomas references. These retain the original counts, horizons and seeds and can be expensive. Training writes a new pool, never the frozen weights. Independent BO requires a fresh directory:
 
 ```sh
-# Four repeated component policies and common-parent event branches;
-# random-recipient and peer/training-history controls
-julia --project=. --startup-file=no -t 6 experiments/reproduce.jl duffing controls
-# All 25 finite replay lengths at the selected budget
-julia --project=. --startup-file=no -t 6 experiments/reproduce.jl duffing history
-# The complete 1,000-base Duffing continuation
-julia --project=. --startup-file=no -t 6 experiments/reproduce.jl duffing long
-# Three newly trained model pools crossed with two physical initial conditions
-julia --project=. --startup-file=no -t 6 experiments/reproduce.jl duffing replication
-# Within-segment joint and ordered-lag-pair diagnostics, full original tests
-julia --project=. --startup-file=no -t 6 experiments/reproduce.jl duffing dynamics
-# Calibration-check ensembles for the joint/lag diagnostics
-julia --project=. --startup-file=no experiments/reproduce.jl duffing dynamics_reference
-# Figure 4's 200-base endpoint, with the full scalar tests checked
-julia --project=. --startup-file=no -t 6 experiments/reproduce.jl duffing snapshots
-# Calibration-CDF and finite-300 expected CRPS
-julia --project=. --startup-file=no experiments/reproduce.jl duffing climatology
-# Additional QG/Thomas dimension references in Table A4 (512 draws)
-julia --project=. --startup-file=no experiments/reproduce.jl rp20 dimension_reference
-# From-equation calibration regeneration and original-reference checks
-julia --project=. --startup-file=no experiments/reproduce.jl duffing calibration
-# Independent validation-only BO12 reproduction; use a clean result directory
-PHYSICAD_RESULTS=runs/bo-reproduction julia --project=. --startup-file=no -t 6 experiments/reproduce.jl duffing bo
-# Optional retraining of the original 450-model pool, without overwriting frozen inputs
-julia --project=. --startup-file=no -t 6 experiments/reproduce.jl duffing train
+PHYSICAD_RESULTS=results/independent-bo julia --project=. --startup-file=no -t 6 experiments/reproduce.jl duffing bo
 ```
 
-Full sweeps and retraining are opt-in and can be expensive. `prefix` is an installation/portability check, not a shorter replacement for a paper experiment. The selected parameters used by `test` are immutable published selections; rerunning BO does not silently change them. Outputs go under `results/` (`PHYSICAD_RESULTS`) or `runs/`; inputs are read-only. `RESYNC_ENS_INPUTS` overrides `artifacts/inputs`.
+BO does not overwrite published selections or turn an inspected test into new held-out evidence. Direct execution of `experiments/paper/run_random_only.jl` launches the complete research pipeline and is not an installation check.
 
-See [REPRODUCIBILITY.md](docs/REPRODUCIBILITY.md) for paper-to-command mappings and numerical limits, [VALIDATION.md](docs/VALIDATION.md) for checks actually completed, and [PROVENANCE.md](docs/PROVENANCE.md) for portability edits. This is a working reproduction release, not a DOI-bearing archive. Existing author/vendor rights are retained in [NOTICE](NOTICE); no new licence is invented.
+## Layout and records
 
-## Working manuscript revision (9 December 2026)
+| Path | Purpose |
+|---|---|
+| `src/core`, `src/engine` | ESN training, ensemble contexts and state reconstruction |
+| `src/metrics`, `src/selection` | Fixed metrics, streaming evaluation, calibration and BO |
+| `src/systems` | Dynamical systems and compatibility helpers |
+| `experiments/paper`, `configs/paper` | Paper protocols and frozen assignment/diagnostic settings |
+| `data` | Frozen evidence, tables, snapshots and plotting observations |
+| `artifacts/inputs` | Downloaded numerical inputs; ignored |
+| `tests`, `scripts` | Tests, verification, input installation and orchestration |
+| `provenance` | Historical receipts, baseline manifests and reversible migration records |
+| `archive` | Unused BO prototype and historical manuscript tools |
+| `paper` | Retained manuscript and 175 original graphics |
+| `vendor` | Unchanged DynamicsMetrics dependency and original licence |
 
-The main branch now includes the revised motivation and terminology, explicit
-physical equations and readout features, reordered appendices, and auxiliary
-correlation-dimension, coverage and near-constant-output diagnostics. The published
-`v0.2.0` tag and `reproduction-inputs-v2` archive remain unchanged.
+[Reproduction contract](docs/REPRODUCIBILITY.md), [audit and migration](docs/REFACTORING.md), [historical validation](docs/VALIDATION.md), [v1.1.0 validation](docs/VALIDATION_V1.1.0.md), [provenance](docs/PROVENANCE.md).
 
-`make verify` checks retained evidence; `make paper` builds the current source;
-`make figures` also redraws the active graphics. Auxiliary diagnostics use existing
-primary runs. Coverage at 50% and 90%, and coordinate MAD at 90%, are retained;
-coordinate MAD at 50% is not reported. The exploratory LSTM panel can be rebuilt
-from the included path data. Its frozen LSTM training pool is not included in the
-v2 ESN input archive, so this is figure reproduction, not a full LSTM rerun.
+## Citation and rights
 
-Starting-state controls are running separately and are not part of this revision.
-Physical-integrator refinement is complete; Appendix A summarizes the checks and
-links to [the detailed numerical verification](docs/numerical_verification/README.md).
-A new immutable release will follow the final analysis and manuscript integration. See
-`provenance/manuscript_revision_20261209.json` for the exact scope.
+[CITATION.cff](CITATION.cff) uses the verified [Concept DOI](https://doi.org/10.5281/zenodo.25078410). The immutable [v1.0.0 Version DOI](https://doi.org/10.5281/zenodo.25078411) continues to identify the original snapshot; it is not the DOI for v1.1.0. Check the new Zenodo record after publication for its version-specific citation.
+
+The original [LICENSE](LICENSE), [NOTICE](NOTICE), vendor licence, Git tags and prior Zenodo archives are preserved. The v1.0.0 Zenodo record's CC-BY-4.0 metadata differs from the repository's MIT software licence; this refactor does not alter existing rights or that record. The v1.0.0 record contains only a code ZIP, not the 1.45 GB numerical input asset. Separate archival preservation of the inputs has not been claimed; see [release notes](docs/RELEASE.md).

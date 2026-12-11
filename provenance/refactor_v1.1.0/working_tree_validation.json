@@ -1,0 +1,49 @@
+{
+  "recorded_utc": "2026-12-11T05:21:17.463317+00:00",
+  "baseline_commit": "f188a77",
+  "environment": {
+    "julia": "1.12.5",
+    "python": "3.14.7",
+    "platform": "Darwin",
+    "architecture": "arm64"
+  },
+  "baseline": {
+    "make_verify": "failed: pre-existing CITATION.cff hash mismatch",
+    "make_paper": "skipped: non-phony target collided with paper directory",
+    "forced_manuscript_build": "29 pages, before owner removed manuscript build from scope",
+    "julia_tests_passed": 77
+  },
+  "working_tree": {
+    "julia_tests_passed": 77,
+    "input_files_checksum_verified": 2307,
+    "evidence_tables_reaggregated": 15,
+    "physical_diagnostic_derived_tables": "passed; no new integration",
+    "prefix_policy_runs": 10,
+    "prefix_first_hashes_exact": true,
+    "prefix_maximum_scalar_difference": 0.0,
+    "paper_data_panels_regenerated": 174,
+    "paper_data_panel_raster_matches": 174,
+    "additional_numerical_graphics_regenerated": 4,
+    "additional_numerical_raster_matches": 4,
+    "concept_assembly_regenerated": true,
+    "concept_raster_matches_frozen_pdf": false,
+    "concept_raster_matches_baseline_regeneration": true
+  },
+  "clean_checkout": "pending",
+  "scope_exclusions": [
+    "no new full production sweep",
+    "no new training or BO",
+    "no manuscript build after scope removal",
+    "no input Dataset deposition"
+  ],
+  "inputs": {
+    "name": "physicad-inputs-v2.tar.gz",
+    "sha256": "12082abb35bece7d3f15fa16b545d654952436fc8c618d92d2a262c838d4a739",
+    "bytes": 1445557527,
+    "n_files": 2307,
+    "repository": "Jer159y/resync-ens",
+    "release_tag": "reproduction-inputs-v2",
+    "private": false
+  },
+  "manifest_sha256": "80d30b7b456f847e5b749dfd175fcded6c4cb7226d1dda1294963bb14c51a07a"
+}

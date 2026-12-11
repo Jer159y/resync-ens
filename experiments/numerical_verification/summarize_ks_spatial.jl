@@ -1,4 +1,4 @@
-include("../common.jl")
+include("../paper/common.jl")
 root=abspath(ENV["NUMERICAL_REFINEMENT_RESULTS"]);a=case_inputs("ks200");dir=joinpath(root,"ks200")
 labels=["h4","N128","N256","dealiased64"];n=round(Int,a.spec["base_tau"]/8)
 Z=Dict(l=>JLD2.load(joinpath(dir,l*".jld2"),"traj")[:,1:n]./a.sd for l in labels)
