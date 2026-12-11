@@ -1,0 +1,15 @@
+julia --project=. --startup-file=no tests/runtests.jl
+Test Summary:                                       | Pass  Total  Time
+v4 finite empirical metrics and protected selection |   33     33  2.0s
+Test Summary:                         | Pass  Total  Time
+v4 fixed-window streaming integration |   12     12  1.4s
+Test Summary:                                      | Pass  Total  Time
+v4 matched calibration and exact pooled references |    9      9  1.8s
+Test Summary:                      | Pass  Total  Time
+v4 BO failures and reproducibility |   10     10  0.6s
+WARNING: Imported binding OrdinaryDiffEq.ABM54 was undeclared at import time during import to Main.
+Precompiling packages...
+    930.7 ms  ✓ DynamicsMetrics
+  1 dependency successfully precompiled in 1 seconds. 5 already precompiled.
+Test Summary:         | Pass  Total  Time
+Random donor contract |   13     13  0.4s

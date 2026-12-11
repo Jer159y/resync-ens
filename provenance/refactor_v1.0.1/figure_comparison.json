@@ -1,0 +1,1079 @@
+{
+  "renderer": "Ghostscript ppmraw at 72 dpi",
+  "checks": [
+    {
+      "path": "concept.pdf",
+      "raster_exact": false,
+      "original_raster_sha256": "40e4ea608861e3f45d7c6108c278172e0d40d33f9f0dfcb5c68cb991d1ccbb33",
+      "regenerated_raster_sha256": "8db57749ec0e97fe9fd372ae469f8322e5ff2d88ef764494222d7f2dcffd814b"
+    },
+    {
+      "path": "component_time_20261208/ks200_spread.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "b50eb40b562e57e784fdea7e210fad138be962c0eef22d5582a9f291b173b348",
+      "regenerated_raster_sha256": "b50eb40b562e57e784fdea7e210fad138be962c0eef22d5582a9f291b173b348"
+    },
+    {
+      "path": "component_time_20261208/rp20_crps.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "e8bd609851d8b4dce9931397651e664705e2a0e851e0f57f8d5842f80fc29f02",
+      "regenerated_raster_sha256": "e8bd609851d8b4dce9931397651e664705e2a0e851e0f57f8d5842f80fc29f02"
+    },
+    {
+      "path": "component_time_20261208/duffing_spread.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "9dab34535cb09d6ff22d70afe26b71b5a1ca63a2f89819b374b3249c8084e33a",
+      "regenerated_raster_sha256": "9dab34535cb09d6ff22d70afe26b71b5a1ca63a2f89819b374b3249c8084e33a"
+    },
+    {
+      "path": "component_time_20261208/rp20_spread.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "c8eb8c9fcbb398c9ca4b8f87440b3a4b4de9312d6fc47111464007874cfa324e",
+      "regenerated_raster_sha256": "c8eb8c9fcbb398c9ca4b8f87440b3a4b4de9312d6fc47111464007874cfa324e"
+    },
+    {
+      "path": "component_time_20261208/rp20_w1.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "aa12b856232420efca94b197ffb90e1ecf278598077dedb907f4c80fae782fb2",
+      "regenerated_raster_sha256": "aa12b856232420efca94b197ffb90e1ecf278598077dedb907f4c80fae782fb2"
+    },
+    {
+      "path": "component_time_20261208/cdv_crps.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "d8112b0aeed039a7ab15d9827c137d6e95352ab29586ea8bde01a0fb18befdc1",
+      "regenerated_raster_sha256": "d8112b0aeed039a7ab15d9827c137d6e95352ab29586ea8bde01a0fb18befdc1"
+    },
+    {
+      "path": "component_time_20261208/duffing_crps.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "33c55abce0058c4c8d2bb0c697ee0c477247591b859767e9064868de775a8c3c",
+      "regenerated_raster_sha256": "33c55abce0058c4c8d2bb0c697ee0c477247591b859767e9064868de775a8c3c"
+    },
+    {
+      "path": "component_time_20261208/cdv_w1.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "92d59973809eee77c00b31cfb640a0619f7125cc05231d7c7d439f445491b3ed",
+      "regenerated_raster_sha256": "92d59973809eee77c00b31cfb640a0619f7125cc05231d7c7d439f445491b3ed"
+    },
+    {
+      "path": "component_time_20261208/thomas16_w1.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "589bceba2a929d4b35565af56175161dadce6d28b3df5bd5b5fb3452225e4755",
+      "regenerated_raster_sha256": "589bceba2a929d4b35565af56175161dadce6d28b3df5bd5b5fb3452225e4755"
+    },
+    {
+      "path": "component_time_20261208/thomas16_crps.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "826a6fb41a57912e100f372a32a7c4d10a431279e86f4441d225bdadbe25f966",
+      "regenerated_raster_sha256": "826a6fb41a57912e100f372a32a7c4d10a431279e86f4441d225bdadbe25f966"
+    },
+    {
+      "path": "component_time_20261208/thomas16_spread.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "5ea5e52624c97f8bb9e7db587ae881770a13d4752e403f70c59944c997a15fd0",
+      "regenerated_raster_sha256": "5ea5e52624c97f8bb9e7db587ae881770a13d4752e403f70c59944c997a15fd0"
+    },
+    {
+      "path": "component_time_20261208/duffing_w1.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "09c2a30e91376aa7c1a9841f798435df0e058f7b403caa068db67d12981e3b01",
+      "regenerated_raster_sha256": "09c2a30e91376aa7c1a9841f798435df0e058f7b403caa068db67d12981e3b01"
+    },
+    {
+      "path": "component_time_20261208/ks200_crps.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "269aff77a73f44b93bb18d0cf0b29b5f6a472730a3ed6227d119961e5482252a",
+      "regenerated_raster_sha256": "269aff77a73f44b93bb18d0cf0b29b5f6a472730a3ed6227d119961e5482252a"
+    },
+    {
+      "path": "component_time_20261208/cdv_spread.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "816ea38e74d89b0f47b6c614527e2ab88ad5413516166152bb6b4b26b4917575",
+      "regenerated_raster_sha256": "816ea38e74d89b0f47b6c614527e2ab88ad5413516166152bb6b4b26b4917575"
+    },
+    {
+      "path": "component_time_20261208/ks200_w1.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "6d6df1163403b50894bf6deead8e39cd428461e4f5fbe446cf8b3401c9dd63a2",
+      "regenerated_raster_sha256": "6d6df1163403b50894bf6deead8e39cd428461e4f5fbe446cf8b3401c9dd63a2"
+    },
+    {
+      "path": "panels/snapshot_ks200_resync.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "81145629d0b2a45cb676915812778778c091038de42ccb82157ff9c2c2b381af",
+      "regenerated_raster_sha256": "81145629d0b2a45cb676915812778778c091038de42ccb82157ff9c2c2b381af"
+    },
+    {
+      "path": "panels/length_ks200_operation_minutes.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "65ab3cd6f9029be17252fcbc15737466465ea4bbbe3d939aa51a67617d373afe",
+      "regenerated_raster_sha256": "65ab3cd6f9029be17252fcbc15737466465ea4bbbe3d939aa51a67617d373afe"
+    },
+    {
+      "path": "panels/snapshot_cdv_no_correction.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "b4f9d0fce361a56ca1d1ebfc86051fb7a5936d340d9486a5c980f4b73bdfba02",
+      "regenerated_raster_sha256": "b4f9d0fce361a56ca1d1ebfc86051fb7a5936d340d9486a5c980f4b73bdfba02"
+    },
+    {
+      "path": "panels/long_cost_cumulative.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "0f1901598ae7b895b787250e94f64fa70119ef24eee987ed1e078495bd53ef5e",
+      "regenerated_raster_sha256": "0f1901598ae7b895b787250e94f64fa70119ef24eee987ed1e078495bd53ef5e"
+    },
+    {
+      "path": "panels/snapshot_duffing_resync.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "eb1cbea7805918fa5395162b8378ee84adf469ca3d544ff9c80ca55531334c38",
+      "regenerated_raster_sha256": "eb1cbea7805918fa5395162b8378ee84adf469ca3d544ff9c80ca55531334c38"
+    },
+    {
+      "path": "panels/timeline_cdv_crps.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "03b7d4484b1f2dc334f129bb40ffc3f46bd15a7b3285ff6d6e1257f78d0121db",
+      "regenerated_raster_sha256": "03b7d4484b1f2dc334f129bb40ffc3f46bd15a7b3285ff6d6e1257f78d0121db"
+    },
+    {
+      "path": "panels/allocation_duffing_schedule.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "eb97dc89679e160151cd2421d7a652a309559aaa137b78b227bc4764a79a6a94",
+      "regenerated_raster_sha256": "eb97dc89679e160151cd2421d7a652a309559aaa137b78b227bc4764a79a6a94"
+    },
+    {
+      "path": "panels/timeline_thomas16_crps.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "d62bc2ed472d7e06d6c15d322535231b0f9edfac1d0591922cb7eee411862751",
+      "regenerated_raster_sha256": "d62bc2ed472d7e06d6c15d322535231b0f9edfac1d0591922cb7eee411862751"
+    },
+    {
+      "path": "panels/long_cost_interval.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "1a16d9cf494e5c16c46729c76407122fdfa85eaa0d0f24f10a2a39ee757cde8e",
+      "regenerated_raster_sha256": "1a16d9cf494e5c16c46729c76407122fdfa85eaa0d0f24f10a2a39ee757cde8e"
+    },
+    {
+      "path": "panels/long_comparison_crps.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "4c66ff2856ac87db19da92e64effe8987dd6470d1f6d137b35797a5b6b0fc243",
+      "regenerated_raster_sha256": "4c66ff2856ac87db19da92e64effe8987dd6470d1f6d137b35797a5b6b0fc243"
+    },
+    {
+      "path": "panels/timeline_rp20_spread.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "b40cc15f3daf6329fdf40b4c7627d76d285250074dc0dd1dc37d9340ce28d8d5",
+      "regenerated_raster_sha256": "b40cc15f3daf6329fdf40b4c7627d76d285250074dc0dd1dc37d9340ce28d8d5"
+    },
+    {
+      "path": "panels/length_duffing_crps.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "932d93dd4e90a30167aaf855f8597e7b5596c2ec8f4f7de6f01a4db3f56d0f8a",
+      "regenerated_raster_sha256": "932d93dd4e90a30167aaf855f8597e7b5596c2ec8f4f7de6f01a4db3f56d0f8a"
+    },
+    {
+      "path": "panels/allocation_rp20_counts.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "3f5657e5ddb584bee040866935eb417f0a559bf9236d78a1d7b033e3ac6b0ec8",
+      "regenerated_raster_sha256": "3f5657e5ddb584bee040866935eb417f0a559bf9236d78a1d7b033e3ac6b0ec8"
+    },
+    {
+      "path": "panels/snapshot_thomas16_no_correction.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "a31c0d13e2f19b06a1aa89cf7c74e1186c9f02a3f6d308526d25c791559248eb",
+      "regenerated_raster_sha256": "a31c0d13e2f19b06a1aa89cf7c74e1186c9f02a3f6d308526d25c791559248eb"
+    },
+    {
+      "path": "panels/length_rp20_spread.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "fd0f1f22b02ca6a4de2fb64ff021da090e9457d5ff9ff95eec8bae20daff21b5",
+      "regenerated_raster_sha256": "fd0f1f22b02ca6a4de2fb64ff021da090e9457d5ff9ff95eec8bae20daff21b5"
+    },
+    {
+      "path": "panels/snapshot_rp20_no_correction.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "9390211ff534e731f9df2eedffc40c9c0e43dc7b4a2f211ac3c8d32f99f1ba35",
+      "regenerated_raster_sha256": "9390211ff534e731f9df2eedffc40c9c0e43dc7b4a2f211ac3c8d32f99f1ba35"
+    },
+    {
+      "path": "panels/length_ks200_spread.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "1cdabef26a77a90e17d5549838ba7ab1cb830caf689312f56462288db0d0e703",
+      "regenerated_raster_sha256": "1cdabef26a77a90e17d5549838ba7ab1cb830caf689312f56462288db0d0e703"
+    },
+    {
+      "path": "panels/allocation_ks200_schedule.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "24679a556c016883dc850a3093e1e393ab1afb9938070b29b9cb874376b4b649",
+      "regenerated_raster_sha256": "24679a556c016883dc850a3093e1e393ab1afb9938070b29b9cb874376b4b649"
+    },
+    {
+      "path": "panels/length_thomas16_operation_minutes.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "939f0133bc85164e21036c5f9be16102c4386eae5fd7984bcff31001de531271",
+      "regenerated_raster_sha256": "939f0133bc85164e21036c5f9be16102c4386eae5fd7984bcff31001de531271"
+    },
+    {
+      "path": "panels/timeline_rp20_w1.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "cac988699e67a075c6a716e0973dfc8130a479b156342c16faa289700d69b23c",
+      "regenerated_raster_sha256": "cac988699e67a075c6a716e0973dfc8130a479b156342c16faa289700d69b23c"
+    },
+    {
+      "path": "panels/allocation_cdv_counts.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "d98266abe6cdb8279ea98d373149a4eb27c9e98697d4447acc50b0e5a2e7cdb6",
+      "regenerated_raster_sha256": "d98266abe6cdb8279ea98d373149a4eb27c9e98697d4447acc50b0e5a2e7cdb6"
+    },
+    {
+      "path": "panels/timeline_duffing_spread.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "324a820f095285e1681ed147ed07605b90c1b9ebfe5b088acc5c123e6f89672f",
+      "regenerated_raster_sha256": "324a820f095285e1681ed147ed07605b90c1b9ebfe5b088acc5c123e6f89672f"
+    },
+    {
+      "path": "panels/length_duffing_operation_minutes.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "fe8e0b97f0fc9bfcddc717d95c2ed70721d6a4ac686a5b244faa9bf43bd0c75e",
+      "regenerated_raster_sha256": "fe8e0b97f0fc9bfcddc717d95c2ed70721d6a4ac686a5b244faa9bf43bd0c75e"
+    },
+    {
+      "path": "panels/allocation_rp20_schedule.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "6363a94b7d03fec37f35848305004aac9248c23893b0dce91aba69e484757c96",
+      "regenerated_raster_sha256": "6363a94b7d03fec37f35848305004aac9248c23893b0dce91aba69e484757c96"
+    },
+    {
+      "path": "panels/timeline_cdv_w1.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "8091f388bb4086dae89d4a2d1236f04852bf225eaa2b78e835f1c063f0564299",
+      "regenerated_raster_sha256": "8091f388bb4086dae89d4a2d1236f04852bf225eaa2b78e835f1c063f0564299"
+    },
+    {
+      "path": "panels/length_rp20_operation_minutes.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "a6a0a2f10db0828d971fe26c6550b4a6a07e21773058a9907447b8a7c62bd40f",
+      "regenerated_raster_sha256": "a6a0a2f10db0828d971fe26c6550b4a6a07e21773058a9907447b8a7c62bd40f"
+    },
+    {
+      "path": "panels/allocation_ks200_counts.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "58a1fba062291b806e3b8ea496bb3063eb85617db1c61cf2b46e6328f6f1efb3",
+      "regenerated_raster_sha256": "58a1fba062291b806e3b8ea496bb3063eb85617db1c61cf2b46e6328f6f1efb3"
+    },
+    {
+      "path": "panels/length_cdv_operation_minutes.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "57f135a306dc4c83f08b73cb56a2c299b0a489d1d9598f3cf1f607008e14d627",
+      "regenerated_raster_sha256": "57f135a306dc4c83f08b73cb56a2c299b0a489d1d9598f3cf1f607008e14d627"
+    },
+    {
+      "path": "panels/allocation_thomas16_counts.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "9ee3d97907a6c56624f6e7aac08e7d6f52e96ff7db87a1adb941d70512958225",
+      "regenerated_raster_sha256": "9ee3d97907a6c56624f6e7aac08e7d6f52e96ff7db87a1adb941d70512958225"
+    },
+    {
+      "path": "panels/length_cdv_w1.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "06f3bbb266f6f8124eea15df0fbd03940aafb1f826b35716b83d8c32de6c99ee",
+      "regenerated_raster_sha256": "06f3bbb266f6f8124eea15df0fbd03940aafb1f826b35716b83d8c32de6c99ee"
+    },
+    {
+      "path": "panels/length_ks200_w1.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "52ffed8e817587ebe466f9e3d49ce5737a6ae1cffc5ae91600a8ea48fa4cf307",
+      "regenerated_raster_sha256": "52ffed8e817587ebe466f9e3d49ce5737a6ae1cffc5ae91600a8ea48fa4cf307"
+    },
+    {
+      "path": "panels/timeline_ks200_spread.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "2821d938cd27f29d7954222ad1ff74d05578038b2f656b522c8bc2e7552574a8",
+      "regenerated_raster_sha256": "2821d938cd27f29d7954222ad1ff74d05578038b2f656b522c8bc2e7552574a8"
+    },
+    {
+      "path": "panels/length_thomas16_crps.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "b172c5e8e66f84ab6eedf83a85f2c2e401b905b67238ce85c8dccbfe1b010217",
+      "regenerated_raster_sha256": "b172c5e8e66f84ab6eedf83a85f2c2e401b905b67238ce85c8dccbfe1b010217"
+    },
+    {
+      "path": "panels/length_ks200_crps.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "1f91ebb417b4c06eda38482921d9b0cbe77e3192e16623951ab39ec79a8fed2e",
+      "regenerated_raster_sha256": "1f91ebb417b4c06eda38482921d9b0cbe77e3192e16623951ab39ec79a8fed2e"
+    },
+    {
+      "path": "panels/snapshot_cdv_resync.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "ecc605dc9e454a52617c1907bcc6cdf8c31453748bff28849fc32d939741c62b",
+      "regenerated_raster_sha256": "ecc605dc9e454a52617c1907bcc6cdf8c31453748bff28849fc32d939741c62b"
+    },
+    {
+      "path": "panels/snapshot_rp20_resync.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "9bbbc9826623484ddfb8eea7b3b0e49bf32c078c584a09721870f8800b18b2d9",
+      "regenerated_raster_sha256": "9bbbc9826623484ddfb8eea7b3b0e49bf32c078c584a09721870f8800b18b2d9"
+    },
+    {
+      "path": "panels/long_comparison_spread.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "9f3489f9e6092bf3e150e261adc84bf34912503196e3260d92cff57cfcbb94ae",
+      "regenerated_raster_sha256": "9f3489f9e6092bf3e150e261adc84bf34912503196e3260d92cff57cfcbb94ae"
+    },
+    {
+      "path": "panels/length_rp20_crps.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "a197fd1494882549dcac96e3845434ee69622715ff127db05d3d23f49a99ec27",
+      "regenerated_raster_sha256": "a197fd1494882549dcac96e3845434ee69622715ff127db05d3d23f49a99ec27"
+    },
+    {
+      "path": "panels/length_cdv_spread.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "94bdb8d322869963ff8ed5f0634c44e8b3168275dd0c6bebb1daa02aaf1cd4f5",
+      "regenerated_raster_sha256": "94bdb8d322869963ff8ed5f0634c44e8b3168275dd0c6bebb1daa02aaf1cd4f5"
+    },
+    {
+      "path": "panels/timeline_thomas16_w1.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "e6c3f1dc172162462f458898a5a24bab6ad9d6d1f63fde6c7bfd5ae96126eaf4",
+      "regenerated_raster_sha256": "e6c3f1dc172162462f458898a5a24bab6ad9d6d1f63fde6c7bfd5ae96126eaf4"
+    },
+    {
+      "path": "panels/timeline_thomas16_spread.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "88f931877f697a062ff387b500c6e0113fac73450cffb69082f25293f9673100",
+      "regenerated_raster_sha256": "88f931877f697a062ff387b500c6e0113fac73450cffb69082f25293f9673100"
+    },
+    {
+      "path": "panels/allocation_cdv_schedule.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "44ed4fcc5a249139407d5a64ab31708515b9eb8e4df749ef33192f8c5a5319fc",
+      "regenerated_raster_sha256": "44ed4fcc5a249139407d5a64ab31708515b9eb8e4df749ef33192f8c5a5319fc"
+    },
+    {
+      "path": "panels/snapshot_thomas16_resync.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "c848489ae5cb516d533e96ad36c5c012efd18f68ef427b41f727649b7644e135",
+      "regenerated_raster_sha256": "c848489ae5cb516d533e96ad36c5c012efd18f68ef427b41f727649b7644e135"
+    },
+    {
+      "path": "panels/length_duffing_spread.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "5ad733328df8542ef4603edcc2fe15f2f9f59840157beb2b60ce150b92c4b381",
+      "regenerated_raster_sha256": "5ad733328df8542ef4603edcc2fe15f2f9f59840157beb2b60ce150b92c4b381"
+    },
+    {
+      "path": "panels/length_duffing_w1.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "99737fcc8a2f2015715ddbb0f770394389f8749f778bd79f32260c4270258bf2",
+      "regenerated_raster_sha256": "99737fcc8a2f2015715ddbb0f770394389f8749f778bd79f32260c4270258bf2"
+    },
+    {
+      "path": "panels/allocation_thomas16_schedule.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "288e85533db15aab4d0b6ac06bc604eb58eeb569c5d07c1214525172db46d6de",
+      "regenerated_raster_sha256": "288e85533db15aab4d0b6ac06bc604eb58eeb569c5d07c1214525172db46d6de"
+    },
+    {
+      "path": "panels/allocation_duffing_counts.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "db8cd040cd5b9b9f22cd7112a4f34faa00895bb64af41fb62d8b7428f25a53ec",
+      "regenerated_raster_sha256": "db8cd040cd5b9b9f22cd7112a4f34faa00895bb64af41fb62d8b7428f25a53ec"
+    },
+    {
+      "path": "panels/timeline_ks200_w1.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "3754798726fd3436777855205e2192b790c96460697d77b8cdc120ff6b104778",
+      "regenerated_raster_sha256": "3754798726fd3436777855205e2192b790c96460697d77b8cdc120ff6b104778"
+    },
+    {
+      "path": "panels/length_thomas16_spread.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "e72cec995b6c1e40cdede74264ddefb1822aeccda164c1d577b1a0d54b1ad3a2",
+      "regenerated_raster_sha256": "e72cec995b6c1e40cdede74264ddefb1822aeccda164c1d577b1a0d54b1ad3a2"
+    },
+    {
+      "path": "panels/timeline_ks200_crps.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "b2b447967c2ae7d7df9333f897072b6a031b7e7ea79b59430b5316071a006a37",
+      "regenerated_raster_sha256": "b2b447967c2ae7d7df9333f897072b6a031b7e7ea79b59430b5316071a006a37"
+    },
+    {
+      "path": "panels/long_comparison_w1.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "72885f214b4387d2f9b49629f734b5d80057a0b1ab4b157ff1a38cde0279304f",
+      "regenerated_raster_sha256": "72885f214b4387d2f9b49629f734b5d80057a0b1ab4b157ff1a38cde0279304f"
+    },
+    {
+      "path": "panels/length_cdv_crps.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "43436e2d118332bd40ed62421593a18fd70b86809aa2132e6568befd9fb0de13",
+      "regenerated_raster_sha256": "43436e2d118332bd40ed62421593a18fd70b86809aa2132e6568befd9fb0de13"
+    },
+    {
+      "path": "panels/snapshot_ks200_no_correction.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "b7393e7b6c17e784b0d918b4001721ebdea3c7ec6f5771cccb5966f3bb5954fc",
+      "regenerated_raster_sha256": "b7393e7b6c17e784b0d918b4001721ebdea3c7ec6f5771cccb5966f3bb5954fc"
+    },
+    {
+      "path": "panels/timeline_cdv_spread.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "73d7bb895a10e21f06aeefb995aa6c4bfb5021418bca93e3f5d0e291a63f5801",
+      "regenerated_raster_sha256": "73d7bb895a10e21f06aeefb995aa6c4bfb5021418bca93e3f5d0e291a63f5801"
+    },
+    {
+      "path": "panels/timeline_duffing_crps.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "f1f8a2cc048842c6d1e459e5b098c08966e23b93e94522fbedebe3bc83f4e003",
+      "regenerated_raster_sha256": "f1f8a2cc048842c6d1e459e5b098c08966e23b93e94522fbedebe3bc83f4e003"
+    },
+    {
+      "path": "panels/timeline_rp20_crps.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "98df43289dea86465a4077030ad9716b5885f576eb771bedbf69751edc413ace",
+      "regenerated_raster_sha256": "98df43289dea86465a4077030ad9716b5885f576eb771bedbf69751edc413ace"
+    },
+    {
+      "path": "panels/timeline_duffing_w1.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "46408e93dfbcb8a4c70dddf3889192740fe5769625ad3b77917ae93a39064faa",
+      "regenerated_raster_sha256": "46408e93dfbcb8a4c70dddf3889192740fe5769625ad3b77917ae93a39064faa"
+    },
+    {
+      "path": "panels/snapshot_duffing_no_correction.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "5c4242f8f81eddce946971bcdc6f75aba632d5fe5948584eda4d483ba4007f74",
+      "regenerated_raster_sha256": "5c4242f8f81eddce946971bcdc6f75aba632d5fe5948584eda4d483ba4007f74"
+    },
+    {
+      "path": "panels/length_rp20_w1.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "1328a31758daa220fccbcd7436c8b703d71eb5da8d60762d32d8ed23924a5c79",
+      "regenerated_raster_sha256": "1328a31758daa220fccbcd7436c8b703d71eb5da8d60762d32d8ed23924a5c79"
+    },
+    {
+      "path": "panels/length_thomas16_w1.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "b05b82c9aecfa949deabfa003fd45a7d9ceb0e5819c6a71bf6670aedd4ba98d8",
+      "regenerated_raster_sha256": "b05b82c9aecfa949deabfa003fd45a7d9ceb0e5819c6a71bf6670aedd4ba98d8"
+    },
+    {
+      "path": "auxiliary_20261209/dimension_ratio.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "305506fa74221636eed897bef07773b9a79e4fd68f33e6e5e8310123978dfae8",
+      "regenerated_raster_sha256": "305506fa74221636eed897bef07773b9a79e4fd68f33e6e5e8310123978dfae8"
+    },
+    {
+      "path": "auxiliary_20261209/coverage90_absdev.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "5ae1aae3820796730c0cfab34e02858f4d629cb19dd89daf005357e306947b26",
+      "regenerated_raster_sha256": "5ae1aae3820796730c0cfab34e02858f4d629cb19dd89daf005357e306947b26"
+    },
+    {
+      "path": "auxiliary_20261209/constant_fraction.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "49ac4333fc7f3c541ec524ec28360ac8ecf78fa6291bb3293ed04c81a76f5055",
+      "regenerated_raster_sha256": "49ac4333fc7f3c541ec524ec28360ac8ecf78fa6291bb3293ed04c81a76f5055"
+    },
+    {
+      "path": "auxiliary_20261209/coverage50.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "26e820be41d78115a8b9f023800344dbbd3554f5267ff9b9cf90e6d527c59524",
+      "regenerated_raster_sha256": "26e820be41d78115a8b9f023800344dbbd3554f5267ff9b9cf90e6d527c59524"
+    },
+    {
+      "path": "auxiliary_20261209/eligible_members.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "7bdfff40f8a2369ce44435ade71ced8c25e6cea7006a4b00db7d89084b9ba57c",
+      "regenerated_raster_sha256": "7bdfff40f8a2369ce44435ade71ced8c25e6cea7006a4b00db7d89084b9ba57c"
+    },
+    {
+      "path": "auxiliary_20261209/coverage90.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "dc7fc06059b73a8d176cab0de654a0e081a1a8a8eb3843f54dcde1a7d1a64b7b",
+      "regenerated_raster_sha256": "dc7fc06059b73a8d176cab0de654a0e081a1a8a8eb3843f54dcde1a7d1a64b7b"
+    },
+    {
+      "path": "appendix_time_summary_20261208/source_rp20_w1_time.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "194e46402fbde932ad0e32aa24e4936b4357e5ba1fc93a2ed73ad114e0f098b9",
+      "regenerated_raster_sha256": "194e46402fbde932ad0e32aa24e4936b4357e5ba1fc93a2ed73ad114e0f098b9"
+    },
+    {
+      "path": "appendix_time_summary_20261208/recipient_thomas16_w1_time.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "1e6c166c1d823e5dcce58f02b0cffb0f5e9b50e10220fff51adc89f9315ef463",
+      "regenerated_raster_sha256": "1e6c166c1d823e5dcce58f02b0cffb0f5e9b50e10220fff51adc89f9315ef463"
+    },
+    {
+      "path": "appendix_time_summary_20261208/source_cdv_crps_time.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "b764749e3e84e6cc2a008c416dc556b619b1608d800b86166eee1a2fdeef4ccb",
+      "regenerated_raster_sha256": "b764749e3e84e6cc2a008c416dc556b619b1608d800b86166eee1a2fdeef4ccb"
+    },
+    {
+      "path": "appendix_time_summary_20261208/source_cdv_spread_loss_time.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "df77025fa93677fc9b07320d5e25cd3357367219f22ec502ab4ebb200403089f",
+      "regenerated_raster_sha256": "df77025fa93677fc9b07320d5e25cd3357367219f22ec502ab4ebb200403089f"
+    },
+    {
+      "path": "appendix_time_summary_20261208/dynamics_duffing_lag3_time.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "8b82d1757e06f85fb0dfed27b96d959078e110bcb6a556b86f214d2456be9407",
+      "regenerated_raster_sha256": "8b82d1757e06f85fb0dfed27b96d959078e110bcb6a556b86f214d2456be9407"
+    },
+    {
+      "path": "appendix_time_summary_20261208/dynamics_duffing_lag2_time.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "ad4d9b9580b4ec03af411bbbc9ca4b99e3b8d7599bc209014a69cea3466a2a41",
+      "regenerated_raster_sha256": "ad4d9b9580b4ec03af411bbbc9ca4b99e3b8d7599bc209014a69cea3466a2a41"
+    },
+    {
+      "path": "appendix_time_summary_20261208/matched_rp20_w1_time.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "22d767473faf5135ea115b3475b5579af6e43474070c01f148e215492ac86607",
+      "regenerated_raster_sha256": "22d767473faf5135ea115b3475b5579af6e43474070c01f148e215492ac86607"
+    },
+    {
+      "path": "appendix_time_summary_20261208/recipient_duffing_w1_time.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "f89c22d506d92b77d67fc3184af4e28e99c6574b3f80ee5b7838c2a8f979edbf",
+      "regenerated_raster_sha256": "f89c22d506d92b77d67fc3184af4e28e99c6574b3f80ee5b7838c2a8f979edbf"
+    },
+    {
+      "path": "appendix_time_summary_20261208/recipient_duffing_spread_loss_time.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "5403028a41e32211825db6d257fdfc1849df59eb327edf810ce762a1ab066dcf",
+      "regenerated_raster_sha256": "5403028a41e32211825db6d257fdfc1849df59eb327edf810ce762a1ab066dcf"
+    },
+    {
+      "path": "appendix_time_summary_20261208/matched_ks200_w1_time.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "81fcd04a1843b1ee8fea5a2afbb08a6bec8467301d96c455b7a06df34586595c",
+      "regenerated_raster_sha256": "81fcd04a1843b1ee8fea5a2afbb08a6bec8467301d96c455b7a06df34586595c"
+    },
+    {
+      "path": "appendix_time_summary_20261208/dynamics_rp20_lag4_time.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "93394ed002dca46bc9d9421c70c4b5949be045eabe0bf1ee331a29d453eb401f",
+      "regenerated_raster_sha256": "93394ed002dca46bc9d9421c70c4b5949be045eabe0bf1ee331a29d453eb401f"
+    },
+    {
+      "path": "appendix_time_summary_20261208/dynamics_lag2_whole.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "3dbb1ac19fd39422dd77ae67828d5de5e07f861243f4a4c37dfd2e15fd17c46e",
+      "regenerated_raster_sha256": "3dbb1ac19fd39422dd77ae67828d5de5e07f861243f4a4c37dfd2e15fd17c46e"
+    },
+    {
+      "path": "appendix_time_summary_20261208/dynamics_ks200_lag1_time.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "5cff26090dad0a5604eeed3f2627c968a8d723d895e61b320e0980c378c0e776",
+      "regenerated_raster_sha256": "5cff26090dad0a5604eeed3f2627c968a8d723d895e61b320e0980c378c0e776"
+    },
+    {
+      "path": "appendix_time_summary_20261208/source_w1_whole.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "e4b47a7e1d5e736fbbd229cf4c1e24d307e5f91e5ee3d527ed857eb785bd91bd",
+      "regenerated_raster_sha256": "e4b47a7e1d5e736fbbd229cf4c1e24d307e5f91e5ee3d527ed857eb785bd91bd"
+    },
+    {
+      "path": "appendix_time_summary_20261208/recipient_rp20_spread_loss_time.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "b83cfa02a52d0be75a327f3e11eb92338f9d8c1332bb0c1125b29a20a9801b93",
+      "regenerated_raster_sha256": "b83cfa02a52d0be75a327f3e11eb92338f9d8c1332bb0c1125b29a20a9801b93"
+    },
+    {
+      "path": "appendix_time_summary_20261208/replication_cdv_w1_time.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "62e50f6d05f9c8bb4ec36847b1b7632bf83189e6d3d6fcc37642849bfa0fbb2b",
+      "regenerated_raster_sha256": "62e50f6d05f9c8bb4ec36847b1b7632bf83189e6d3d6fcc37642849bfa0fbb2b"
+    },
+    {
+      "path": "appendix_time_summary_20261208/recipient_crps_whole.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "6f838603d668515d851647da291576b38c51b25c23ae72922bb4875e60f4650a",
+      "regenerated_raster_sha256": "6f838603d668515d851647da291576b38c51b25c23ae72922bb4875e60f4650a"
+    },
+    {
+      "path": "appendix_time_summary_20261208/dynamics_thomas16_lag4_time.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "bbf05ebea65e4423fb017a6d11c224cae3720092471c37595f57c3229963ad03",
+      "regenerated_raster_sha256": "bbf05ebea65e4423fb017a6d11c224cae3720092471c37595f57c3229963ad03"
+    },
+    {
+      "path": "appendix_time_summary_20261208/replication_spread_loss_whole.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "34083a2261c70f2ac3dcf2cd515f4d97e4174de717ea1e2997cc1feafca334ea",
+      "regenerated_raster_sha256": "34083a2261c70f2ac3dcf2cd515f4d97e4174de717ea1e2997cc1feafca334ea"
+    },
+    {
+      "path": "appendix_time_summary_20261208/replication_thomas16_crps_time.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "b843f323c2b9acabf8c530e4215db14ede988162a417a5f821921ceb8031103f",
+      "regenerated_raster_sha256": "b843f323c2b9acabf8c530e4215db14ede988162a417a5f821921ceb8031103f"
+    },
+    {
+      "path": "appendix_time_summary_20261208/recipient_ks200_crps_time.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "28c709eece42f9b7a961db61d1a5a764efa7975536cd660d8570e743c559db4a",
+      "regenerated_raster_sha256": "28c709eece42f9b7a961db61d1a5a764efa7975536cd660d8570e743c559db4a"
+    },
+    {
+      "path": "appendix_time_summary_20261208/replication_rp20_crps_time.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "f740cd8390f5581d010354436e611918ccccf433b9faa5ff7e873d088c15174f",
+      "regenerated_raster_sha256": "f740cd8390f5581d010354436e611918ccccf433b9faa5ff7e873d088c15174f"
+    },
+    {
+      "path": "appendix_time_summary_20261208/dynamics_lag4_whole.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "99db10ab2ea844f35aa2530b3db42b8a741978c1b36bb0ed8544f61945b90d08",
+      "regenerated_raster_sha256": "99db10ab2ea844f35aa2530b3db42b8a741978c1b36bb0ed8544f61945b90d08"
+    },
+    {
+      "path": "appendix_time_summary_20261208/dynamics_cdv_lag2_time.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "df9d66a6e2da4fbfc737dafe9dbbc19ab37429e28aa2e7e9afcac4ea7641333e",
+      "regenerated_raster_sha256": "df9d66a6e2da4fbfc737dafe9dbbc19ab37429e28aa2e7e9afcac4ea7641333e"
+    },
+    {
+      "path": "appendix_time_summary_20261208/dynamics_cdv_lag3_time.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "67b87f561cce4c1b0e733c34841eafb49fd57b84d793f6c1fe763f74121186ce",
+      "regenerated_raster_sha256": "67b87f561cce4c1b0e733c34841eafb49fd57b84d793f6c1fe763f74121186ce"
+    },
+    {
+      "path": "appendix_time_summary_20261208/matched_rp20_crps_time.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "8fa9d1c13f8a11148c0b6206bb49df833b788918ad8a19ce4942af37358945d2",
+      "regenerated_raster_sha256": "8fa9d1c13f8a11148c0b6206bb49df833b788918ad8a19ce4942af37358945d2"
+    },
+    {
+      "path": "appendix_time_summary_20261208/matched_crps_whole.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "58cfe4c0c1327e8a3b0a8ce89fec8497dd366bb96d159013767daeac54135597",
+      "regenerated_raster_sha256": "58cfe4c0c1327e8a3b0a8ce89fec8497dd366bb96d159013767daeac54135597"
+    },
+    {
+      "path": "appendix_time_summary_20261208/dynamics_thomas16_lag3_time.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "4ff333fcc27a6f96438b4c46e01b0685795b0f2f1b6e9632e4978048c6af8076",
+      "regenerated_raster_sha256": "4ff333fcc27a6f96438b4c46e01b0685795b0f2f1b6e9632e4978048c6af8076"
+    },
+    {
+      "path": "appendix_time_summary_20261208/dynamics_thomas16_lag2_time.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "2f1100c2a293d84e938d674688cbe0bde2ddb52f9a15c886856a845e5829e30f",
+      "regenerated_raster_sha256": "2f1100c2a293d84e938d674688cbe0bde2ddb52f9a15c886856a845e5829e30f"
+    },
+    {
+      "path": "appendix_time_summary_20261208/source_cdv_w1_time.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "cd32022f463e8fbc6c0e23ae0cca3734602e0c547ce7100fbe83a81d46dae1e4",
+      "regenerated_raster_sha256": "cd32022f463e8fbc6c0e23ae0cca3734602e0c547ce7100fbe83a81d46dae1e4"
+    },
+    {
+      "path": "appendix_time_summary_20261208/recipient_duffing_crps_time.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "5be67e0c9683930910b37e8d92739d76cf43c38a31c86338f5382fd43a22a8f7",
+      "regenerated_raster_sha256": "5be67e0c9683930910b37e8d92739d76cf43c38a31c86338f5382fd43a22a8f7"
+    },
+    {
+      "path": "appendix_time_summary_20261208/matched_cdv_w1_time.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "8516826758b2e34663cfaaaa758c61372a644b9780b1e18111a8c410101ac042",
+      "regenerated_raster_sha256": "8516826758b2e34663cfaaaa758c61372a644b9780b1e18111a8c410101ac042"
+    },
+    {
+      "path": "appendix_time_summary_20261208/source_duffing_spread_loss_time.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "a583282bfa2f97bad20c7d6d84d321770402c5fa129e1ace1fa82c4129922182",
+      "regenerated_raster_sha256": "a583282bfa2f97bad20c7d6d84d321770402c5fa129e1ace1fa82c4129922182"
+    },
+    {
+      "path": "appendix_time_summary_20261208/replication_rp20_spread_loss_time.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "b10b5697259df388fb91c37a54d5248d24bd0767ad377d8a6022bfc2c09facbc",
+      "regenerated_raster_sha256": "b10b5697259df388fb91c37a54d5248d24bd0767ad377d8a6022bfc2c09facbc"
+    },
+    {
+      "path": "appendix_time_summary_20261208/dynamics_cdv_lag4_time.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "580b14193e1147789e056cfb9b38af208a8b18de3030d9162000032cb01db74c",
+      "regenerated_raster_sha256": "580b14193e1147789e056cfb9b38af208a8b18de3030d9162000032cb01db74c"
+    },
+    {
+      "path": "appendix_time_summary_20261208/dynamics_lag3_whole.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "13bb3c2bdb5c5c5a1d6cde62ba00a50ecd8bc8e91040d4c56efde3303c02720c",
+      "regenerated_raster_sha256": "13bb3c2bdb5c5c5a1d6cde62ba00a50ecd8bc8e91040d4c56efde3303c02720c"
+    },
+    {
+      "path": "appendix_time_summary_20261208/source_ks200_spread_loss_time.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "f283d91eb204a5948ba1c3670c84cbc0045d34a7cd26cc87ec6d826462dc2220",
+      "regenerated_raster_sha256": "f283d91eb204a5948ba1c3670c84cbc0045d34a7cd26cc87ec6d826462dc2220"
+    },
+    {
+      "path": "appendix_time_summary_20261208/source_spread_loss_whole.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "d3fc124e3d2caab47cb628fc1a73a92816ca2cd54f4cfc58ce387252c7dec135",
+      "regenerated_raster_sha256": "d3fc124e3d2caab47cb628fc1a73a92816ca2cd54f4cfc58ce387252c7dec135"
+    },
+    {
+      "path": "appendix_time_summary_20261208/matched_cdv_crps_time.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "6ada2e7fe3ae9ebaefbf429ff7b89d844a472be91e9072044eb0b5be8f5e1afc",
+      "regenerated_raster_sha256": "6ada2e7fe3ae9ebaefbf429ff7b89d844a472be91e9072044eb0b5be8f5e1afc"
+    },
+    {
+      "path": "appendix_time_summary_20261208/source_rp20_crps_time.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "13b1951a3f0271a4d65eb667b4d9b60e9b8c9552522e0ec23d28792692e183bd",
+      "regenerated_raster_sha256": "13b1951a3f0271a4d65eb667b4d9b60e9b8c9552522e0ec23d28792692e183bd"
+    },
+    {
+      "path": "appendix_time_summary_20261208/matched_duffing_crps_time.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "534f47d4efb99edb6d1475de9ff588ef077436f0434b30d1ef7bfb21e6873d6c",
+      "regenerated_raster_sha256": "534f47d4efb99edb6d1475de9ff588ef077436f0434b30d1ef7bfb21e6873d6c"
+    },
+    {
+      "path": "appendix_time_summary_20261208/recipient_cdv_w1_time.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "bb20a500f562f8d6f76721ae3859d75f2cc32be79c7444806f6097b80e9d81b8",
+      "regenerated_raster_sha256": "bb20a500f562f8d6f76721ae3859d75f2cc32be79c7444806f6097b80e9d81b8"
+    },
+    {
+      "path": "appendix_time_summary_20261208/dynamics_duffing_lag4_time.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "025191b456527f58e5ab4c43b6d96ca679b0453d7ccc70ec2a4584bad929cb43",
+      "regenerated_raster_sha256": "025191b456527f58e5ab4c43b6d96ca679b0453d7ccc70ec2a4584bad929cb43"
+    },
+    {
+      "path": "appendix_time_summary_20261208/matched_thomas16_crps_time.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "c28774a63c0b04f767a635b36c7f797592a54739e86245c1abc4d6011c40c7e6",
+      "regenerated_raster_sha256": "c28774a63c0b04f767a635b36c7f797592a54739e86245c1abc4d6011c40c7e6"
+    },
+    {
+      "path": "appendix_time_summary_20261208/dynamics_rp20_lag3_time.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "16546fac204b7b543bea722bd23fe68c9433fe1d33796103dcf267379e293ed1",
+      "regenerated_raster_sha256": "16546fac204b7b543bea722bd23fe68c9433fe1d33796103dcf267379e293ed1"
+    },
+    {
+      "path": "appendix_time_summary_20261208/dynamics_rp20_lag2_time.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "f4745c3e82183d43fc715dc08f7dfb1d7d516f4e63300e236f9e0a4ec9511e50",
+      "regenerated_raster_sha256": "f4745c3e82183d43fc715dc08f7dfb1d7d516f4e63300e236f9e0a4ec9511e50"
+    },
+    {
+      "path": "appendix_time_summary_20261208/recipient_rp20_crps_time.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "c9e47b0d5d87afcb38868a90322fed14dce2052bfd0972995aaf6d27235abf97",
+      "regenerated_raster_sha256": "c9e47b0d5d87afcb38868a90322fed14dce2052bfd0972995aaf6d27235abf97"
+    },
+    {
+      "path": "appendix_time_summary_20261208/source_ks200_w1_time.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "7cfd5d30c97cae049970740a2039bc202363c96ad301db9f3dbf7e8c7316e500",
+      "regenerated_raster_sha256": "7cfd5d30c97cae049970740a2039bc202363c96ad301db9f3dbf7e8c7316e500"
+    },
+    {
+      "path": "appendix_time_summary_20261208/replication_thomas16_spread_loss_time.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "74a6c86f52c2b3a19dd1fff418004dd7058fcc768eec37c6cba484831de14128",
+      "regenerated_raster_sha256": "74a6c86f52c2b3a19dd1fff418004dd7058fcc768eec37c6cba484831de14128"
+    },
+    {
+      "path": "appendix_time_summary_20261208/dynamics_cdv_lag1_time.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "3b0c213a56d76913f4923a9f8b81dac7c8552f2314344da0ff49f7c0dba77e71",
+      "regenerated_raster_sha256": "3b0c213a56d76913f4923a9f8b81dac7c8552f2314344da0ff49f7c0dba77e71"
+    },
+    {
+      "path": "appendix_time_summary_20261208/source_thomas16_crps_time.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "7e174d020715ba25fc3691077cf9dbf6747891c12833ed98bec0c8d34df7e5c2",
+      "regenerated_raster_sha256": "7e174d020715ba25fc3691077cf9dbf6747891c12833ed98bec0c8d34df7e5c2"
+    },
+    {
+      "path": "appendix_time_summary_20261208/source_ks200_crps_time.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "73b03ad2a1ad70aa1b76d805b303c6e234b35c07729bbacaf23e3c3e240dfc3e",
+      "regenerated_raster_sha256": "73b03ad2a1ad70aa1b76d805b303c6e234b35c07729bbacaf23e3c3e240dfc3e"
+    },
+    {
+      "path": "appendix_time_summary_20261208/replication_ks200_crps_time.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "30f4fb8f23769f9be87ac9e832a18bc9e56487fe2c0d3b936b7a4dbd00a16bcb",
+      "regenerated_raster_sha256": "30f4fb8f23769f9be87ac9e832a18bc9e56487fe2c0d3b936b7a4dbd00a16bcb"
+    },
+    {
+      "path": "appendix_time_summary_20261208/source_duffing_crps_time.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "f974688a33c2ccfdf0eb8ab03a902d0a87167d96600f5801823f339facbd38ff",
+      "regenerated_raster_sha256": "f974688a33c2ccfdf0eb8ab03a902d0a87167d96600f5801823f339facbd38ff"
+    },
+    {
+      "path": "appendix_time_summary_20261208/replication_crps_whole.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "c7ebc92e344e67a8b82ab15e01dd12636a5a1e53b48c075cfcef57f4f89a30ba",
+      "regenerated_raster_sha256": "c7ebc92e344e67a8b82ab15e01dd12636a5a1e53b48c075cfcef57f4f89a30ba"
+    },
+    {
+      "path": "appendix_time_summary_20261208/replication_cdv_crps_time.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "9d6542ae4243d335421beb88a041bd1f1b4d8abd3537c5d340c1433e6d2cbe98",
+      "regenerated_raster_sha256": "9d6542ae4243d335421beb88a041bd1f1b4d8abd3537c5d340c1433e6d2cbe98"
+    },
+    {
+      "path": "appendix_time_summary_20261208/recipient_spread_loss_whole.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "b7814bffdb14164c73a83612269680a03215d1f733228b280a38a9f456825fd2",
+      "regenerated_raster_sha256": "b7814bffdb14164c73a83612269680a03215d1f733228b280a38a9f456825fd2"
+    },
+    {
+      "path": "appendix_time_summary_20261208/replication_duffing_w1_time.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "3fc01aaa239e3dc0b8ea1120693954336c826ef8c9e2c5910d9a3bbb4b5117a3",
+      "regenerated_raster_sha256": "3fc01aaa239e3dc0b8ea1120693954336c826ef8c9e2c5910d9a3bbb4b5117a3"
+    },
+    {
+      "path": "appendix_time_summary_20261208/dynamics_ks200_lag2_time.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "9d62382c68558a5bf039dfc5da2230864d721d7821f574d4cab25eb010ebc642",
+      "regenerated_raster_sha256": "9d62382c68558a5bf039dfc5da2230864d721d7821f574d4cab25eb010ebc642"
+    },
+    {
+      "path": "appendix_time_summary_20261208/dynamics_ks200_lag3_time.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "f298f2b3aa89602a3e59b046c4a1b1d1ff8f46a015f1f6ec6d4f0d3043c28e45",
+      "regenerated_raster_sha256": "f298f2b3aa89602a3e59b046c4a1b1d1ff8f46a015f1f6ec6d4f0d3043c28e45"
+    },
+    {
+      "path": "appendix_time_summary_20261208/replication_thomas16_w1_time.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "f07ee15351c9aab9e21bb002953109907b1197ad574ea20d61b802bb0f4a439c",
+      "regenerated_raster_sha256": "f07ee15351c9aab9e21bb002953109907b1197ad574ea20d61b802bb0f4a439c"
+    },
+    {
+      "path": "appendix_time_summary_20261208/source_duffing_w1_time.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "8cf9e60670da590f189badf5b4ffd1d15127c96076b9110c3377bdece23ba3a1",
+      "regenerated_raster_sha256": "8cf9e60670da590f189badf5b4ffd1d15127c96076b9110c3377bdece23ba3a1"
+    },
+    {
+      "path": "appendix_time_summary_20261208/source_crps_whole.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "1a24adfb9a4170ac009065703d55b1a32ee1e95d1a0bb490d0f9e65699cfab4c",
+      "regenerated_raster_sha256": "1a24adfb9a4170ac009065703d55b1a32ee1e95d1a0bb490d0f9e65699cfab4c"
+    },
+    {
+      "path": "appendix_time_summary_20261208/replication_rp20_w1_time.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "893896624f5d5dfa7e898244baa6137bab9ee1f6395178569c24e94db4e2272c",
+      "regenerated_raster_sha256": "893896624f5d5dfa7e898244baa6137bab9ee1f6395178569c24e94db4e2272c"
+    },
+    {
+      "path": "appendix_time_summary_20261208/dynamics_duffing_lag1_time.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "d3a9cb32d3b8977e3c1c191b7fbb05e9c2b89ba57e68c3db53671e5ddcd5df48",
+      "regenerated_raster_sha256": "d3a9cb32d3b8977e3c1c191b7fbb05e9c2b89ba57e68c3db53671e5ddcd5df48"
+    },
+    {
+      "path": "appendix_time_summary_20261208/recipient_cdv_spread_loss_time.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "c80cc4906b61cb6d037ce3ecebb4695dc1858e62c20121be37ccd1163d0a47d7",
+      "regenerated_raster_sha256": "c80cc4906b61cb6d037ce3ecebb4695dc1858e62c20121be37ccd1163d0a47d7"
+    },
+    {
+      "path": "appendix_time_summary_20261208/recipient_ks200_w1_time.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "baface239061d02786ffbdeb761592204df971dfa7d202e58ff69e3b441da312",
+      "regenerated_raster_sha256": "baface239061d02786ffbdeb761592204df971dfa7d202e58ff69e3b441da312"
+    },
+    {
+      "path": "appendix_time_summary_20261208/recipient_thomas16_spread_loss_time.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "39b8098df2143832f7db3df5178e7635579791755be5a9e6418c96d2aa6df98e",
+      "regenerated_raster_sha256": "39b8098df2143832f7db3df5178e7635579791755be5a9e6418c96d2aa6df98e"
+    },
+    {
+      "path": "appendix_time_summary_20261208/dynamics_rp20_lag1_time.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "117e31a5bfc9f9d89367ce1d23b5ccd7c993bbb1eba7aca1f2a79b238e2f65c5",
+      "regenerated_raster_sha256": "117e31a5bfc9f9d89367ce1d23b5ccd7c993bbb1eba7aca1f2a79b238e2f65c5"
+    },
+    {
+      "path": "appendix_time_summary_20261208/replication_duffing_spread_loss_time.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "89b517923bc0ff46a8033e915dfdda664be5c209f31aa27251288fdcf8a8d736",
+      "regenerated_raster_sha256": "89b517923bc0ff46a8033e915dfdda664be5c209f31aa27251288fdcf8a8d736"
+    },
+    {
+      "path": "appendix_time_summary_20261208/replication_w1_whole.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "bdc21c6bf19040575649ed877f73deb9f14dce1d7b369adfc2a5f11f745de1d5",
+      "regenerated_raster_sha256": "bdc21c6bf19040575649ed877f73deb9f14dce1d7b369adfc2a5f11f745de1d5"
+    },
+    {
+      "path": "appendix_time_summary_20261208/replication_cdv_spread_loss_time.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "9160cab5d140c59c2dba06f38774c700e65be9fd3b9692f743ec36b9cb0ce9c9",
+      "regenerated_raster_sha256": "9160cab5d140c59c2dba06f38774c700e65be9fd3b9692f743ec36b9cb0ce9c9"
+    },
+    {
+      "path": "appendix_time_summary_20261208/source_thomas16_spread_loss_time.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "aabbc45103414e2fb2debc5a113be6fa03a645d0ccb1b8f3f2f8f0491781eacd",
+      "regenerated_raster_sha256": "aabbc45103414e2fb2debc5a113be6fa03a645d0ccb1b8f3f2f8f0491781eacd"
+    },
+    {
+      "path": "appendix_time_summary_20261208/recipient_cdv_crps_time.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "5f8ddef391bcc4c79c0991208025976db681b8a3ef08028a70b0148482052d44",
+      "regenerated_raster_sha256": "5f8ddef391bcc4c79c0991208025976db681b8a3ef08028a70b0148482052d44"
+    },
+    {
+      "path": "appendix_time_summary_20261208/dynamics_ks200_lag4_time.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "b7752c99f3f844b09eca91097e9c365e53d9b6359fa65152f5baeb882ad0eeee",
+      "regenerated_raster_sha256": "b7752c99f3f844b09eca91097e9c365e53d9b6359fa65152f5baeb882ad0eeee"
+    },
+    {
+      "path": "appendix_time_summary_20261208/matched_w1_whole.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "65a899f8a1401cecba17ef22da5ce3f400f0c866ed09b8cb7abf3d9a6a7e6e28",
+      "regenerated_raster_sha256": "65a899f8a1401cecba17ef22da5ce3f400f0c866ed09b8cb7abf3d9a6a7e6e28"
+    },
+    {
+      "path": "appendix_time_summary_20261208/matched_duffing_w1_time.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "02c1726c64cfa4b1ac4ecbf2bd546369dac808da534e3e4fd0d053eff6b2299a",
+      "regenerated_raster_sha256": "02c1726c64cfa4b1ac4ecbf2bd546369dac808da534e3e4fd0d053eff6b2299a"
+    },
+    {
+      "path": "appendix_time_summary_20261208/replication_ks200_w1_time.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "15e75ffc39e250f3fd2681b268868aa9dd45d06f350633026752435620317ea4",
+      "regenerated_raster_sha256": "15e75ffc39e250f3fd2681b268868aa9dd45d06f350633026752435620317ea4"
+    },
+    {
+      "path": "appendix_time_summary_20261208/dynamics_lag1_whole.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "6f8a846fac826b9c37251245168335a976b703fd3f6291a8445b29a0908efd64",
+      "regenerated_raster_sha256": "6f8a846fac826b9c37251245168335a976b703fd3f6291a8445b29a0908efd64"
+    },
+    {
+      "path": "appendix_time_summary_20261208/replication_duffing_crps_time.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "0050ad44cd6033ef2613c9da7f9344042cd905ece1ac85d765acf3d3e327525c",
+      "regenerated_raster_sha256": "0050ad44cd6033ef2613c9da7f9344042cd905ece1ac85d765acf3d3e327525c"
+    },
+    {
+      "path": "appendix_time_summary_20261208/replication_ks200_spread_loss_time.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "8659080a862cb20609c9561bda85ad97b8e64108966a12f578dc451b69e7eaa0",
+      "regenerated_raster_sha256": "8659080a862cb20609c9561bda85ad97b8e64108966a12f578dc451b69e7eaa0"
+    },
+    {
+      "path": "appendix_time_summary_20261208/source_rp20_spread_loss_time.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "62f35b4aca43ddd4a99e400290d72dd97063bb07eb7cd98d2f56a0d3db6923d8",
+      "regenerated_raster_sha256": "62f35b4aca43ddd4a99e400290d72dd97063bb07eb7cd98d2f56a0d3db6923d8"
+    },
+    {
+      "path": "appendix_time_summary_20261208/recipient_rp20_w1_time.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "b97fa685aeaaadf7606487cc36b19f6b82a7b3cbbc7f05b13c3147bcbf33670e",
+      "regenerated_raster_sha256": "b97fa685aeaaadf7606487cc36b19f6b82a7b3cbbc7f05b13c3147bcbf33670e"
+    },
+    {
+      "path": "appendix_time_summary_20261208/source_thomas16_w1_time.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "2a14fcf010ae47ca78958f4e9a5d5827d1089df343cbc0a88c9770478e7cb00e",
+      "regenerated_raster_sha256": "2a14fcf010ae47ca78958f4e9a5d5827d1089df343cbc0a88c9770478e7cb00e"
+    },
+    {
+      "path": "appendix_time_summary_20261208/matched_thomas16_w1_time.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "876aafc0998425b2130b62249a53aad0ba259041b7355ad97f190aac4f325907",
+      "regenerated_raster_sha256": "876aafc0998425b2130b62249a53aad0ba259041b7355ad97f190aac4f325907"
+    },
+    {
+      "path": "appendix_time_summary_20261208/matched_ks200_crps_time.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "f2693c0dc0e53edd6d66bd3767db9e1b595a519b041eaecb82bfa20f1c640438",
+      "regenerated_raster_sha256": "f2693c0dc0e53edd6d66bd3767db9e1b595a519b041eaecb82bfa20f1c640438"
+    },
+    {
+      "path": "appendix_time_summary_20261208/recipient_thomas16_crps_time.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "cd53eba61bd32df2c31af437eca06b411771be393f8e83f2d8424f7cf489da42",
+      "regenerated_raster_sha256": "cd53eba61bd32df2c31af437eca06b411771be393f8e83f2d8424f7cf489da42"
+    },
+    {
+      "path": "appendix_time_summary_20261208/dynamics_thomas16_lag1_time.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "e95add7cf931cd47a05a604c6c2ff1982842c49d5cbbc6372c91d2c3551ead08",
+      "regenerated_raster_sha256": "e95add7cf931cd47a05a604c6c2ff1982842c49d5cbbc6372c91d2c3551ead08"
+    },
+    {
+      "path": "appendix_time_summary_20261208/recipient_ks200_spread_loss_time.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "6c4d1a5545059c5fffbd94377e08848f11ca7ca03a8b14fa1d15f81daa810407",
+      "regenerated_raster_sha256": "6c4d1a5545059c5fffbd94377e08848f11ca7ca03a8b14fa1d15f81daa810407"
+    },
+    {
+      "path": "appendix_time_summary_20261208/recipient_w1_whole.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "f89c6bf907c121cf3018d26f493f844cf3649b52183d8cee841ce35b0bd25898",
+      "regenerated_raster_sha256": "f89c6bf907c121cf3018d26f493f844cf3649b52183d8cee841ce35b0bd25898"
+    },
+    {
+      "path": "lstm_random_20261208/resync.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "85942821b4f94f3728b92d11b05541c853213d72eeb7be5b2c3261551499b14e",
+      "regenerated_raster_sha256": "85942821b4f94f3728b92d11b05541c853213d72eeb7be5b2c3261551499b14e"
+    },
+    {
+      "path": "lstm_random_20261208/initial.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "5af8fa5eb533de91ddf535a30075f63d00dec7c1134966c76b8e59c5a8499219",
+      "regenerated_raster_sha256": "5af8fa5eb533de91ddf535a30075f63d00dec7c1134966c76b8e59c5a8499219"
+    },
+    {
+      "path": "lstm_random_20261208/no_correction.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "9d691c63b8cd1cecdb21f76914237eaba6040659bfdc38798de12d6ce7cc7c4a",
+      "regenerated_raster_sha256": "9d691c63b8cd1cecdb21f76914237eaba6040659bfdc38798de12d6ce7cc7c4a"
+    },
+    {
+      "path": "numerical/short_ratio.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "8735e861da77dcf0cd9ad767c6d501f36370021c0b6a0951ac6ba5fcbd793175",
+      "regenerated_raster_sha256": "8735e861da77dcf0cd9ad767c6d501f36370021c0b6a0951ac6ba5fcbd793175"
+    },
+    {
+      "path": "numerical/KS_spatial.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "3497115a363ac78853adfcbbd653d117d575561ab24dcf6f924fcc4942172fda",
+      "regenerated_raster_sha256": "3497115a363ac78853adfcbbd653d117d575561ab24dcf6f924fcc4942172fda"
+    },
+    {
+      "path": "numerical/long_distribution.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "c694c144512183df3d47cc4bc8886e561c64c98433660cac33987f0764b0a0f9",
+      "regenerated_raster_sha256": "c694c144512183df3d47cc4bc8886e561c64c98433660cac33987f0764b0a0f9"
+    },
+    {
+      "path": "numerical/long_means.pdf",
+      "raster_exact": true,
+      "original_raster_sha256": "0cca51c527f176ede0edaaa742bc85fc8c0e18f8406163be18cc781416dc1662",
+      "regenerated_raster_sha256": "0cca51c527f176ede0edaaa742bc85fc8c0e18f8406163be18cc781416dc1662"
+    }
+  ]
+}

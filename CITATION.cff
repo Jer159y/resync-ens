@@ -25,11 +25,11 @@ keywords:
   - distributional fidelity
   - dynamical systems
 
-version: 1.0.0
+version: 1.0.1
 date-released: 2026-12-11
 
 license: MIT
 
 repository-code: "https://github.com/Jer159y/resync-ens"
 url: "https://github.com/Jer159y/resync-ens"
-doi: 10.5281/zenodo.25078411
+doi: 10.5281/zenodo.25078410

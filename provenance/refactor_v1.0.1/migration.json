@@ -1,0 +1,395 @@
+{
+  "baseline_commit": "f188a778208cd4955c60edbcfcb6a6193395af2e",
+  "files": {
+    "configs/protocol.toml": {
+      "path": "configs/paper/protocol.toml",
+      "baseline_sha256": "ba026ee8ea3cac4aa3579baf982f67335959acce641e6d1c202acafa298b93f4",
+      "edits": []
+    },
+    "configs/segment_dynamics.toml": {
+      "path": "configs/paper/segment_dynamics.toml",
+      "baseline_sha256": "ddb6aaa7a8a64ef627ee069ccffff47a1121cedeea870010d121da8c6782bb9d",
+      "edits": []
+    },
+    "experiments/climatology.jl": {
+      "path": "experiments/paper/climatology.jl",
+      "baseline_sha256": "3bcaa31ec3f0b42a9098fda34c9ddc14355349d3cad691b85f85a602e2e1b4a0",
+      "edits": [
+        [
+          "\"../kernels/climatology.jl\"",
+          "\"../../src/metrics/climatology.jl\""
+        ],
+        [
+          "\"../data/evidence/climatology\"",
+          "\"../../data/evidence/climatology\""
+        ]
+      ]
+    },
+    "experiments/common.jl": {
+      "path": "experiments/paper/common.jl",
+      "baseline_sha256": "d08054a2f82f537f20392a99e4a8d88b81e4c336c83b47381e1241a607fcf14b",
+      "edits": [
+        [
+          "\"../kernels/bootstrap.jl\"",
+          "\"../../src/bootstrap.jl\""
+        ],
+        [
+          "\"artifacts/inputs\"",
+          "joinpath(@__DIR__,\"../../artifacts/inputs\")"
+        ],
+        [
+          "\"runs\"",
+          "joinpath(@__DIR__,\"../../runs\")"
+        ]
+      ]
+    },
+    "experiments/cost_reference.jl": {
+      "path": "experiments/paper/cost_reference.jl",
+      "baseline_sha256": "e83af5685e5ebace276ce4d03e45b7289b7433cf78e333231dde214e79fe1da5",
+      "edits": []
+    },
+    "experiments/data_and_calibration.jl": {
+      "path": "experiments/paper/data_and_calibration.jl",
+      "baseline_sha256": "2e4033ddd7382e9755671d8a35e9274583a36f38bcdfc5e5200ce8919ef8bbfa",
+      "edits": []
+    },
+    "experiments/dimension_reference.jl": {
+      "path": "experiments/paper/dimension_reference.jl",
+      "baseline_sha256": "2ade1fa77ff816e0d0a9755963edb8599bdafdb1c8dd2631cc7e68df484daccf",
+      "edits": [
+        [
+          "\"../data/evidence/auxiliary_reference\"",
+          "\"../../data/evidence/auxiliary_reference\""
+        ]
+      ]
+    },
+    "experiments/physicad_core.jl": {
+      "path": "experiments/paper/physicad_core.jl",
+      "baseline_sha256": "0e494fffeffc0e5e49ba8db9e059921108f8618dc95d2ba0863d49d0e01049a6",
+      "edits": []
+    },
+    "experiments/policy_engine.jl": {
+      "path": "experiments/paper/policy_engine.jl",
+      "baseline_sha256": "78e55659b6e2dc0e3748e24cf1279cddf073e9c32c34598bb620a735f7ee4fbe",
+      "edits": [
+        [
+          "\"../kernels/matched_controls.jl\"",
+          "\"matched_controls.jl\""
+        ],
+        [
+          "\"../configs/protocol.toml\"",
+          "\"../../configs/paper/protocol.toml\""
+        ],
+        [
+          "\"../configs/source_hashes.json\"",
+          "\"../../configs/source_hashes.json\""
+        ],
+        [
+          "get(ENV,\"PHYSICAD_RESULTS\",\"results\")",
+          "get(ENV,\"PHYSICAD_RESULTS\",joinpath(@__DIR__,\"../../results\"))"
+        ]
+      ]
+    },
+    "experiments/random_dynamics.jl": {
+      "path": "experiments/paper/random_dynamics.jl",
+      "baseline_sha256": "d86d6889fb4b8939aab8ddef92166798f2dbc7482054583c3ade80f7c72de875",
+      "edits": [
+        [
+          "\"../kernels/segment_dynamics.jl\"",
+          "\"../../src/metrics/segment_dynamics.jl\""
+        ],
+        [
+          "\"../configs/segment_dynamics.toml\"",
+          "\"../../configs/paper/segment_dynamics.toml\""
+        ]
+      ]
+    },
+    "experiments/reproduce.jl": {
+      "path": "experiments/paper/reproduce.jl",
+      "baseline_sha256": "ee5e1a9594dc55bc4f4ae2cfc26444e18e27bfcb2f8227056e2d32d01de48cb3",
+      "edits": [
+        [
+          "\"../data/evidence/evidence\"",
+          "\"../../data/evidence/evidence\""
+        ]
+      ]
+    },
+    "experiments/run_random_only.jl": {
+      "path": "experiments/paper/run_random_only.jl",
+      "baseline_sha256": "9d38ef7b03bb18a2df3a0e24039c6b08fa17becd74a5c08abbc7b39698d6e526",
+      "edits": [
+        [
+          "\"../configs/protocol.toml\"",
+          "\"../../configs/paper/protocol.toml\""
+        ],
+        [
+          "\"../tests/assignment_tests.jl\"",
+          "\"../../tests/assignment_tests.jl\""
+        ]
+      ]
+    },
+    "experiments/shared_forks.jl": {
+      "path": "experiments/paper/shared_forks.jl",
+      "baseline_sha256": "619c51a4dee33ebbec06f488cae74279fa713b2e2bc933928b7a18d9efffe7fc",
+      "edits": []
+    },
+    "experiments/snapshots.jl": {
+      "path": "experiments/paper/snapshots.jl",
+      "baseline_sha256": "51b3184d552f18268759b0d2e8f4c0e7c9d43b0dff2fbd61fae2e3c67cbdfa0a",
+      "edits": [
+        [
+          "\"../data/snapshots\"",
+          "\"../../data/snapshots\""
+        ]
+      ]
+    },
+    "kernels/bootstrap.jl": {
+      "path": "src/bootstrap.jl",
+      "baseline_sha256": "bfa1631e098fc670593d1278ad1f74f834720a968fe7df3dc0b12a50b98ff047",
+      "edits": [
+        [
+          "\"../src/engine/resync_engine.jl\"",
+          "\"engine/resync_engine.jl\""
+        ],
+        [
+          "\"../src/systems/system_specs.jl\"",
+          "\"systems/system_specs.jl\""
+        ],
+        [
+          "\"csv_writer.jl\"",
+          "\"io/csv_writer.jl\""
+        ],
+        [
+          "\"physics_helpers.jl\"",
+          "\"systems/physics_helpers.jl\""
+        ],
+        [
+          "\"quick_highdim_systems.jl\"",
+          "\"systems/quick_highdim_systems.jl\""
+        ],
+        [
+          "\"../src/systems/low_order_qg.jl\"",
+          "\"systems/low_order_qg.jl\""
+        ],
+        [
+          "\"highdim_physics.jl\"",
+          "\"systems/highdim_physics.jl\""
+        ],
+        [
+          "\"resync_v4_evaluator.jl\"",
+          "\"metrics/resync_v4_evaluator.jl\""
+        ],
+        [
+          "\"resync_v4_calibration.jl\"",
+          "\"selection/resync_v4_calibration.jl\""
+        ],
+        [
+          "\"resync_v4_bo.jl\"",
+          "\"selection/resync_v4_bo.jl\""
+        ],
+        [
+          "\"resync_v4_operational.jl\"",
+          "\"engine/resync_v4_operational.jl\""
+        ]
+      ]
+    },
+    "kernels/climatology.jl": {
+      "path": "src/metrics/climatology.jl",
+      "baseline_sha256": "cd373d21676cd39485022afea207f9c0a2d9b3a70afe612c55ed7e26060f778d",
+      "edits": []
+    },
+    "kernels/csv_writer.jl": {
+      "path": "src/io/csv_writer.jl",
+      "baseline_sha256": "371816510e0367c7e1d90762e280cbc3b0a6bf9c0875be96808d0edbc2c6f937",
+      "edits": []
+    },
+    "kernels/highdim_physics.jl": {
+      "path": "src/systems/highdim_physics.jl",
+      "baseline_sha256": "b059aeb27e3f129c57f8f78b062bbd2ffc115b838b3268aad688a7ae5ea683a6",
+      "edits": []
+    },
+    "kernels/matched_controls.jl": {
+      "path": "experiments/paper/matched_controls.jl",
+      "baseline_sha256": "82c4f174a607bec13183e3a8d0381ab4cae7f1faa98e9dd0d80e3b3d3e3970a0",
+      "edits": []
+    },
+    "kernels/physics_helpers.jl": {
+      "path": "src/systems/physics_helpers.jl",
+      "baseline_sha256": "e3f4850429317ffa5ffa2d810baa31315a85d958bab5b167eb5dfd9190c84320",
+      "edits": []
+    },
+    "kernels/quick_highdim_systems.jl": {
+      "path": "src/systems/quick_highdim_systems.jl",
+      "baseline_sha256": "9219695587650804842a122c336157e4d30a0c496065eecbcd848de67e59ab57",
+      "edits": []
+    },
+    "kernels/resync_v4_bo.jl": {
+      "path": "src/selection/resync_v4_bo.jl",
+      "baseline_sha256": "6e5f292549a6b1ee8061a35d57838132000ff70fb8d588674abdc60658cc223a",
+      "edits": []
+    },
+    "kernels/resync_v4_calibration.jl": {
+      "path": "src/selection/resync_v4_calibration.jl",
+      "baseline_sha256": "d943bbd05d668b3f00bb6722ff5e877d8696aaf5118127f3d99ff9ed39bc503e",
+      "edits": [
+        [
+          "\"resync_v4_metrics.jl\"",
+          "\"../metrics/resync_v4_metrics.jl\""
+        ]
+      ]
+    },
+    "kernels/resync_v4_evaluator.jl": {
+      "path": "src/metrics/resync_v4_evaluator.jl",
+      "baseline_sha256": "69a9ad20f01c1a6878249ba24fdba5af89b0325e49f725e2d6286d70cde0f2d3",
+      "edits": []
+    },
+    "kernels/resync_v4_metrics.jl": {
+      "path": "src/metrics/resync_v4_metrics.jl",
+      "baseline_sha256": "61a887ba6e2e9a89343fb87a60b3d41395c28250ac6f365b77734ff87a09170f",
+      "edits": []
+    },
+    "kernels/resync_v4_operational.jl": {
+      "path": "src/engine/resync_v4_operational.jl",
+      "baseline_sha256": "3d6fb3a6c6468a31baf5bb42f26577025b77000923f2e5e1b9634abe560e4188",
+      "edits": []
+    },
+    "kernels/scheme_bo_core.jl": {
+      "path": "archive/research/scheme_bo_core.jl",
+      "baseline_sha256": "29e3091c9a59315c7905ada5613db6678d400885c2c3dd9909ec4ecc1e8304f7",
+      "edits": []
+    },
+    "kernels/segment_dynamics.jl": {
+      "path": "src/metrics/segment_dynamics.jl",
+      "baseline_sha256": "8ff7bead8cdf6b0632fd9806a9722f59e2c9207dd8a233b67c1b7875906ac923",
+      "edits": []
+    },
+    "scripts/analyze_completed_random_only_evidence_20261205.py": {
+      "path": "scripts/analysis/analyze_completed_random_only_evidence_20261205.py",
+      "baseline_sha256": "befb82969ebe60ed1c175ff32a16f59ad3b1cf27719a5bbc6fc5944db82b7cc1",
+      "edits": []
+    },
+    "scripts/analyze_numerical.py": {
+      "path": "scripts/analysis/analyze_numerical.py",
+      "baseline_sha256": "42457c8f235738246a50cf00cdcf04552ed988d81b3f3e3da6077744296497bb",
+      "edits": [
+        [
+          "R=Path(__file__).resolve().parents[1]",
+          "R=Path(__file__).resolve().parents[2]"
+        ]
+      ]
+    },
+    "scripts/analyze_random_only_paper_20261204.py": {
+      "path": "scripts/analysis/analyze_random_only_paper_20261204.py",
+      "baseline_sha256": "1f8fd5758a21cf77e5c759e141cd2fe219617bae7d7b30822520e3099d9e4fe7",
+      "edits": []
+    },
+    "scripts/assemble_tables.py": {
+      "path": "archive/manuscript/assemble_tables.py",
+      "baseline_sha256": "51ca7b3e2d671a33b8835a2cb0404607c94aea89fee8fbee6e9bcb36483d2694",
+      "edits": []
+    },
+    "scripts/build.py": {
+      "path": "archive/manuscript/build.py",
+      "baseline_sha256": "1fb9a623d59034cd02fa23d1557a12a41ce51527cc1c1d77c706c87abdd0aa52",
+      "edits": []
+    },
+    "scripts/crossed_replication_stats_20261205.py": {
+      "path": "scripts/analysis/crossed_replication_stats_20261205.py",
+      "baseline_sha256": "be240b5c45a5b35b07738aedafc4921b428b61a6af0e9dcdffc3a14011f08b4b",
+      "edits": []
+    },
+    "scripts/freeze_manifest.py": {
+      "path": "scripts/maintenance/freeze_manifest.py",
+      "baseline_sha256": "248fcb18a91d4ed820d15ece440a7524540c0cd68565ba3c38f2438ea62fd5d2",
+      "edits": []
+    },
+    "tests/resync_v4_calibration.jl": {
+      "path": "tests/resync_v4_calibration.jl",
+      "baseline_sha256": "80a695393e9f6902c2f4a849f51ddbb010b06ecde40f2d40f65d9da2a5d6059e",
+      "edits": [
+        [
+          "\"..\",\"kernels\",",
+          "\"..\",\"src\",\"selection\","
+        ]
+      ]
+    },
+    "tests/resync_v4_metrics.jl": {
+      "path": "tests/resync_v4_metrics.jl",
+      "baseline_sha256": "cfde36db39e110153aef058133dbc4aa67327ec568004e74a6ab01d5875ccc12",
+      "edits": [
+        [
+          "\"..\",\"kernels\",",
+          "\"..\",\"src\",\"metrics\","
+        ]
+      ]
+    },
+    "experiments/numerical_verification/generate.jl": {
+      "path": "experiments/numerical_verification/generate.jl",
+      "baseline_sha256": "77a93720f6b7e1e5a11627e034a9af419edf80a2faf2d82ffba3bf633a4bc3d8",
+      "edits": [
+        [
+          "\"../common.jl\"",
+          "\"../paper/common.jl\""
+        ],
+        [
+          "get(ENV,\"NUMERICAL_REFINEMENT_RESULTS\",\"results/numerical_verification\")",
+          "get(ENV,\"NUMERICAL_REFINEMENT_RESULTS\",joinpath(@__DIR__,\"../../results/numerical_verification\"))"
+        ]
+      ]
+    },
+    "experiments/numerical_verification/summarize_full.jl": {
+      "path": "experiments/numerical_verification/summarize_full.jl",
+      "baseline_sha256": "0039f2f62286fe6df846ba8d561a2cc61052c9f2f58f35838e0471c3f456ae8b",
+      "edits": [
+        [
+          "\"../common.jl\"",
+          "\"../paper/common.jl\""
+        ]
+      ]
+    },
+    "experiments/numerical_verification/summarize_ks_spatial.jl": {
+      "path": "experiments/numerical_verification/summarize_ks_spatial.jl",
+      "baseline_sha256": "44519182ebee0fc85a60f7e9e4ee2d42a3843fe05046721d846fa06c9c30d889",
+      "edits": [
+        [
+          "\"../common.jl\"",
+          "\"../paper/common.jl\""
+        ]
+      ]
+    },
+    "tests/resync_v4_bo.jl": {
+      "path": "tests/resync_v4_bo.jl",
+      "baseline_sha256": "217ed8f9851fd65c381460eddfb5e65637fee90cf88c9021d0683a03d31e8a3d",
+      "edits": [
+        [
+          "\"../kernels/resync_v4_bo.jl\"",
+          "\"../src/selection/resync_v4_bo.jl\""
+        ]
+      ]
+    },
+    "tests/runtests.jl": {
+      "path": "tests/runtests.jl",
+      "baseline_sha256": "cff9b52124ba831834adfe63cc47e687553c7565e3ebbd1b31b1bf54d3d4dde3",
+      "edits": [
+        [
+          "\"../experiments/physicad_core.jl\"",
+          "\"../experiments/paper/physicad_core.jl\""
+        ],
+        [
+          "\"../kernels/bootstrap.jl\"",
+          "\"../src/bootstrap.jl\""
+        ]
+      ]
+    },
+    "tests/resync_v4_evaluator.jl": {
+      "path": "tests/resync_v4_evaluator.jl",
+      "baseline_sha256": "2c08b3eafb94ec5ce85fd0a8cc6b8dcf5bf8d3bface4b71eafe7ff7e5adb3391",
+      "edits": [
+        [
+          "\"..\",\"kernels\",",
+          "\"..\",\"src\",\"metrics\","
+        ]
+      ]
+    }
+  }
+}

@@ -1,10 +1,10 @@
 # Runs inside the isolated frozen runtime assembled by the supervisor.
 include("common.jl")
 include("physicad_core.jl")
-include(joinpath(@__DIR__,"../kernels/matched_controls.jl"))
+include(joinpath(@__DIR__,"matched_controls.jl"))
 include("shared_forks.jl")
-const PD=TOML.parsefile(joinpath(@__DIR__,"../configs/protocol.toml"))
-const PDROOT=abspath(get(ENV,"PHYSICAD_RESULTS","results"))
+const PD=TOML.parsefile(joinpath(@__DIR__,"../../configs/paper/protocol.toml"))
+const PDROOT=abspath(get(ENV,"PHYSICAD_RESULTS",joinpath(@__DIR__,"../../results")))
 function pd_context(a;bases=200,m=1,all_members=false,datafile=nothing,bank=a.bank,seed=1234,cohort=nothing,pool=450)
     base=a.spec["base_tau"];origin=a.spec["sync_len"]+1;file=datafile===nothing ? joinpath(a.root,"test.jld2") : datafile
     cfg=deepcopy(a.cfg);cfg["system"]["data_file"]=file
@@ -126,7 +126,7 @@ function pd_rollout(a,ctx,out;k,m,recipient="blind",donor="random",seed=20261214
     status=finish(re).valid ? "complete" : "invalid_forecast"
     scheme_toml(done,Dict("status"=>status,"case"=>a.id,"k"=>k,"multiplier"=>m,"base_intervals"=>bases,
         "first_own_sha256"=>firsthash,"evaluation_role"=>get(a.spec,"evaluation_role","unspecified"),"method_version"=>PD["version"],"assignment_seed"=>seed,"recipient_rule"=>recipient,"donor_rule"=>donor,
-        "execution_threads"=>Threads.nthreads(),"blas_threads"=>BLAS.get_num_threads(),"execution_source_manifest_sha256"=>scheme_sha(joinpath(@__DIR__,"../configs/source_hashes.json")),"shared_forks"=>get(ENV,"RESYNC_SHARED_FORKS","1")=="1","history_rule"=>replay,"own_valid"=>finish(oe).valid,"raw_saved"=>false,"seconds"=>time()-started,"n_conditional_events"=>forks ? ctx.n_segments-1 : 0))
+        "execution_threads"=>Threads.nthreads(),"blas_threads"=>BLAS.get_num_threads(),"execution_source_manifest_sha256"=>scheme_sha(joinpath(@__DIR__,"../../configs/source_hashes.json")),"shared_forks"=>get(ENV,"RESYNC_SHARED_FORKS","1")=="1","history_rule"=>replay,"own_valid"=>finish(oe).valid,"raw_saved"=>false,"seconds"=>time()-started,"n_conditional_events"=>forks ? ctx.n_segments-1 : 0))
     if anchor
         status=="complete"||error("Original-policy smoke is invalid")
         check_anchor(a,out,k,m;prefix=bases!=200)

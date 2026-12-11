@@ -1,7 +1,7 @@
 # Physical-data sensitivity only: never loads, trains or changes a surrogate model.
-include("../common.jl")
+include("../paper/common.jl")
 const NR_ORIGINAL=abspath(get(ENV,"NUMERICAL_REFINEMENT_PHYSICAL_ROOT",joinpath(INPUT_ROOT,"physical")))
-const NR_OUT=abspath(get(ENV,"NUMERICAL_REFINEMENT_RESULTS","results/numerical_verification"))
+const NR_OUT=abspath(get(ENV,"NUMERICAL_REFINEMENT_RESULTS",joinpath(@__DIR__,"../../results/numerical_verification")))
 function nr_initial(a,offset)
     p=joinpath(NR_ORIGINAL,a.id,"test_physical.jld2")
     q=JLD2.load(p,"traj");col=a.spec["training_prefix_length"]+offset

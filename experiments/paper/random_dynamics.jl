@@ -1,6 +1,6 @@
-include(joinpath(@__DIR__,"../kernels/segment_dynamics.jl"))
+include(joinpath(@__DIR__,"../../src/metrics/segment_dynamics.jl"))
 using .ResyncSegmentDynamics
-const DY=TOML.parsefile(joinpath(@__DIR__,"../configs/segment_dynamics.toml"))
+const DY=TOML.parsefile(joinpath(@__DIR__,"../../configs/paper/segment_dynamics.toml"))
 const DYSEED=DY["seed"]
 function dy_csv(path,rows)
     isempty(rows)&&return
@@ -56,7 +56,7 @@ function dy_calibrate(a,out)
     end
     dy_csv(joinpath(out,"reference_summary.csv"),summaries)
     scheme_toml(joinpath(out,"complete.toml"),Dict("status"=>"complete","version"=>DY["version"],"case"=>a.id,
-        "source_calibration_sha256"=>scheme_sha(data.path),"config_sha256"=>scheme_sha(joinpath(@__DIR__,"../configs/segment_dynamics.toml")),
+        "source_calibration_sha256"=>scheme_sha(data.path),"config_sha256"=>scheme_sha(joinpath(@__DIR__,"../../configs/paper/segment_dynamics.toml")),
         "calibration_fit_first"=>data.fit_first,"calibration_check_first"=>data.check_first,
         "phase_step"=>data.phase,"phase_bins"=>DY["forcing_phase_bins"],"phase_rule"=>"nominal saved-time forcing phase, binned start-phase matching; not exact phase-conditional calibration",
         "lag_steps"=>[x.lag for x in r.lags],"lag_eligible"=>[x.eligible for x in r.lags],"segment_steps"=>r.T,

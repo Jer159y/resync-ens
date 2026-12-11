@@ -1,5 +1,5 @@
 using Test
-include(joinpath(@__DIR__,"../kernels/resync_v4_bo.jl"))
+include(joinpath(@__DIR__,"../src/selection/resync_v4_bo.jl"))
 using .ResyncV4BO
 domain=[(k=k,multiplier=m) for k in [1,3,6,15,30,60,90] for m in [1,2,4]]
 initial=[(k=30,multiplier=1),(k=6,multiplier=2),(k=60,multiplier=4),(k=90,multiplier=1)]

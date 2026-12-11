@@ -1,0 +1,220 @@
+{
+  "started_utc": "2026-12-11T05:27:10.194319+00:00",
+  "status": "passed",
+  "checks": [
+    {
+      "case": "duffing",
+      "policy": "no_correction",
+      "seed": "seed0",
+      "path": "cases/duffing/prefix20/no_correction/seed0/reproduction_check.toml",
+      "maximum_scalar_difference": 0.0,
+      "scalar_differences": {
+        "own_spread": 0.0,
+        "own_spread_loss": 0.0,
+        "own_crps": 0.0,
+        "own_w1": 0.0,
+        "effective_spread": 0.0,
+        "effective_spread_loss": 0.0,
+        "effective_crps": 0.0,
+        "effective_w1": 0.0
+      },
+      "base_intervals": 20,
+      "first_own_hash_exact": true,
+      "score_tolerance": 1e-09,
+      "status": "passed"
+    },
+    {
+      "case": "duffing",
+      "policy": "resync",
+      "seed": "seed2026121401",
+      "path": "cases/duffing/prefix20/resync/seed2026121401/reproduction_check.toml",
+      "maximum_scalar_difference": 0.0,
+      "scalar_differences": {
+        "own_spread": 0.0,
+        "own_spread_loss": 0.0,
+        "own_crps": 0.0,
+        "own_w1": 0.0,
+        "effective_spread": 0.0,
+        "effective_spread_loss": 0.0,
+        "effective_crps": 0.0,
+        "effective_w1": 0.0
+      },
+      "base_intervals": 20,
+      "first_own_hash_exact": true,
+      "score_tolerance": 1e-09,
+      "status": "passed"
+    },
+    {
+      "case": "cdv",
+      "policy": "no_correction",
+      "seed": "seed0",
+      "path": "cases/cdv/prefix20/no_correction/seed0/reproduction_check.toml",
+      "maximum_scalar_difference": 0.0,
+      "scalar_differences": {
+        "own_spread": 0.0,
+        "own_spread_loss": 0.0,
+        "own_crps": 0.0,
+        "own_w1": 0.0,
+        "effective_spread": 0.0,
+        "effective_spread_loss": 0.0,
+        "effective_crps": 0.0,
+        "effective_w1": 0.0
+      },
+      "base_intervals": 20,
+      "first_own_hash_exact": true,
+      "score_tolerance": 1e-09,
+      "status": "passed"
+    },
+    {
+      "case": "cdv",
+      "policy": "resync",
+      "seed": "seed2026121401",
+      "path": "cases/cdv/prefix20/resync/seed2026121401/reproduction_check.toml",
+      "maximum_scalar_difference": 0.0,
+      "scalar_differences": {
+        "own_spread": 0.0,
+        "own_spread_loss": 0.0,
+        "own_crps": 0.0,
+        "own_w1": 0.0,
+        "effective_spread": 0.0,
+        "effective_spread_loss": 0.0,
+        "effective_crps": 0.0,
+        "effective_w1": 0.0
+      },
+      "base_intervals": 20,
+      "first_own_hash_exact": true,
+      "score_tolerance": 1e-09,
+      "status": "passed"
+    },
+    {
+      "case": "ks200",
+      "policy": "no_correction",
+      "seed": "seed0",
+      "path": "cases/ks200/prefix20/no_correction/seed0/reproduction_check.toml",
+      "maximum_scalar_difference": 0.0,
+      "scalar_differences": {
+        "own_spread": 0.0,
+        "own_spread_loss": 0.0,
+        "own_crps": 0.0,
+        "own_w1": 0.0,
+        "effective_spread": 0.0,
+        "effective_spread_loss": 0.0,
+        "effective_crps": 0.0,
+        "effective_w1": 0.0
+      },
+      "base_intervals": 20,
+      "first_own_hash_exact": true,
+      "score_tolerance": 1e-09,
+      "status": "passed"
+    },
+    {
+      "case": "ks200",
+      "policy": "resync",
+      "seed": "seed2026121401",
+      "path": "cases/ks200/prefix20/resync/seed2026121401/reproduction_check.toml",
+      "maximum_scalar_difference": 0.0,
+      "scalar_differences": {
+        "own_spread": 0.0,
+        "own_spread_loss": 0.0,
+        "own_crps": 0.0,
+        "own_w1": 0.0,
+        "effective_spread": 0.0,
+        "effective_spread_loss": 0.0,
+        "effective_crps": 0.0,
+        "effective_w1": 0.0
+      },
+      "base_intervals": 20,
+      "first_own_hash_exact": true,
+      "score_tolerance": 1e-09,
+      "status": "passed"
+    },
+    {
+      "case": "rp20",
+      "policy": "no_correction",
+      "seed": "seed0",
+      "path": "cases/rp20/prefix20/no_correction/seed0/reproduction_check.toml",
+      "maximum_scalar_difference": 0.0,
+      "scalar_differences": {
+        "own_spread": 0.0,
+        "own_spread_loss": 0.0,
+        "own_crps": 0.0,
+        "own_w1": 0.0,
+        "effective_spread": 0.0,
+        "effective_spread_loss": 0.0,
+        "effective_crps": 0.0,
+        "effective_w1": 0.0
+      },
+      "base_intervals": 20,
+      "first_own_hash_exact": true,
+      "score_tolerance": 1e-09,
+      "status": "passed"
+    },
+    {
+      "case": "rp20",
+      "policy": "resync",
+      "seed": "seed2026121401",
+      "path": "cases/rp20/prefix20/resync/seed2026121401/reproduction_check.toml",
+      "maximum_scalar_difference": 0.0,
+      "scalar_differences": {
+        "own_spread": 0.0,
+        "own_spread_loss": 0.0,
+        "own_crps": 0.0,
+        "own_w1": 0.0,
+        "effective_spread": 0.0,
+        "effective_spread_loss": 0.0,
+        "effective_crps": 0.0,
+        "effective_w1": 0.0
+      },
+      "base_intervals": 20,
+      "first_own_hash_exact": true,
+      "score_tolerance": 1e-09,
+      "status": "passed"
+    },
+    {
+      "case": "thomas16",
+      "policy": "no_correction",
+      "seed": "seed0",
+      "path": "cases/thomas16/prefix20/no_correction/seed0/reproduction_check.toml",
+      "maximum_scalar_difference": 0.0,
+      "scalar_differences": {
+        "own_spread": 0.0,
+        "own_spread_loss": 0.0,
+        "own_crps": 0.0,
+        "own_w1": 0.0,
+        "effective_spread": 0.0,
+        "effective_spread_loss": 0.0,
+        "effective_crps": 0.0,
+        "effective_w1": 0.0
+      },
+      "base_intervals": 20,
+      "first_own_hash_exact": true,
+      "score_tolerance": 1e-09,
+      "status": "passed"
+    },
+    {
+      "case": "thomas16",
+      "policy": "resync",
+      "seed": "seed2026121401",
+      "path": "cases/thomas16/prefix20/resync/seed2026121401/reproduction_check.toml",
+      "maximum_scalar_difference": 0.0,
+      "scalar_differences": {
+        "own_spread": 0.0,
+        "own_spread_loss": 0.0,
+        "own_crps": 0.0,
+        "own_w1": 0.0,
+        "effective_spread": 0.0,
+        "effective_spread_loss": 0.0,
+        "effective_crps": 0.0,
+        "effective_w1": 0.0
+      },
+      "base_intervals": 20,
+      "first_own_hash_exact": true,
+      "score_tolerance": 1e-09,
+      "status": "passed"
+    }
+  ],
+  "manifest_sha256": "80d30b7b456f847e5b749dfd175fcded6c4cb7226d1dda1294963bb14c51a07a",
+  "source_manifest_sha256": "366e3f4358137a9ca5d5699739737dda9a2b5b310f49c2440c7b31e01de2ba8d",
+  "input_manifest_sha256": "efbeed6e1dd2d720fed3e901bed9eb689fa868705741370fd949d1d1391ff87e",
+  "finished_utc": "2026-12-11T05:31:37.833053+00:00"
+}
