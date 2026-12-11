@@ -1,11 +1,37 @@
 cff-version: 1.2.0
-message: "Please cite the associated manuscript and this reproducibility version."
-title: "Peer-driven resynchronization for distributional fidelity in reservoir ensembles"
+message: "If you use this software, please cite it as below."
+
+title: "Source Code for Peer-driven resynchronization for distributional fidelity in reservoir ensembles"
+
 type: software
-version: 0.2.1-dev
-url: "https://github.com/Jer159y/resync-ens"
+
 authors:
-  - family-names: Choi
-    given-names: Soobin
-  - family-names: Kim
-    given-names: Pilwon
+  - family-names: "Choi"
+    given-names: "Soobin"
+    affiliation: "Ulsan National Institute of Science and Technology"
+  - family-names: "Kim"
+    given-names: "Pilwon"
+    affiliation: "Ulsan National Institute of Science and Technology"
+
+abstract: >-
+  Source code accompanying the manuscript
+  "Peer-driven resynchronization for distributional fidelity
+  in reservoir ensembles".
+
+keywords:
+  - reservoir computing
+  - echo state networks
+  - ensemble forecasting
+  - resynchronization
+  - distributional fidelity
+  - dynamical systems
+
+version: 1.0.0
+date-released: 2026-12-11
+
+license: MIT
+
+repository-code: "https://github.com/Jer159y/resync-ens"
+url: "https://github.com/Jer159y/resync-ens"
+doi: 10.5281/zenodo.25078411
+orcid: "https://orcid.org/0009-0001-1485-3544"
