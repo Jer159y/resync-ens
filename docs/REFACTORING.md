@@ -1,6 +1,6 @@
-# Repository audit and migration: v1.1.0
+# Repository audit and migration: v1.0.1
 
-Baseline: `f188a77`, 2,896 tracked files, 40,833,432 bytes. The complete file-by-file role, disposition, old/new path, byte count and SHA-256 inventory is [inventory.csv](../provenance/refactor_v1.1.0/inventory.csv). The machine-readable [migration](../provenance/refactor_v1.1.0/migration.json) records reversible text edits. Files marked retain include uncertain dependencies; no numerical evidence was discarded.
+Baseline: `f188a77`, 2,896 tracked files, 40,833,432 bytes. The complete file-by-file role, disposition, old/new path, byte count and SHA-256 inventory is [inventory.csv](../provenance/refactor_v1.0.1/inventory.csv). The machine-readable [migration](../provenance/refactor_v1.0.1/migration.json) records reversible text edits. Files marked retain include uncertain dependencies; no numerical evidence was discarded.
 
 ## Dependency map
 

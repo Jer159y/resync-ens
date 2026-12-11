@@ -1,0 +1,709 @@
+{
+  "active_pdf_count": 175,
+  "data_panels_regenerated": 174,
+  "concept_assembly": "archived (default command)",
+  "concept_components_regenerated": true,
+  "raster_comparison": "175/175 exact at 72 dpi including copied concept assembly",
+  "checks": [
+    {
+      "path": "appendix_time_summary_20261208/dynamics_cdv_lag1_time.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/dynamics_cdv_lag2_time.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/dynamics_cdv_lag3_time.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/dynamics_cdv_lag4_time.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/dynamics_duffing_lag1_time.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/dynamics_duffing_lag2_time.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/dynamics_duffing_lag3_time.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/dynamics_duffing_lag4_time.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/dynamics_ks200_lag1_time.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/dynamics_ks200_lag2_time.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/dynamics_ks200_lag3_time.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/dynamics_ks200_lag4_time.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/dynamics_lag1_whole.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/dynamics_lag2_whole.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/dynamics_lag3_whole.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/dynamics_lag4_whole.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/dynamics_rp20_lag1_time.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/dynamics_rp20_lag2_time.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/dynamics_rp20_lag3_time.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/dynamics_rp20_lag4_time.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/dynamics_thomas16_lag1_time.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/dynamics_thomas16_lag2_time.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/dynamics_thomas16_lag3_time.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/dynamics_thomas16_lag4_time.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/matched_cdv_crps_time.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/matched_cdv_w1_time.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/matched_crps_whole.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/matched_duffing_crps_time.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/matched_duffing_w1_time.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/matched_ks200_crps_time.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/matched_ks200_w1_time.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/matched_rp20_crps_time.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/matched_rp20_w1_time.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/matched_thomas16_crps_time.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/matched_thomas16_w1_time.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/matched_w1_whole.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/recipient_cdv_crps_time.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/recipient_cdv_spread_loss_time.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/recipient_cdv_w1_time.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/recipient_crps_whole.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/recipient_duffing_crps_time.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/recipient_duffing_spread_loss_time.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/recipient_duffing_w1_time.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/recipient_ks200_crps_time.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/recipient_ks200_spread_loss_time.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/recipient_ks200_w1_time.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/recipient_rp20_crps_time.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/recipient_rp20_spread_loss_time.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/recipient_rp20_w1_time.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/recipient_spread_loss_whole.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/recipient_thomas16_crps_time.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/recipient_thomas16_spread_loss_time.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/recipient_thomas16_w1_time.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/recipient_w1_whole.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/replication_cdv_crps_time.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/replication_cdv_spread_loss_time.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/replication_cdv_w1_time.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/replication_crps_whole.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/replication_duffing_crps_time.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/replication_duffing_spread_loss_time.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/replication_duffing_w1_time.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/replication_ks200_crps_time.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/replication_ks200_spread_loss_time.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/replication_ks200_w1_time.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/replication_rp20_crps_time.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/replication_rp20_spread_loss_time.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/replication_rp20_w1_time.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/replication_spread_loss_whole.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/replication_thomas16_crps_time.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/replication_thomas16_spread_loss_time.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/replication_thomas16_w1_time.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/replication_w1_whole.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/source_cdv_crps_time.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/source_cdv_spread_loss_time.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/source_cdv_w1_time.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/source_crps_whole.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/source_duffing_crps_time.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/source_duffing_spread_loss_time.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/source_duffing_w1_time.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/source_ks200_crps_time.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/source_ks200_spread_loss_time.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/source_ks200_w1_time.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/source_rp20_crps_time.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/source_rp20_spread_loss_time.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/source_rp20_w1_time.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/source_spread_loss_whole.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/source_thomas16_crps_time.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/source_thomas16_spread_loss_time.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/source_thomas16_w1_time.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "appendix_time_summary_20261208/source_w1_whole.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "auxiliary_20261209/constant_fraction.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "auxiliary_20261209/coverage50.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "auxiliary_20261209/coverage90.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "auxiliary_20261209/coverage90_absdev.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "auxiliary_20261209/dimension_ratio.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "auxiliary_20261209/eligible_members.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "component_time_20261208/cdv_crps.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "component_time_20261208/cdv_spread.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "component_time_20261208/cdv_w1.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "component_time_20261208/duffing_crps.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "component_time_20261208/duffing_spread.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "component_time_20261208/duffing_w1.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "component_time_20261208/ks200_crps.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "component_time_20261208/ks200_spread.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "component_time_20261208/ks200_w1.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "component_time_20261208/rp20_crps.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "component_time_20261208/rp20_spread.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "component_time_20261208/rp20_w1.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "component_time_20261208/thomas16_crps.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "component_time_20261208/thomas16_spread.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "component_time_20261208/thomas16_w1.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "concept.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "lstm_random_20261208/initial.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "lstm_random_20261208/no_correction.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "lstm_random_20261208/resync.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "panels/allocation_cdv_counts.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "panels/allocation_cdv_schedule.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "panels/allocation_duffing_counts.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "panels/allocation_duffing_schedule.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "panels/allocation_ks200_counts.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "panels/allocation_ks200_schedule.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "panels/allocation_rp20_counts.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "panels/allocation_rp20_schedule.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "panels/allocation_thomas16_counts.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "panels/allocation_thomas16_schedule.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "panels/length_cdv_crps.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "panels/length_cdv_operation_minutes.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "panels/length_cdv_spread.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "panels/length_cdv_w1.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "panels/length_duffing_crps.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "panels/length_duffing_operation_minutes.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "panels/length_duffing_spread.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "panels/length_duffing_w1.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "panels/length_ks200_crps.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "panels/length_ks200_operation_minutes.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "panels/length_ks200_spread.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "panels/length_ks200_w1.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "panels/length_rp20_crps.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "panels/length_rp20_operation_minutes.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "panels/length_rp20_spread.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "panels/length_rp20_w1.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "panels/length_thomas16_crps.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "panels/length_thomas16_operation_minutes.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "panels/length_thomas16_spread.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "panels/length_thomas16_w1.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "panels/long_comparison_crps.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "panels/long_comparison_spread.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "panels/long_comparison_w1.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "panels/long_cost_cumulative.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "panels/long_cost_interval.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "panels/snapshot_cdv_no_correction.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "panels/snapshot_cdv_resync.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "panels/snapshot_duffing_no_correction.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "panels/snapshot_duffing_resync.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "panels/snapshot_ks200_no_correction.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "panels/snapshot_ks200_resync.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "panels/snapshot_rp20_no_correction.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "panels/snapshot_rp20_resync.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "panels/snapshot_thomas16_no_correction.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "panels/snapshot_thomas16_resync.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "panels/timeline_cdv_crps.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "panels/timeline_cdv_spread.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "panels/timeline_cdv_w1.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "panels/timeline_duffing_crps.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "panels/timeline_duffing_spread.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "panels/timeline_duffing_w1.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "panels/timeline_ks200_crps.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "panels/timeline_ks200_spread.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "panels/timeline_ks200_w1.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "panels/timeline_rp20_crps.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "panels/timeline_rp20_spread.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "panels/timeline_rp20_w1.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "panels/timeline_thomas16_crps.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "panels/timeline_thomas16_spread.pdf",
+      "raster_exact": true
+    },
+    {
+      "path": "panels/timeline_thomas16_w1.pdf",
+      "raster_exact": true
+    }
+  ]
+}

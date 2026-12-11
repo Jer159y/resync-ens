@@ -29,7 +29,7 @@
     "concept_raster_matches_frozen_pdf": false,
     "concept_raster_matches_baseline_regeneration": true
   },
-  "clean_checkout": "pending",
+  "clean_checkout": "passed: independent clone, explicit verified inputs, locked packages; see clean_checkout.json",
   "scope_exclusions": [
     "no new full production sweep",
     "no new training or BO",

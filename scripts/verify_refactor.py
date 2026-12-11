@@ -5,7 +5,7 @@ import hashlib
 import json
 
 R = Path(__file__).resolve().parents[1]
-MIGRATION = json.loads((R / 'provenance/refactor_v1.1.0/migration.json').read_text())
+MIGRATION = json.loads((R / 'provenance/refactor_v1.0.1/migration.json').read_text())
 
 
 def baseline_source(old_path):
@@ -21,7 +21,7 @@ def baseline_source(old_path):
 
 
 def verify():
-    inventory = list(csv.DictReader((R / 'provenance/refactor_v1.1.0/inventory.csv').open()))
+    inventory = list(csv.DictReader((R / 'provenance/refactor_v1.0.1/inventory.csv').open()))
     assert len(inventory) == 2896
     protected = 0
     for row in inventory:

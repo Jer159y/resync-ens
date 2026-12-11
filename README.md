@@ -1,6 +1,6 @@
 # resync-ens
 
-Research code and frozen numerical evidence for **Peer-driven resynchronization for distributional fidelity in reservoir ensembles**, Soobin Choi and Pilwon Kim. Version **1.1.0** reorganizes the reproduction code without changing the scientific protocol or reported results.
+Research code and frozen numerical evidence for **Peer-driven resynchronization for distributional fidelity in reservoir ensembles**, Soobin Choi and Pilwon Kim. These maintenance changes prepare **1.0.1** without changing the scientific protocol or reported results; the new release has not been published.
 
 Donors are sampled uniformly **with replacement from finite nonrecipients**. The original model weights, operating cohorts, physical trajectories, normalization, random streams and selected hyperparameters are preserved. Historical releases must not be mixed across donor protocols.
 
@@ -76,10 +76,10 @@ BO does not overwrite published selections or turn an inspected test into new he
 | `paper` | Retained manuscript and 175 original graphics |
 | `vendor` | Unchanged DynamicsMetrics dependency and original licence |
 
-[Reproduction contract](docs/REPRODUCIBILITY.md), [audit and migration](docs/REFACTORING.md), [historical validation](docs/VALIDATION.md), [v1.1.0 validation](docs/VALIDATION_V1.1.0.md), [provenance](docs/PROVENANCE.md).
+[Reproduction contract](docs/REPRODUCIBILITY.md), [audit and migration](docs/REFACTORING.md), [historical validation](docs/VALIDATION.md), [v1.0.1 validation](docs/VALIDATION_V1.0.1.md), [provenance](docs/PROVENANCE.md).
 
 ## Citation and rights
 
-[CITATION.cff](CITATION.cff) uses the verified [Concept DOI](https://doi.org/10.5281/zenodo.25078410). The immutable [v1.0.0 Version DOI](https://doi.org/10.5281/zenodo.25078411) continues to identify the original snapshot; it is not the DOI for v1.1.0. Check the new Zenodo record after publication for its version-specific citation.
+[CITATION.cff](CITATION.cff) uses the verified [Concept DOI](https://doi.org/10.5281/zenodo.25078410). The immutable [v1.0.0 Version DOI](https://doi.org/10.5281/zenodo.25078411) continues to identify the original snapshot; it is not the DOI for v1.0.1. Check the new Zenodo record after publication for its version-specific citation.
 
 The original [LICENSE](LICENSE), [NOTICE](NOTICE), vendor licence, Git tags and prior Zenodo archives are preserved. The v1.0.0 Zenodo record's CC-BY-4.0 metadata differs from the repository's MIT software licence; this refactor does not alter existing rights or that record. The v1.0.0 record contains only a code ZIP, not the 1.45 GB numerical input asset. Separate archival preservation of the inputs has not been claimed; see [release notes](docs/RELEASE.md).

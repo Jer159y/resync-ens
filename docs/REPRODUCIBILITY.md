@@ -39,4 +39,4 @@ Input checkpoints preserve ps/st, physical trajectories preserve their selection
 
 Archived evidence verification does not run dynamics. Prefixes are installation/portability checks, not shorter replacements for full experiments. Retraining, full BO, all history sweeps and long runs are opt-in and are not claimed to have been newly rerun during refactoring. Physical-integrator diagnostics support short-time consistency at tested states, not long-time invariant-statistics convergence. Undefined dimensions remain unavailable rather than being filtered or replaced with zero.
 
-Historical checks are retained in VALIDATION.md and provenance/validation. Current checks are documented separately in VALIDATION_V1.1.0.md. The per-file migration and preserved baseline hashes are in provenance/refactor_v1.1.0 and provenance/baselines/f188a77.
+Historical checks are retained in VALIDATION.md and provenance/validation. Current checks are documented separately in VALIDATION_V1.0.1.md. The per-file migration and preserved baseline hashes are in provenance/refactor_v1.0.1 and provenance/baselines/f188a77.

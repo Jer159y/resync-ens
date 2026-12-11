@@ -1,0 +1,66 @@
+{
+  "commit": "55b68992e8fbfa47342af9bc339a6fa1282fa74f",
+  "started_utc": "2026-12-11T05:26:00.774520+00:00",
+  "checkout_initially_clean": true,
+  "external_inputs": "explicit RESYNC_ENS_INPUTS/--inputs; checked against public manifest",
+  "depot": "existing Julia package cache; unchanged locked Manifest; LOAD_PATH=@:@stdlib",
+  "checks": [
+    {
+      "name": "verify",
+      "command": [
+        "make",
+        "verify"
+      ],
+      "exit_code": 0,
+      "seconds": 1.206
+    },
+    {
+      "name": "tests",
+      "command": [
+        "make",
+        "test"
+      ],
+      "exit_code": 0,
+      "seconds": 16.073
+    },
+    {
+      "name": "inputs",
+      "command": [
+        "python3",
+        "scripts/verify_inputs.py",
+        "--inputs",
+        "<explicit checksummed public input directory>"
+      ],
+      "exit_code": 0,
+      "seconds": 0.804
+    },
+    {
+      "name": "figures",
+      "command": [
+        "make",
+        "figures"
+      ],
+      "exit_code": 0,
+      "seconds": 51.168
+    },
+    {
+      "name": "prefix",
+      "command": [
+        "python3",
+        "scripts/validate_prefixes.py",
+        "--inputs",
+        "/Users/sov/Documents/GitHub/resync-ens/artifacts/inputs",
+        "--results",
+        "results/clean-prefix"
+      ],
+      "exit_code": 0,
+      "seconds": 267.685
+    }
+  ],
+  "status": "passed",
+  "checkout_finally_clean": true,
+  "finished_utc": "2026-12-11T05:31:37.879105+00:00",
+  "publication": "1.0.1 candidate only; no Release, tag or Zenodo changes",
+  "runtime_source_manifest_sha256": "366e3f4358137a9ca5d5699739737dda9a2b5b310f49c2440c7b31e01de2ba8d",
+  "subsequent_changes": "Citation version, documentation, provenance-directory naming and verifier lookup paths only; Julia runtime sources unchanged"
+}
