@@ -1,0 +1,19 @@
+{
+  "checked_date": "2026-12-11",
+  "software": {
+    "version": "1.0.1",
+    "version_doi": "10.5281/zenodo.25079771",
+    "concept_doi": "10.5281/zenodo.25078410",
+    "record_id": "25079771",
+    "public_metadata_verified": true
+  },
+  "numerical_inputs": {
+    "version": "2.0",
+    "version_doi": "10.5281/zenodo.25080013",
+    "record_id": "25080013",
+    "status_at_check": "reserved_unpublished",
+    "public_metadata_verified": false,
+    "zenodo_archive_checksum_verified": false,
+    "note": "Owner confirmed DOI reservation only. Resolve files through the public API after publication; require the existing archive and per-file SHA-256 values."
+  }
+}

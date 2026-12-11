@@ -40,3 +40,9 @@ Input checkpoints preserve ps/st, physical trajectories preserve their selection
 Archived evidence verification does not run dynamics. Prefixes are installation/portability checks, not shorter replacements for full experiments. Retraining, full BO, all history sweeps and long runs are opt-in and are not claimed to have been newly rerun during refactoring. Physical-integrator diagnostics support short-time consistency at tested states, not long-time invariant-statistics convergence. Undefined dimensions remain unavailable rather than being filtered or replaced with zero.
 
 Historical checks are retained in VALIDATION.md and provenance/validation. Current checks are documented separately in VALIDATION_V1.0.1.md. The per-file migration and preserved baseline hashes are in provenance/refactor_v1.0.1 and provenance/baselines/f188a77.
+
+## Archive identifiers and input mirrors
+
+For the exact software snapshot used in the paper, cite Software v1.0.1, DOI [10.5281/zenodo.25079771](https://doi.org/10.5281/zenodo.25079771). The Software Concept DOI [10.5281/zenodo.25078410](https://doi.org/10.5281/zenodo.25078410) identifies all versions and remains in CITATION.cff. The numerical inputs Dataset v2.0 DOI [10.5281/zenodo.25080013](https://doi.org/10.5281/zenodo.25080013) is reserved but not yet published. Use the existing GitHub input release until it is public.
+
+`make inputs` retains the original GitHub route. After Dataset publication, `python3 scripts/fetch_artifacts.py --source zenodo` discovers the corresponding archive from the public record and enforces the unchanged archive size/SHA-256 and all 2,307 per-file checksums. A local copy can be installed using `--archive`; neither mode overwrites existing inputs. Dataset publication and a real Zenodo archive download have not yet been verified. See CITATION.md for current and post-publication availability statements.
