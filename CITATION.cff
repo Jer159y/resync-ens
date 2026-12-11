@@ -9,16 +9,13 @@ authors:
   - family-names: "Choi"
     given-names: "Soobin"
     affiliation: "Ulsan National Institute of Science and Technology
-    orcid: "0009-0001-1485-3544"
-
+    orcid: "https://orcid.org/0009-0001-1485-3544"
   - family-names: "Kim"
     given-names: "Pilwon"
     affiliation: "Ulsan National Institute of Science and Technology"
 
-abstract: >-
-  Source code accompanying the manuscript
-  "Peer-driven resynchronization for distributional fidelity
-  in reservoir ensembles".
+abstract: "Source code accompanying the manuscript Peer-driven resynchronization for distributional fidelity
+  in reservoir ensembles."
 
 keywords:
   - reservoir computing
