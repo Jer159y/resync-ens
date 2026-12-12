@@ -1,4 +1,6 @@
-# Copy the existing input Release into the existing Zenodo Dataset draft
+# Transfer and verify the numerical-input archive
+
+The Dataset is now published. Use **operation: verify-public** (the default) to perform a token-free public download and all 2,307 per-file checks on a GitHub-hosted runner. This writes only a small verification report and changes no archive. The upload-draft mode described below is historical preparation support and refuses a published Dataset.
 
 This manual GitHub Actions workflow transfers files directly between GitHub and Zenodo through a **GitHub-hosted Ubuntu runner**. The large numerical archive does not pass through the workstation. Local tests use tiny synthetic fixtures only.
 
@@ -21,13 +23,13 @@ The two JSON files are the original checksum specifications: archive SHA-256 and
 
 1. Review `.github/workflows/upload-zenodo-inputs.yml` and `scripts/maintenance/upload_zenodo_inputs.py`, then merge this workflow PR into **main**. The workflow is independent of PR #2; that documentation PR can remain open until the Dataset is published. GitHub only exposes manual dispatch once the workflow exists on the default branch.
 2. In repository **Settings → Secrets and variables → Actions**, ensure repository Secret **ZENODO_TOKEN** contains the existing draft owner's Zenodo personal access token. The secret name was confirmed present during preparation; its value was not read. Only **deposit:write** is needed. A token without deposit:actions cannot publish records. Never put the value in workflow inputs, source files, shell commands or issue/PR comments.
-3. Open **Actions → Transfer inputs to existing Zenodo draft → Run workflow**, select **main**, and run it. There are no destination-ID or URL inputs to accidentally redirect the transfer. No push, PR or scheduled trigger exists.
+3. Open **Actions → Transfer inputs to existing Zenodo draft → Run workflow**, select **main**, choose **upload-draft** only for the original unpublished draft, and run it. For the published Dataset choose **verify-public**. There are no destination-ID or URL inputs to accidentally redirect the transfer. No push, PR or scheduled trigger exists.
 4. Wait for a successful run. Open the run summary and download the small artifact **zenodo-inputs-25080013-verification**. `verification.json` records each file's byte count, SHA-256, MD5, whether it was uploaded or already identical, and the remote read-back result. The numerical archive itself is not retained as an Actions artifact.
 
 Equivalent manual dispatch after merging the workflow:
 
 ```sh
-gh workflow run upload-zenodo-inputs.yml --ref main --repo Jer159y/resync-ens
+gh workflow run upload-zenodo-inputs.yml --ref main --field operation=verify-public --repo Jer159y/resync-ens
 ```
 
 This command starts a hosted runner; it does not download the files to the local computer. Do not run the Python uploader locally: it refuses execution outside a manual GitHub-hosted run on this repository's main branch.
@@ -64,6 +66,10 @@ Software Concept DOI **10.5281/zenodo.25078410**, Software v1.0.1 DOI **10.5281/
 
 ## Validation status
 
-Preparation was checked with offline tests for draft/DOI guards, wrong resource types, corrupt sources, conflicting existing files, safe reruns, server checksum mismatch, remote SHA-256 mismatch, concurrent metadata changes, allowed API methods, runner-only execution and secret-safe error handling. YAML was parsed and repository evidence verification was executed. The authenticated transfer itself has **not** been executed during preparation; no successful live upload is claimed.
+Preparation was checked with offline tests for draft/DOI guards, wrong resource types, corrupt sources, conflicting existing files, safe reruns, server checksum mismatch, remote SHA-256 mismatch, concurrent metadata changes, allowed API methods, runner-only execution and secret-safe error handling. YAML was parsed and repository evidence verification was executed. Initial preparation claimed no live upload. Subsequently, upload run 48735571282 succeeded and the owner published the same Dataset. Public verification run 48922840138 then downloaded the archive without a token and passed all original checks; permanent reports are retained under provenance/.
 
 References: [Zenodo REST API and large-file buckets](https://developers.zenodo.org/), [GitHub manual workflow dispatch](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#workflow_dispatch).
+
+## Published Dataset verification
+
+The verify-public operation does not receive ZENODO_TOKEN. It checks both public record identifiers and their reciprocal links, checks the two checksum files byte-for-byte, and invokes the public Zenodo downloader for the real archive and all original file checks. Only a small verification.json is retained as artifact `zenodo-public-inputs-verification`. The large archive and extracted inputs stay on the hosted runner. This read-only mode can run against a selected verification branch before a documentation PR is merged; upload-draft remains restricted to main and an unsubmitted existing Dataset.

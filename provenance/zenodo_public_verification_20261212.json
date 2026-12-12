@@ -1,0 +1,45 @@
+{
+  "checked_utc": "2026-12-12T03:13:16.693908+00:00",
+  "status": "passed",
+  "software_version_doi": "10.5281/zenodo.25079771",
+  "software_concept_doi": "10.5281/zenodo.25078410",
+  "dataset_version_doi": "10.5281/zenodo.25080013",
+  "dataset_concept_doi": "10.5281/zenodo.25080012",
+  "mutual_doi_links_verified": true,
+  "public_archive_download_verified": true,
+  "archive_bytes": 1445557527,
+  "archive_sha256": "12082abb35bece7d3f15fa16b545d654952436fc8c618d92d2a262c838d4a739",
+  "input_files_verified": 2307,
+  "checksum_files_verified": [
+    {
+      "name": "artifact.json",
+      "bytes": 265,
+      "sha256": "f74f84587632e69a103703628d8c9b52ffe8f1a3530963ba611f3e5ffb6c82ba"
+    },
+    {
+      "name": "inputs_manifest.json",
+      "bytes": 350753,
+      "sha256": "efbeed6e1dd2d720fed3e901bed9eb689fa868705741370fd949d1d1391ff87e"
+    }
+  ],
+  "workflow_commit": "74f38cff5477831191f8d8dff8c204bcbd50024d",
+  "workflow_run_id": "48922840138",
+  "zenodo_token_used": false,
+  "dataset_metadata": {
+    "title": "Numerical inputs for Peer-driven resynchronization for distributional fidelity in reservoir ensembles",
+    "version": "2.0",
+    "creators": [
+      {
+        "name": "choi, soobin",
+        "affiliation": "Ulsan National Institute of Science and Technology",
+        "orcid": "0009-0001-1485-3544"
+      },
+      {
+        "name": "Kim, Pilwon",
+        "affiliation": "Ulsan National Institute of Science and Technology",
+        "orcid": "0000-0003-2230-7815"
+      }
+    ],
+    "publication_date": "2026-12-11"
+  }
+}

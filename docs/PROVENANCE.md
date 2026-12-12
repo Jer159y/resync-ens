@@ -13,3 +13,7 @@ The exact extra scope-check summary supports the brief Results qualification tha
 ## v1.0.1 structural refactor
 
 The original manifest and runtime hashes are preserved byte-for-byte in `provenance/baselines/f188a77/`. Existing validation records remain unchanged. `provenance/refactor_v1.0.1/inventory.csv` classifies every original tracked file and `migration.json` reversibly records Julia path edits. `scripts/verify_refactor.py` recovers baseline source bytes and checks frozen observations, environments, manuscript, rights and old receipts. The current manifest includes LICENSE and binds the new layout; it is not a replacement for the historical extraction record. Generated evidence, auxiliary exports and graphics stay under build/. The paper build target was removed by the owner. See REFACTORING.md and VALIDATION_V1.0.1.md for scope and actual checks.
+
+## Software and Dataset archive locations
+
+`provenance/archive_locations.json` records the published Software v1.0.1 and Dataset v2.0 identifiers and verification status. The Dataset retained its original reserved DOI on publication. Public metadata confirms bidirectional links to the fixed Software and Dataset Version DOIs. The content contract remains the original `provenance/artifact.json` and `inputs_manifest.json`; expected checksums are never replaced by remote metadata. This update changes no published tag, archive, scientific source, evidence or historical validation receipt.

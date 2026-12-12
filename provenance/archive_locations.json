@@ -1,0 +1,30 @@
+{
+  "checked_date": "2026-12-12",
+  "software": {
+    "version": "1.0.1",
+    "version_doi": "10.5281/zenodo.25079771",
+    "concept_doi": "10.5281/zenodo.25078410",
+    "record_id": "25079771",
+    "public_metadata_verified": true
+  },
+  "numerical_inputs": {
+    "version": "2.0",
+    "version_doi": "10.5281/zenodo.25080013",
+    "record_id": "25080013",
+    "status_at_check": "published_verified",
+    "public_metadata_verified": true,
+    "zenodo_archive_checksum_verified": true,
+    "note": "Actual public archive download and all 2307 input checks passed on a GitHub-hosted runner without a Zenodo token. Original DOI and archive bytes unchanged.",
+    "concept_doi": "10.5281/zenodo.25080012",
+    "title": "Numerical inputs for Peer-driven resynchronization for distributional fidelity in reservoir ensembles",
+    "publication_date": "2026-12-11",
+    "creators": [
+      "Soobin Choi",
+      "Pilwon Kim"
+    ],
+    "mutual_software_dataset_links_verified": true,
+    "input_files_verified": 2307,
+    "public_verification_report": "provenance/zenodo_public_verification_20261212.json",
+    "public_verification_run": "https://github.com/Jer159y/resync-ens/actions/runs/48922840138"
+  }
+}
