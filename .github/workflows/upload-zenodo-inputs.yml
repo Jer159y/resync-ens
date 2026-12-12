@@ -2,6 +2,14 @@ name: Transfer inputs to existing Zenodo draft
 
 'on':
   workflow_dispatch:
+    inputs:
+      operation:
+        description: Public verification or upload to the existing unpublished draft
+        type: choice
+        options:
+          - verify-public
+          - upload-draft
+        default: verify-public
 
 permissions:
   contents: read
@@ -12,7 +20,7 @@ concurrency:
 
 jobs:
   transfer:
-    if: github.repository == 'Jer159y/resync-ens' && github.ref == 'refs/heads/main'
+    if: github.repository == 'Jer159y/resync-ens' && github.ref == 'refs/heads/main' && inputs.operation == 'upload-draft'
     runs-on: ubuntu-24.04
     timeout-minutes: 120
     steps:
@@ -31,5 +39,24 @@ jobs:
         with:
           name: zenodo-inputs-25080013-verification
           path: ${{ runner.temp }}/zenodo-inputs/verification.json
+          if-no-files-found: error
+          retention-days: 30
+
+  verify-public:
+    if: github.repository == 'Jer159y/resync-ens' && inputs.operation == 'verify-public'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - name: Check out selected verification revision
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Download published inputs and verify original checksums
+        run: python3 scripts/maintenance/verify_zenodo_public.py --work-dir "$RUNNER_TEMP/zenodo-public"
+      - name: Retain public archive verification report
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: zenodo-public-inputs-verification
+          path: ${{ runner.temp }}/zenodo-public/verification.json
           if-no-files-found: error
           retention-days: 30

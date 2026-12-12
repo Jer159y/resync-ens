@@ -1,6 +1,6 @@
 {
   ".gitattributes": "472ddd143e398b76036e8cecb5b7fc83c3547746c6e6066a0ca9d215f4d20adc",
-  ".github/workflows/upload-zenodo-inputs.yml": "9c177a55c545eef5fba2544abafe15dfa40ec4d045d142d868f750db76075e10",
+  ".github/workflows/upload-zenodo-inputs.yml": "caf702b46fd26fa644d602e6024c79084cd19a7c3428b998cbf6b8d78066d481",
   ".gitignore": "5b0476809054ba9af592e7be705c558cf1199658d9d427fe55f8df137a39e7a9",
   "CITATION.cff": "b309c8e95ca30a1ff827b6c41939602d32dd3edfdddba58523ed2173dff988e5",
   "LICENSE": "938be234da75c664c7dde7127e55e2e16fc338e492f14a738cc32708beff2043",
@@ -2858,6 +2858,7 @@
   "scripts/fetch_artifacts.py": "37c55da3ca07bf3834abdfe848072a5be0f3537aaabf0c2010083f79fbb262bb",
   "scripts/maintenance/freeze_manifest.py": "6b55015d556f749c4eb68b3fdc8063d0ffe4e913d12cfb65e819592e83556b86",
   "scripts/maintenance/upload_zenodo_inputs.py": "af0405f9aca08b8f15106662c5d4fca878fc7f2e0bfbdeb676436a007fcfaab8",
+  "scripts/maintenance/verify_zenodo_public.py": "94faf4badf370c7f2a5b3847015b091c2f85cdf3953d367ac01c66b5795c8f41",
   "scripts/prepare_auxiliary.py": "78fc1f9830a2cfe0ff67d22543986addd9a504d1851699b9fcca8b031d8bd3f7",
   "scripts/render_figures.py": "433d3f409d0eaf03a9003a340766c8152d2a78811dda44a1d3844e1e96658798",
   "scripts/reproduce_numerical.py": "52e84f0119623b4eb2659d55f33c90d174cfce52015ceace2c2e8ad6d0f2d4e3",
