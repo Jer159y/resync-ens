@@ -32,7 +32,7 @@ The tests retain the original **77 assertions**. Graphics use compact observatio
 
 The separate [input release](https://github.com/Jer159y/resync-ens/releases/tag/reproduction-inputs-v2) contains `physicad-inputs-v2.tar.gz` (1,445,557,527 bytes, approximately 1.45 GB compressed). Its **2,307 checksummed files** include 450 original models per system (2,250 total), training and calibration inputs, fixed validation/test physical trajectories, and QG coefficients. It contains no ensemble forecast cache. Large inputs are not tracked in Git.
 
-The numerical inputs Dataset v2.0 has the reserved DOI [**10.5281/zenodo.25080013**](https://doi.org/10.5281/zenodo.25080013). **The Dataset is currently an unpublished draft**, so this DOI is not yet a public download. Continue to use the GitHub input release above. After the owner publishes the Dataset, its DOI landing page will provide the Zenodo download, and the optional command below will discover the archive through the public Zenodo API. Both sources must pass the same frozen archive SHA-256 and all 2,307 file checksums.
+The same frozen numerical inputs are archived on Zenodo as [**Dataset v2.0 — DOI 10.5281/zenodo.25080013**](https://doi.org/10.5281/zenodo.25080013). The original GitHub input Release remains available. Both download sources must satisfy the same frozen archive SHA-256 and all 2,307 per-file checksums.
 
 ```sh
 make inputs
@@ -40,13 +40,13 @@ python3 scripts/verify_inputs.py
 make prefix
 ```
 
-GitHub remains the default. Once the Dataset is public, select Zenodo explicitly:
+GitHub remains the default. To download the archived inputs from Zenodo:
 
 ```sh
 python3 scripts/fetch_artifacts.py --source zenodo
 ```
 
-If the Dataset is still a draft, this command explains that it is not publicly available. It does not silently substitute a different archive. For a manually downloaded copy from either source, use `python3 scripts/fetch_artifacts.py --archive /path/to/physicad-inputs-v2.tar.gz`. Use a fresh output directory; existing inputs are never overwritten.
+The downloader selects the matching archive from the public Dataset and enforces the original checksum contract. For a manually downloaded copy from either source, use `python3 scripts/fetch_artifacts.py --archive /path/to/physicad-inputs-v2.tar.gz`. Use a fresh output directory; existing inputs are never overwritten.
 
 `make prefix` executes five systems, two original policies per system, all 300 members and the first 20 base intervals, in a fresh results directory. It checks exact first-output hashes and original scalar-window tolerances, reports actual maximum differences, and preserves logs under `results/prefix-<UTC time>/`. Prefix checks do not replace full paper experiments.
 
@@ -92,6 +92,6 @@ BO does not overwrite published selections or turn an inspected test into new he
 
 ## Citation and rights
 
-[CITATION.cff](CITATION.cff) uses the verified [Concept DOI](https://doi.org/10.5281/zenodo.25078410). For the paper, cite the immutable [v1.0.1 Version DOI](https://doi.org/10.5281/zenodo.25079771). The [v1.0.0 Version DOI](https://doi.org/10.5281/zenodo.25078411) continues to identify the older snapshot. English code/data availability text and BibTeX are in [CITATION.md](docs/CITATION.md) and [archive_references.bib](docs/archive_references.bib). The Dataset entry remains provisional until publication and metadata verification.
+[CITATION.cff](CITATION.cff) uses the verified [Concept DOI](https://doi.org/10.5281/zenodo.25078410). For the paper, cite the immutable [v1.0.1 Version DOI](https://doi.org/10.5281/zenodo.25079771). The [v1.0.0 Version DOI](https://doi.org/10.5281/zenodo.25078411) continues to identify the older snapshot. English code/data availability text and BibTeX are in [CITATION.md](docs/CITATION.md) and [archive_references.bib](docs/archive_references.bib). The Dataset citation uses its verified public title, creators, version and publication date.
 
-The original [LICENSE](LICENSE), [NOTICE](NOTICE), vendor licence, Git tags and prior Zenodo archives are preserved. The v1.0.0 Zenodo record's CC-BY-4.0 metadata differs from the repository's MIT software licence; this refactor does not alter existing rights or that record. The v1.0.0 record contains only a code ZIP, not the 1.45 GB numerical input asset. The separate Dataset DOI is reserved but unpublished; availability and checksum verification of a Zenodo copy are not yet claimed. See [archive status](docs/RELEASE.md).
+The original [LICENSE](LICENSE), [NOTICE](NOTICE), vendor licence, Git tags and prior Zenodo archives are preserved. The v1.0.0 Zenodo record's CC-BY-4.0 metadata differs from the repository's MIT software licence; this refactor does not alter existing rights or that record. The v1.0.0 record contains only a code ZIP, not the 1.45 GB numerical input asset. The numerical inputs are archived separately as Dataset v2.0. See [archive status](docs/RELEASE.md) and the [professor handoff](docs/ARCHIVE_HANDOFF.md).

@@ -81,6 +81,7 @@ class FetchArtifactsTests(unittest.TestCase):
 
     def test_unpublished_zenodo_has_no_fallback_or_install(self):
         error = urllib.error.HTTPError('https://zenodo.org/api/records/25080013', 404, 'Not Found', {}, None)
+        self.addCleanup(error.close)
         with patch.object(fetch.urllib.request, 'urlopen', side_effect=error) as remote:
             with self.assertRaisesRegex(RuntimeError, 'not publicly available'):
                 self.install(['--source', 'zenodo'])

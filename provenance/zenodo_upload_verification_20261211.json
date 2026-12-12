@@ -1,0 +1,38 @@
+{
+  "checked_utc": "2026-12-11T08:01:17.866786+00:00",
+  "status": "verified_unpublished",
+  "draft_id": 25080013,
+  "reserved_doi": "10.5281/zenodo.25080013",
+  "published": false,
+  "metadata_unchanged": true,
+  "source_release": "https://github.com/Jer159y/resync-ens/releases/tag/reproduction-inputs-v2",
+  "files": [
+    {
+      "name": "physicad-inputs-v2.tar.gz",
+      "bytes": 1445557527,
+      "sha256": "12082abb35bece7d3f15fa16b545d654952436fc8c618d92d2a262c838d4a739",
+      "md5": "7468e85e0e11f6708e39c98e6fd44548",
+      "action": "uploaded",
+      "remote_md5_verified": true,
+      "remote_readback_sha256_verified": true
+    },
+    {
+      "name": "artifact.json",
+      "bytes": 265,
+      "sha256": "f74f84587632e69a103703628d8c9b52ffe8f1a3530963ba611f3e5ffb6c82ba",
+      "md5": "0d4eb6e429d2007256da06461b52080c",
+      "action": "uploaded",
+      "remote_md5_verified": true,
+      "remote_readback_sha256_verified": true
+    },
+    {
+      "name": "inputs_manifest.json",
+      "bytes": 350753,
+      "sha256": "efbeed6e1dd2d720fed3e901bed9eb689fa868705741370fd949d1d1391ff87e",
+      "md5": "a123c0700bdf7d72af8fe8e7156797bb",
+      "action": "uploaded",
+      "remote_md5_verified": true,
+      "remote_readback_sha256_verified": true
+    }
+  ]
+}

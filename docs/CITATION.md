@@ -1,25 +1,15 @@
-# Software and numerical-input citations
+# Code and data availability and citations
 
 For the exact paper reproduction snapshot, cite **Software v1.0.1**, Version DOI **10.5281/zenodo.25079771**. Use Software Concept DOI **10.5281/zenodo.25078410** for the software family across versions. CITATION.cff deliberately retains the Concept DOI.
 
-The owner reserved Dataset v2.0 DOI **10.5281/zenodo.25080013**, but the Dataset remains an unpublished draft. It currently has no public download. Its exact title, authors and publication date cannot yet be checked against public metadata. The Dataset bibliography entry is provisional and must be finalized from the published Zenodo record before manuscript submission.
+The numerical inputs are published as **Dataset v2.0**, Version DOI **10.5281/zenodo.25080013** (Dataset Concept DOI: **10.5281/zenodo.25080012**). Its verified title is *Numerical inputs for Peer-driven resynchronization for distributional fidelity in reservoir ensembles*. The public creators are Soobin Choi and Pilwon Kim, identified by their recorded ORCIDs; name capitalization is normalized in the bibliography. Both archives record publication date 11 December 2026 and link to one another.
 
-## Availability statement usable now
+## Manuscript-ready English statement
 
-> The source code and compact numerical evidence supporting this study are archived on Zenodo as Software v1.0.1 (https://doi.org/10.5281/zenodo.25079771); the Software Concept DOI is https://doi.org/10.5281/zenodo.25078410. The numerical inputs required to rerun the experiments, including the frozen model weights, training and calibration data, prescribed physical trajectories, and QG coefficients, are available separately from https://github.com/Jer159y/resync-ens/releases/tag/reproduction-inputs-v2. The input archive contains 2,307 files, whose integrity is verified using the supplied archive and per-file SHA-256 checksums. A Zenodo Dataset DOI (https://doi.org/10.5281/zenodo.25080013) has been reserved for these inputs but is not yet published.
-
-## Replacement after Dataset publication and verification
-
-**Do not use the following as a present-tense availability claim until the Dataset is public and its archive passes the existing checksums.**
-
-> The source code and compact numerical evidence supporting this study are archived on Zenodo as Software v1.0.1 (https://doi.org/10.5281/zenodo.25079771). The numerical inputs required to rerun the experiments, including the frozen model weights, training and calibration data, prescribed physical trajectories, and QG coefficients, are archived separately as Dataset v2.0 (https://doi.org/10.5281/zenodo.25080013). The Software Concept DOI is https://doi.org/10.5281/zenodo.25078410. An identical copy of the numerical inputs is also available from https://github.com/Jer159y/resync-ens/releases/tag/reproduction-inputs-v2. The supplied downloader verifies the archive SHA-256 and checksums of all 2,307 input files.
+> The source code and compact numerical evidence supporting this study are archived on Zenodo as Software v1.0.1 (https://doi.org/10.5281/zenodo.25079771). The frozen numerical inputs required to rerun the experiments, including model weights, training and calibration data, physical validation and test trajectories, and quasi-geostrophic model coefficients, are archived separately as Dataset v2.0 (https://doi.org/10.5281/zenodo.25080013). The Software Concept DOI is https://doi.org/10.5281/zenodo.25078410. The code and reproduction instructions are also available at https://github.com/Jer159y/resync-ens, and an identical copy of the numerical inputs is available at https://github.com/Jer159y/resync-ens/releases/tag/reproduction-inputs-v2. The supplied downloader verifies the archive SHA-256 and checksums of all 2,307 input files. The input archive contains no cached ensemble forecasts.
 
 ## BibTeX
 
-See [archive_references.bib](archive_references.bib). The software entry uses public Zenodo metadata and the fixed Version DOI. The separate Dataset entry is explicitly provisional because the record is not public. Do not replace a Version DOI with the Concept DOI when citing the exact experiment software snapshot.
+Use [archive_references.bib](archive_references.bib), keys `choi_kim_resync_software_2026` and `resync_numerical_inputs_v2`. Both entries identify fixed version archives, rather than replacing the version-specific DOI with the Concept DOI. The files use classic BibTeX-compatible misc entries.
 
-The availability text and bibliography are maintained separately from the frozen manuscript. No published tag, Zenodo file or historical evidence has been modified.
-
-## Owner-supplied draft description
-
-The Dataset is described by the owner as frozen numerical inputs accompanying the manuscript by Soobin Choi and Pilwon Kim: 2,307 checksummed files covering training data, portable model weights, calibration targets/partitions, physical validation/test trajectories and QG coefficients for the five paper systems, without cached ensemble forecasts. The descriptive Dataset BibTeX title follows this description; the exact Zenodo title and Dataset creators remain to be confirmed from the public record. Manuscript authorship alone is not treated as confirmation of Dataset creator metadata.
+The frozen manuscript is not edited by this maintenance update. Original v1.0.0/v1.0.1 tags and published Zenodo files remain unchanged. [ARCHIVE_HANDOFF.md](ARCHIVE_HANDOFF.md) collects the final identifiers and text for the professor.
